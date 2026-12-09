@@ -92,10 +92,17 @@ class MaterialsTests(unittest.TestCase):
         parser.feed(html)
         self.assertTrue(parser.links)
         linked_files = set()
+        curated = set(re.findall(r'\[[^\]\n]+\]\(([^)\s]+)\)',
+                                 (MATERIALS / "robocze/links.md").read_text(encoding="utf-8")))
+        external = set()
         for href in parser.links:
             with self.subTest(href=href):
                 self.assertTrue(href)
-                self.assertFalse(urlsplit(href).scheme)
+                if urlsplit(href).scheme:
+                    self.assertIn(urlsplit(href).scheme, {"http", "https"})
+                    self.assertIn(href, curated)
+                    external.add(href)
+                    continue
                 target = (MATERIALS / unquote(urlsplit(href).path)).resolve()
                 self.assertTrue(target.is_relative_to(ROOT))
                 if target.is_dir():
@@ -103,6 +110,7 @@ class MaterialsTests(unittest.TestCase):
                 self.assertTrue(target.is_file(), href)
                 linked_files.add(target)
 
+        self.assertEqual(external, curated)
         public_files = {
             path.resolve() for path in MATERIALS.rglob("*")
             if path.is_file() and path != MATERIALS / "index.html"
@@ -118,7 +126,7 @@ class MaterialsTests(unittest.TestCase):
         """Pokrewne przedmioty sąsiadują, a typ materiału ma własny kolor."""
         html = (MATERIALS / "index.html").read_text(encoding="utf-8")
         titles = re.findall(r"<h4>([^<]+)</h4>", html)
-        self.assertEqual(titles[:17], [
+        self.assertEqual(titles[:18], [
             "Kto, co, jak",
             "Narzędzia dla programistów",
             "Programowanie aplikacji mobilnych",
@@ -135,6 +143,7 @@ class MaterialsTests(unittest.TestCase):
             "Diagnoza psychologiczna",
             "Nowoczesne technologie w psychologii",
             "Seminaria dyplomowe",
+            "Przydatne linki",
             "Robocze",
         ])
         for selector in (

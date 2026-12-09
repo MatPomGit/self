@@ -34,6 +34,40 @@ AUTO = re.compile(
     r'\n?<!-- AUTO MATERIALS BEGIN -->[\s\S]*?<!-- AUTO MATERIALS END -->\n?'
 )
 VERSION = re.compile(r'(?i)(?:[._-]v\d+(?:[._]\d+)*)$')
+USEFUL_LINKS = re.compile(r'<!-- USEFUL LINKS BEGIN -->[\s\S]*?<!-- USEFUL LINKS END -->')
+LINKS_SOURCE = "robocze/links.md"
+MARKDOWN_LINK = re.compile(r'\[([^\]\n]+)\]\(([^)\s]+)\)')
+
+
+def render_useful_links(path: Path | None, failures: list[str]) -> str:
+    """Render the curated Markdown link list, separate from downloadable files."""
+    start, end = "<!-- USEFUL LINKS BEGIN -->", "<!-- USEFUL LINKS END -->"
+    if path is None:
+        return start + "\n" + end
+    blocks = [start, '<section class="materials-links-card">', "<h4>Przydatne linki</h4>"]
+    opened = False
+    for line in path.read_text(encoding="utf-8").splitlines():
+        heading = re.fullmatch(r'\*\*(.+)\*\*', line.strip())
+        if heading:
+            if opened:
+                blocks.append("</ul>")
+            blocks.extend([f"<h5>{escape(heading[1])}</h5>", "<ul>"])
+            opened = True
+            continue
+        for label, href in MARKDOWN_LINK.findall(line):
+            try:
+                parsed = urlsplit(href)
+                allowed = parsed.scheme in {"http", "https"} and bool(parsed.hostname) and not parsed.username
+            except ValueError:
+                allowed = False
+            if not allowed or not opened:
+                failures.append(f"Invalid curated link: {href}")
+                continue
+            blocks.append(f'<li><a href="{escape(href, quote=True)}">{escape(label)}</a></li>')
+    if opened:
+        blocks.append("</ul>")
+    blocks.extend(["</section>", end])
+    return "\n".join(blocks)
 
 
 def inventory(materials: Path) -> dict[str, Path]:
@@ -202,6 +236,7 @@ def render(
             result = result[:close] + "\n".join(new_cards) + "\n" + result[close:]
     if not CARD.search(source):
         failures.append("No materials cards found")
+    result = USEFUL_LINKS.sub(lambda _: render_useful_links(files.get(LINKS_SOURCE), failures), result)
     return result, failures
 
 

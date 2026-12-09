@@ -32,6 +32,29 @@ class MaterialsSyncTests(unittest.TestCase):
         (subject / "existing.pdf").write_bytes(b"fixture")
         return materials
 
+    def test_curated_links_regenerate_without_mixing_external_and_file_links(self):
+        with TemporaryDirectory() as temp:
+            root = self.make_root(temp)
+            (root / "robocze").mkdir()
+            manifest = root / "robocze" / "links.md"
+            manifest.write_text("**Tools & methods**\n\n- [A & B](https://example.org/?a=1&b=2)\n"
+                                "Tutorials: [One](https://example.org/one), [Two](https://example.org/two)\n",
+                                encoding="utf-8")
+            source = BASE.replace("</section>", "</section>\n<!-- USEFUL LINKS BEGIN -->\n<!-- USEFUL LINKS END -->")
+            output, failures = render(source, root)
+            self.assertFalse(failures)
+            self.assertIn('class="materials-links-card"', output)
+            self.assertIn("Tools &amp; methods", output)
+            self.assertIn('href="https://example.org/?a=1&amp;b=2">A &amp; B</a>', output)
+            self.assertIn('href="https://example.org/one"', output)
+            self.assertIn('href="https://example.org/two"', output)
+            self.assertEqual(render(output, root), (output, []))
+            manifest.write_text("**Tools**\n- [Bad](javascript:alert)\n", encoding="utf-8")
+            fixed, failures = render(output, root)
+            self.assertTrue(any("Invalid curated link" in failure for failure in failures))
+            self.assertNotIn('href="javascript:', fixed)
+            self.assertNotIn("https://example.org/one", fixed)
+
     def test_new_file_is_added_to_existing_subject_and_rebuild_is_stable(self):
         with TemporaryDirectory() as temp:
             root = self.make_root(temp)
