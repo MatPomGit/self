@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
+from html import unescape
 import re
 
 from pypdf import PdfReader
@@ -19,7 +20,9 @@ else:  # Direct CLI invocation: python scripts/classify_materials.py
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "files" / "index.html"
-ANCHOR = re.compile(r'(<li>\s*<a)(?: class="([^"]*)")?(\s+href="([^"]+)"[^>]*>)')
+ANCHOR = re.compile(r'(<li\b[^>]*>\s*<a\b)([^>]*>)', re.I)
+HREF = re.compile(r"""\shref\s*=\s*(["'])(.*?)\1""", re.I)
+CLASS = re.compile(r"""\sclass\s*=\s*(["'])(.*?)\1""", re.I)
 W_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 P_NS = "http://schemas.openxmlformats.org/presentationml/2006/main"
 
@@ -77,8 +80,12 @@ def classify(html: str, materials: Path) -> tuple[str, list[str]]:
         return cache[path]
 
     def process(match: re.Match[str]) -> str:
-        start, old, rest, href = match.groups()
-        parsed = urlsplit(href)
+        start, rest = match.groups()
+        link = HREF.search(rest)
+        if link is None:
+            return match[0]
+        old = CLASS.search(rest)
+        parsed = urlsplit(unescape(link[2]))
         if parsed.scheme or parsed.netloc:
             return match[0]
         candidate = root / unquote(parsed.path)
@@ -92,10 +99,14 @@ def classify(html: str, materials: Path) -> tuple[str, list[str]]:
                 detected = get_type(pdf)
         if detected is None:
             return match[0]
-        names = old.split() if old else []
+        names = old[2].split() if old else []
         new_names = [n for n in names if n not in ("material-link--lab", "material-link--lecture")]
         new_names.append("material-link--" + detected)
-        updated = start + ' class="' + " ".join(new_names) + '"' + rest
+        class_attr = ' class="' + " ".join(new_names) + '"'
+        if old:
+            updated = start + rest[:old.start()] + class_attr + rest[old.end():]
+        else:
+            updated = start + class_attr + rest
         if updated != match[0]:
             changes.append(f"{detected}: {path.relative_to(root)}")
         return updated

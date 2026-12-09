@@ -20,6 +20,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Validate source syntax before generators
+        run: |
+          python -m compileall -q scripts tests
+          python scripts/validate_site.py --syntax
       - name: Install PDF page parser
         run: python -m pip install "pypdf>=5,<7" "numpy>=1.26,<3"
       - name: Validate source links before automatic index repair
@@ -83,6 +87,7 @@ jobs:
           rm -rf _site/files/ignored
           python scripts/build_short_links.py --site _site
           touch _site/.nojekyll
+          python scripts/validate_site.py --artifact _site
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

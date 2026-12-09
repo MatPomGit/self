@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 from collections import defaultdict
 import hashlib
+import json
 from html import escape, unescape
 from pathlib import Path
 import re
@@ -43,7 +44,8 @@ NUMBERED = re.compile(
     r"(?:^|[_ .-])(?P<kind>lab|w|wyklad|wykład)[_ .-]*(?P<number>\d{1,3})(?=$|[_ .-])",
     re.IGNORECASE,
 )
-ANCHOR = re.compile(r'<a\b[^>]*\bhref="(?P<href>[^"]+)"[^>]*>', re.IGNORECASE)
+ANCHOR = re.compile(r"""<a\b[^>]*?\shref\s*=\s*(?P<quote>["'])(?P<href>.*?)(?P=quote)[^>]*>""", re.I)
+BASELINE = Path(__file__).with_name("pdf_route_baseline.json")
 
 
 def slug(text: str, maximum: int = 32) -> str:
@@ -82,23 +84,34 @@ def ranked(relative: Path) -> tuple[int, int, str]:
             len(stem), relative.as_posix().casefold())
 
 
-def pdf_routes(files: Path) -> dict[str, str]:
+def pdf_routes(files: Path, *, baseline: dict[str, str] | None = None) -> dict[str, str]:
     """Map original PDF paths relative to files/ to short relative URLs."""
     pdfs = [
         path.relative_to(files) for path in public_material_files(files)
         if path.suffix.casefold() == ".pdf"
     ]
-    used: set[str] = set()
+    # Reserve published routes, including retired paths. New paths get stable,
+    # path-derived suffixes, so adding a competing PDF cannot repoint a URL.
+    used: set[str] = set((baseline or {}).values())
+    if baseline is not None and len(used) != len(baseline):
+        raise ValueError("Duplicate reserved PDF routes")
     routes: dict[str, str] = {}
     for relative in sorted(pdfs, key=ranked):
         prefix, code, suffix = alias_base(relative)
-        candidate = f"{prefix}/{code}/"
-        if candidate in used:
-            candidate = f"{prefix}/{code}-{suffix}/"
-        if candidate in used:
-            digest = hashlib.sha256(relative.as_posix().encode()).hexdigest()[:7]
+        reserved = baseline.get(relative.as_posix()) if baseline is not None else None
+        if reserved:
+            candidate = reserved
+        elif baseline is not None:
+            digest = hashlib.sha256(relative.as_posix().encode()).hexdigest()[:12]
             candidate = f"{prefix}/{code}-{digest}/"
-        if candidate in used:
+        else:
+            candidate = f"{prefix}/{code}/"
+            if candidate in used:
+                candidate = f"{prefix}/{code}-{suffix}/"
+            if candidate in used:
+                digest = hashlib.sha256(relative.as_posix().encode()).hexdigest()[:7]
+                candidate = f"{prefix}/{code}-{digest}/"
+        if candidate in used and candidate != reserved:
             raise ValueError(f"Short URL collision for {relative}")
         destination = files / candidate / "index.html"
         # An existing course index or real file must never be overwritten.
@@ -128,8 +141,11 @@ def rewrite_index(document: str, routes: dict[str, str]) -> tuple[str, int]:
             return tag
         if "data-original-url=" in tag:
             raise ValueError(f"Already rewritten PDF link: {source}")
-        replacement = f'href="{escape(short, quote=True)}" data-original-url="{raw_href}"'
-        tag = tag.replace(f'href="{raw_href}"', replacement, 1)
+        replacement = f'href="{escape(short, quote=True)}" data-original-url="{escape(unescape(raw_href), quote=True)}"'
+        start = match.start("href") - match.start()
+        end = match.end("href") - match.start()
+        href_start = re.search(r"\shref\s*=\s*$", tag[:start - 1], re.I).start() + 1
+        tag = tag[:href_start] + replacement + tag[end + 1:]
         tag = re.sub(r'\s+download(?:="[^"]*")?(?=\s|>)', "", tag)
         count += 1
         return tag
@@ -181,13 +197,13 @@ iframe{{width:100%;height:calc(100dvh - 54px);display:block;border:0;background:
 """
 
 
-def build(site: Path, *, check: bool = False) -> tuple[int, int]:
+def build(site: Path, *, check: bool = False, baseline: dict[str, str] | None = None) -> tuple[int, int]:
     site = site.resolve()
     files = site / "files"
     index = files / "index.html"
     if not index.is_file():
         raise FileNotFoundError(f"No materials index: {index}")
-    routes = pdf_routes(files)
+    routes = pdf_routes(files, baseline=baseline)
     updated, links = rewrite_index(index.read_text(encoding="utf-8"), routes)
     if links == 0 or not routes:
         raise ValueError("No PDF source links were found")
@@ -205,7 +221,8 @@ def main() -> int:
     parser.add_argument("--site", type=Path, required=True, help="Root of the source or built site")
     parser.add_argument("--check", action="store_true", help="Validate mapping without modifying files")
     args = parser.parse_args()
-    routes, links = build(args.site, check=args.check)
+    baseline = json.loads(BASELINE.read_text(encoding="utf-8"))
+    routes, links = build(args.site, check=args.check, baseline=baseline)
     print(f"[DONE] SHORT_PDF_URLS_PASS;routes={routes};linked={links};check={args.check}")
     return 0
 

@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 from collections import defaultdict
 from html import escape, unescape
+from html.parser import HTMLParser
 import os
 from pathlib import Path
 import re
@@ -21,14 +22,13 @@ else:  # Direct CLI invocation: python scripts/sync_materials.py
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "files" / "index.html"
-CARD = re.compile(
-    r'<section class="materials-group(?: materials-group--(?:wide|flow))*"'
-    r'(?: data-materials-subject="[^"]+")?>[\s\S]*?</section>'
+CARD = re.compile(r'<section\b[^>]*>[\s\S]*?</section\s*>', re.I)
+LINK = re.compile(
+    r"""(?P<before><a\b[^>]*?\shref\s*=\s*(?P<quote>["']))"""
+    r"""(?P<href>.*?)(?P<after>(?P=quote))""", re.I
 )
-LINK = re.compile(r'(?P<before><a\b[^>]*\bhref=")(?P<href>[^"]+)(?P<after>")')
 SINGLE_LINK_ITEM = re.compile(
-    r'<li\b[^>]*>\s*<a\b[^>]*\bhref="[^"]+"[^>]*>[\s\S]*?</a>\s*</li>',
-    re.I,
+    r'<li\b[^>]*>\s*<a\b[^>]*>[\s\S]*?</a>\s*</li>', re.I
 )
 AUTO = re.compile(
     r'\n?<!-- AUTO MATERIALS BEGIN -->[\s\S]*?<!-- AUTO MATERIALS END -->\n?'
@@ -36,7 +36,64 @@ AUTO = re.compile(
 VERSION = re.compile(r'(?i)(?:[._-]v\d+(?:[._]\d+)*)$')
 USEFUL_LINKS = re.compile(r'<!-- USEFUL LINKS BEGIN -->[\s\S]*?<!-- USEFUL LINKS END -->')
 LINKS_SOURCE = "robocze/links.md"
-MARKDOWN_LINK = re.compile(r'\[([^\]\n]+)\]\(([^)\s]+)\)')
+MARKDOWN_LINK = re.compile(r'\[([^\]\n]+)\]\(')
+
+
+class StartAttributes(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.attrs: dict[str, str | None] = {}
+
+    def handle_starttag(self, tag, attrs):
+        self.attrs = dict(attrs)
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+
+
+def start_attributes(html: str) -> dict[str, str | None]:
+    parser = StartAttributes()
+    parser.feed(html.split(">", 1)[0] + ">")
+    return parser.attrs
+
+
+def marker_errors(source: str, require_links: bool) -> list[str]:
+    errors = []
+    for name in ("AUTO MATERIALS", "USEFUL LINKS"):
+        markers = re.findall(r"<!-- " + name + r" (BEGIN|END) -->", source)
+        expected = ["BEGIN", "END"]
+        if markers != expected * (len(markers) // 2):
+            errors.append(f"Unbalanced {name} markers")
+        if name == "USEFUL LINKS" and (len(markers) > 2 or (require_links and not markers)):
+            errors.append("Expected exactly one USEFUL LINKS section")
+        if name == "AUTO MATERIALS":
+            for card in CARD.findall(source):
+                if card.count("<!-- AUTO MATERIALS BEGIN -->") > 1:
+                    errors.append("Duplicate AUTO MATERIALS section in card")
+    return errors
+
+
+def markdown_links(line: str, failures: list[str]):
+    """Read inline Markdown links with balanced parentheses; reject truncation."""
+    cursor = 0
+    while match := MARKDOWN_LINK.search(line, cursor):
+        start = match.end()
+        depth = 1
+        end = start
+        while end < len(line) and depth:
+            char = line[end]
+            if char.isspace():
+                break
+            if char == "(":
+                depth += 1
+            elif char == ")":
+                depth -= 1
+            end += 1
+        if depth:
+            failures.append(f"Malformed curated link: {line[start:]}")
+            return
+        yield match[1], line[start:end - 1]
+        cursor = end
 
 
 def render_useful_links(path: Path | None, failures: list[str]) -> str:
@@ -54,7 +111,7 @@ def render_useful_links(path: Path | None, failures: list[str]) -> str:
             blocks.extend([f"<h5>{escape(heading[1])}</h5>", "<ul>"])
             opened = True
             continue
-        for label, href in MARKDOWN_LINK.findall(line):
+        for label, href in markdown_links(line, failures):
             try:
                 parsed = urlsplit(href)
                 allowed = parsed.scheme in {"http", "https"} and bool(parsed.hostname) and not parsed.username
@@ -143,13 +200,21 @@ def render(
 ) -> tuple[str, list[str]]:
     """Regenerate HTML; optionally omit simple stale links in ephemeral CI builds."""
     files = inventory(materials)
+    failures = marker_errors(source, LINKS_SOURCE in files)
+    if failures:
+        return source, failures
     source = AUTO.sub("\n", source)
-    failures: list[str] = []
     seen: set[str] = set()
     subjects: set[str] = set()
+    card_count = 0
 
     def update_card(match: re.Match[str]) -> str:
+        nonlocal card_count
         card = match.group(0)
+        attrs = start_attributes(card)
+        if "materials-group" not in (attrs.get("class") or "").split():
+            return card
+        card_count += 1
         paths: set[str] = set()
 
         def fix_link(m: re.Match[str]) -> str:
@@ -167,7 +232,7 @@ def render(
                 href = href_for(path)
             seen.add(path)
             paths.add(path.split("/", 1)[0])
-            return m.group("before") + escape(href, quote=True) + m.group("after")
+            return m.group("before") + escape(unescape(href), quote=True) + m.group("after")
 
         if repair_missing:
             def remove_stale_item(m: re.Match[str]) -> str:
@@ -189,8 +254,7 @@ def render(
         if len({path.casefold() for path in paths}) > 1:
             failures.append(f"Mixed subject paths in one materials card: {sorted(paths)}")
         subjects.update(paths)
-        tag = re.search(r'data-materials-subject="([^"]+)"', card)
-        subject = unescape(tag.group(1)) if tag else next(iter(paths), None)
+        subject = attrs.get("data-materials-subject") or next(iter(paths), None)
         if subject:
             missing = sorted(
                 (name for name in files
@@ -234,7 +298,7 @@ def render(
             failures.append("Cannot locate end of materials grid")
         else:
             result = result[:close] + "\n".join(new_cards) + "\n" + result[close:]
-    if not CARD.search(source):
+    if not card_count:
         failures.append("No materials cards found")
     result = USEFUL_LINKS.sub(lambda _: render_useful_links(files.get(LINKS_SOURCE), failures), result)
     return result, failures
