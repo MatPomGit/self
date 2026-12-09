@@ -77,8 +77,7 @@ jobs:
       - name: Validate theme switching
         run: bash tests/theme_switcher_static_check.sh
       # Upload the exact checked files once; deploy job must not rebuild.
-      - name: Package validated website
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+      - name: Package and validate website
         run: |
           mkdir -p _site
           cp index.html 404.html _site/
