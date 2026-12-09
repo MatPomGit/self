@@ -87,6 +87,12 @@ jobs:
           python scripts/build_short_links.py --site _site
           touch _site/.nojekyll
           python scripts/validate_site.py --artifact _site
+      - name: Install browser smoke-test dependencies
+        run: |
+          python -m pip install "playwright==1.55.0"
+          python -m playwright install --with-deps chromium firefox
+      - name: Validate rendered materials in Chromium and Firefox
+        run: python tests/browser_materials.py --site _site
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
