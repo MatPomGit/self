@@ -85,3 +85,7 @@ aktualnych plików dla studentów jest `files/`.
   potem klasyfikacja rozmiarów i `python -m unittest discover -s tests -p "test_*.py" -v`.
   Po zmianach interfejsu również `node tests/test_materials_view.js` oraz
   `bash tests/theme_switcher_static_check.sh`.
+
+### Publication regression guards
+
+Before generators run, CI compiles all Python sources and checks authored JavaScript and inline scripts in active pages. The final packaged site is checked for local references and archive exclusion. The 225 already published PDF aliases are reserved in `scripts/pdf_route_baseline.json`; new PDFs receive deterministic path-derived suffixes. Reserved addresses are never assigned to another file. Removing or renaming a PDF retires its old address rather than redirecting it to a different document. Browser smoke tests also exercise the packaged page in headless Chromium and Firefox at 390px and 1440px, including PDF links, view and theme switching, and measured fragmentation of a long card. Reproduce with `python tests/browser_materials.py --site _site` after installing Playwright and its two browser engines.

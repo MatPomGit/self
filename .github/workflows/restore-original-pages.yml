@@ -20,6 +20,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Validate source syntax before generators
+        run: |
+          python -m compileall -q scripts tests
+          python scripts/validate_site.py --syntax
       - name: Install PDF page parser
         run: python -m pip install "pypdf>=5,<7" "numpy>=1.26,<3"
       - name: Validate source links before automatic index repair
@@ -73,8 +77,7 @@ jobs:
       - name: Validate theme switching
         run: bash tests/theme_switcher_static_check.sh
       # Upload the exact checked files once; deploy job must not rebuild.
-      - name: Package validated website
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+      - name: Package and validate website
         run: |
           mkdir -p _site
           cp index.html 404.html _site/
@@ -83,6 +86,13 @@ jobs:
           rm -rf _site/files/ignored
           python scripts/build_short_links.py --site _site
           touch _site/.nojekyll
+          python scripts/validate_site.py --artifact _site
+      - name: Install browser smoke-test dependencies
+        run: |
+          python -m pip install "playwright==1.55.0"
+          python -m playwright install --with-deps chromium firefox
+      - name: Validate rendered materials in Chromium and Firefox
+        run: python tests/browser_materials.py --site _site
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
