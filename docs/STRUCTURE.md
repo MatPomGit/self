@@ -53,12 +53,18 @@ aktualnych plików dla studentów jest `files/`.
 - Indeks zachowuje zwykły HTML, oba motywy i istniejące ścieżki pobierania.
   Responsywne kolumny CSS (zwykle cztery na szerokim ekranie, dwie na średnim,
   jedna na telefonie) równoważą wysokość i pozwalają kartom zajmować tylko
-  naturalnie potrzebne miejsce. Każda karta pozostaje w jednej kolumnie;
-  wyeliminowano układ z szerokimi kartami generującymi puste obszary.
+  naturalnie potrzebne miejsce. Krótkie karty pozostają w jednej kolumnie;
+  karta Robocze oraz karty zawierające podgrupę z co najmniej 20 widocznymi
+  pozycjami mogą się dzielić między kolumnami. Poszczególne odnośniki
+  i ich warianty formatów pozostają razem.
   Kolumny wewnątrz paneli mają zwartą, ograniczoną szerokość komórek, więc nazwy
   pozostają blisko siebie zamiast rozsuwać się na całą szerokość panelu. Mniejsze
   odstępy pionowe i poziome oraz zawijanie długich nazw zachowują czytelność.
   Układ działa bez dodatkowego JS.
+- Karta „Przydatne linki” jest generowana z `files/robocze/links.md`
+  (nagłówki pogrubione w Markdown i odnośniki HTTP/HTTPS). Jest niezależna
+  od filtrowania PDF i nie wymaga JavaScriptu. Nowe linki wystarczy dopisać
+  w tym pliku; generator indeksu aktualizuje kartę podczas publikacji.
 - Karty są uporządkowane tematycznie: programowanie, XR i robotyka,
   informatyka/neuronauka, psychologia oraz materiały ogólne.
   Odnośniki do wykładów są niebieskawe, do laboratoriów zielonkawe.

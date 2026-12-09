@@ -73,17 +73,16 @@ button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
 .theme-sun{display:none}
 :root[data-theme="dark"] .theme-sun{display:block}
 :root[data-theme="dark"] .theme-moon{display:none}
-/* Keep each panel heading with at least its first line of files.
-   Avoiding column breaks on the panel is stronger than break-after on h4:
-   in Chromium a following flex .materials-columns may otherwise start in
-   the next column, leaving only the title at the bottom of the previous one.
-   Oversized cards can still fragment when no column can contain them. */
+/* Keep compact cards together. Long cards use normal block and inline
+   formatting so the multicolumn layout can balance at complete link rows. */
 .materials-grid{columns:5 16rem;column-gap:7px;margin-top:6px}
 .materials-group{display:block;width:100%;min-width:0;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--surface);margin:0 0 7px;break-inside:avoid-column;page-break-inside:avoid;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .materials-group--wide{grid-column:auto}
-.materials-group--flow{display:block;break-inside:avoid-column}
+.materials-group--flow{display:block;break-inside:auto;page-break-inside:auto}
+.materials-group:has(.materials-list li:nth-child(20 of :not([hidden]))){break-inside:auto;page-break-inside:auto}
 .materials-group>h4,.materials-subgroup>h5{break-after:avoid-column;page-break-after:avoid}
-.materials-group--flow .materials-subgroup{break-inside:avoid-column}
+.materials-group--flow .materials-subgroup{break-inside:auto;page-break-inside:auto}
+.materials-group:has(.materials-list li:nth-child(20 of :not([hidden]))) .materials-subgroup:has(li:nth-child(20 of :not([hidden]))){break-inside:auto;page-break-inside:auto}
 .materials-columns{display:flex;flex-wrap:wrap;align-items:flex-start;gap:3px}
 .materials-columns>.materials-subgroup{flex:1 1 8rem;max-width:100%}
 /* Długie moduły korzystają z całej szerokości karty; krótsze mogą sąsiadować. */
@@ -91,6 +90,15 @@ button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
 .materials-subgroup{min-width:0;padding:2px 2px 2px;background:transparent;border:1px solid var(--subgroup-line);border-radius:4px;margin-top:2px;break-inside:avoid-column;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .materials-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;column-gap:4px;row-gap:0;align-items:baseline}
 .materials-list--dense{line-height:1.05}
+:is(.materials-group--flow,.materials-group:has(.materials-list li:nth-child(20 of :not([hidden])))) .materials-columns{display:block}
+:is(.materials-group--flow,.materials-group:has(.materials-list li:nth-child(20 of :not([hidden])))) .materials-list{display:block;orphans:2;widows:2}
+:is(.materials-group--flow,.materials-group:has(.materials-list li:nth-child(20 of :not([hidden])))) .materials-list li{display:inline-block;vertical-align:baseline;margin-inline-end:2px}
+:is(.materials-group--flow,.materials-group:has(.materials-list li:nth-child(20 of :not([hidden])))) .materials-list li.materials-row--variants{display:inline-flex}
+.materials-links-card{padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--surface);margin:0 0 7px;break-inside:avoid-column}
+.materials-links-card h5{margin:4px 0 1px}
+.materials-links-card ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:0 4px}
+.materials-links-card a{display:inline-block;color:var(--accent);font-size:.7rem;line-height:1.12;padding:1px 2px;border-radius:4px}
+.materials-links-card a:hover{background:var(--hover)}
 .materials-list li{flex:0 1 auto;min-width:0;max-width:100%;break-inside:avoid}
 .materials-list a{display:block;min-width:0;max-width:100%;padding:1px 1px;border-radius:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.12;font-size:.7rem}
 .materials-list a:hover{background:var(--hover)}
@@ -498,6 +506,55 @@ button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
 <li><a href="seminaria-dyplomowe/weiiszablon.tex" download title="Szablon WEiI · TeX">Szablon WEiI · TeX</a></li>
 </ul></section>
 
+
+<!-- USEFUL LINKS BEGIN -->
+<section class="materials-links-card">
+<h4>Przydatne linki</h4>
+<h5>Bibliometria i analiza publikacji</h5>
+<ul>
+<li><a href="https://openalex.org/">OpenAlex</a></li>
+<li><a href="https://www.vosviewer.com/">VOSviewer</a></li>
+<li><a href="https://www.citnetexplorer.nl/">CitNetExplorer</a></li>
+</ul>
+<h5>Środowiska programistyczne</h5>
+<ul>
+<li><a href="https://winpython.github.io/">WinPython</a></li>
+</ul>
+<h5>Projektowanie eksperymentów</h5>
+<ul>
+<li><a href="https://lab.js.org/">lab.js</a></li>
+<li><a href="https://labjs.felixhenninger.com/">lab.js online</a></li>
+<li><a href="https://psychopy.org/">PsychoPy</a></li>
+<li><a href="https://github.com/open-cogsci/OpenSesame">OpenSesame</a></li>
+<li><a href="https://osdoc.cogsci.nl/4.1/tutorials/beginner/#about-opensesame">Gaze cuing</a></li>
+<li><a href="https://kvonholzen.github.io/Tutorials_Open_Sesame_Lexical_decision.html">Lexical decision</a></li>
+<li><a href="https://kvonholzen.github.io/Tutorials.html">other</a></li>
+</ul>
+<h5>Platformy eksperymentalne online</h5>
+<ul>
+<li><a href="https://www.jatos.org/Whats-JATOS.html">JATOS</a></li>
+<li><a href="https://mindprobe.eu/">MindProbe</a></li>
+<li><a href="https://pavlovia.org/">pavlovia.org</a></li>
+<li><a href="https://github.com/psychopy/psychojs">PsychoJS</a></li>
+<li><a href="https://osdoc.cogsci.nl/3.3/manual/osweb/osweb/">OSWeb</a></li>
+</ul>
+<h5>Eye-tracking i mouse-tracking</h5>
+<ul>
+<li><a href="https://www.pygaze.org/pep/">PyGaze</a></li>
+<li><a href="https://webgazer.cs.brown.edu/">WebGazer.js</a></li>
+<li><a href="https://github.com/PascalKieslich/mousetrap-os">mousetrap-os</a></li>
+<li><a href="https://www.hse.ru/data/2018/12/04/1144130740/Eye%20tracking%20and%20Open%20Sesame.pdf">Eye tracking</a></li>
+</ul>
+<h5>Analiza sygnałów i neuroinformatyka</h5>
+<ul>
+<li><a href="https://kvonholzen.github.io/files/eeglab%20steps_speech.pdf">eegLab</a></li>
+<li><a href="https://pypi.org/project/neurokit2/">NeuroKit2</a></li>
+<li><a href="https://briansimulator.org/">Brian2</a></li>
+<li><a href="https://www.fon.hum.uva.nl/praat/">Praat</a></li>
+<li><a href="https://www.gouskova.com/2016/09/03/praat-tutorial/">Praat tutorial</a></li>
+</ul>
+</section>
+<!-- USEFUL LINKS END -->
 
 <section class="materials-group materials-group--flow">
 <h4>Robocze</h4>
