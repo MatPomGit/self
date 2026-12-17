@@ -795,7 +795,7 @@
         }
         const intro=makeElement('p','',tr('Postęp szacunkowy; czasopisma docelowe mogą ulec zmianie. Punktacja według wykazu 2024, jeśli zweryfikowana.'));
         const list=document.createElement('ol');list.className='manuscript-list';
-        entries.sort((a,b)=>b.progress-a.progress).forEach(entry=>{
+        entries.sort((a,b)=>(b.progress??-1)-(a.progress??-1)).forEach(entry=>{
           const item=document.createElement('li');
           const title=makeElement('strong','manuscript-title',entry.title);
           const project=makeElement('div','manuscript-project');
@@ -814,7 +814,7 @@
           const track=makeElement('div','manuscript-track');
           const bar=document.createElement('progress');bar.max=100;bar.value=entry.progress;
           bar.setAttribute('aria-label',tr('Szacunkowy postęp: ')+entry.title);
-          track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));
+          if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{track.append(makeElement('span','manuscript-percent',entry.status||''));}
           const heading=makeElement('div','manuscript-heading');
           heading.append(title,track);
           meta.append(project,journal);
