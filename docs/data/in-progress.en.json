@@ -105,42 +105,42 @@
   },
   "MSC-NDD-P01": {
     "title": "Context-aware multimodal fusion architecture for neurodevelopmental disorders",
-    "description": "Research topic: Context-aware multimodal fusion architecture for neurodevelopmental disorders. Stage: revision.",
+    "description": "A context-aware multimodal fusion architecture for neurodevelopmental research. Planned validation assesses improvements in predicting independently coded task re-engagement.",
     "status": "Revision",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-NDD-P02": {
     "title": "Contextual modelling of children's behaviour in Montessori environments",
-    "description": "Research topic: Contextual modelling of children's behaviour in Montessori environments. Stage: analysis preparation.",
+    "description": "Contextual modelling of children's behaviour in Montessori environments, with the proposed primary endpoint defined as goal re-engagement events per hour of observed activity.",
     "status": "Analysis preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P01": {
     "title": "From deserving suffering to imposing sacrifices on others: a theoretical account",
-    "description": "Conceptual article comparing mechanisms of suffering deservingness and imposing hardship on others, proposing a taxonomy and a fairness-sensitive counterfactual rule.",
+    "description": "A conceptual article comparing mechanisms of deserved suffering and imposed hardship. Its taxonomy distinguishes social roles, fairness of alternatives, judgement, intention and choice. No new participant data or causal evidence are reported.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P02": {
     "title": "Fear of happiness, fear of the future and avoidance of personal cost",
-    "description": "Comparison of uncertainty avoidance, expected loss, effort valuation and moralised self-punishment models. Companion simulations exist; no new participant data are reported.",
+    "description": "Comparison of models of avoidable self-cost: anticipated loss, uncertainty avoidance, effort valuation and moralised self-punishment. Exploratory companion simulations exist, but the manuscript reports neither numerical simulation results nor participant data.",
     "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P03": {
     "title": "Religiosity, moral norms, punishment and compassion",
-    "description": "Scoping review protocol and taxonomy of religious beliefs, punishment, compassion and agency attribution. Screening and data extraction remain pending.",
+    "description": "A conceptual synthesis of religiosity, moral beliefs, compassion and attribution of responsibility for punishment. A scoping review protocol and provisional taxonomy are presented; systematic screening and data extraction remain pending.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P06": {
     "title": "Agent-based modelling of punishment and compassion in social networks",
-    "description": "Agent-based model of suffering norms, punishment, reparation and aid, incorporating fairness, resources and compassion. A simulation prototype exists; numerical results are not reported in the manuscript.",
+    "description": "Agent-based modelling of punishment, unjust burden transfer, reparation and relief. An exploratory network prototype exists; sensitivity and observational-equivalence analyses are planned. The manuscript reports no numerical results or human data.",
     "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
