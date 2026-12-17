@@ -1927,5 +1927,31 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false
+  },
+  {
+    "id": "MSC-HRI-P05",
+    "project": "arc-robo",
+    "projectUrl": "https://github.com/MatPomGit/arc-robo",
+    "title": "Benchmark multimodalnej predykcji bezpieczeństwa HRI",
+    "progress": null,
+    "status": "Warunkowy",
+    "researchStage": "CONDITIONAL",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "journal": "Do ustalenia",
+    "ministerialPoints": null,
+    "journalConfirmed": false
+  },
+  {
+    "id": "MSC-HRI-P06",
+    "project": "arc-robo",
+    "projectUrl": "https://github.com/MatPomGit/arc-robo",
+    "title": "Walidacja real-to-sim digital twin dla bezpieczeństwa humanoida",
+    "progress": null,
+    "status": "Warunkowy",
+    "researchStage": "CONDITIONAL",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "journal": "Do ustalenia",
+    "ministerialPoints": null,
+    "journalConfirmed": false
   }
 ]
