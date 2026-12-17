@@ -832,7 +832,8 @@
           const heading=makeElement('div','manuscript-heading');
           heading.append(title,track);
           meta.append(project);if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
-          item.append(heading,meta);if(entry.description)item.append(description);list.append(item);
+          if(!entry.description)description.hidden=true;
+          item.append(heading,meta,description);list.append(item);
         });
         sections.append(list);
         }
