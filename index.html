@@ -793,9 +793,23 @@
           if(!translationResponse.ok)throw new Error('HTTP '+translationResponse.status);
           entries=i18n.translateManuscripts(entries,await translationResponse.json());
         }
-        const intro=makeElement('p','',tr('Postęp szacunkowy; czasopisma docelowe mogą ulec zmianie. Punktacja według wykazu 2024, jeśli zweryfikowana.'));
+        const en=i18n.language==='en';
+        const intro=makeElement('p','',en?'Research stages reflect source records; publication venues are optional.':'Etapy badań wynikają z rejestrów źródłowych; czasopisma są informacją opcjonalną.');
+        const groups=[['active',en?'Research in progress':'Badania w realizacji'],['planned',en?'Planned manuscripts':'Planowane manuskrypty'],['conditional',en?'Conditional and deferred projects':'Projekty warunkowe i wstrzymane'],['concept',en?'Research concepts':'Koncepcje badawcze']];
+        const classify=entry=>{
+          const stage=String(entry.researchStage||'').toUpperCase();
+          if(/HOLD|CONDITIONAL|DEFER/.test(stage))return 'conditional';
+          if(/CANDIDATE|IDEA/.test(stage))return 'concept';
+          if(/^(ACTIVE|REVIEW_IN_PROGRESS|METHODS_DRAFT|REVISION|PREANALYSIS|SYNTHETIC_ONLY|DRAFT)$/.test(stage))return 'active';
+          return 'planned';
+        };
+        const sections=document.createDocumentFragment();
+        for(const [key,label] of groups){
+        const members=entries.filter(entry=>classify(entry)===key);
+        if(!members.length)continue;
+        sections.append(makeElement('h3','',label+' ('+members.length+')'));
         const list=document.createElement('ol');list.className='manuscript-list';
-        entries.sort((a,b)=>(b.progress??-1)-(a.progress??-1)).forEach(entry=>{
+        members.sort((a,b)=>a.project.localeCompare(b.project)||a.id.localeCompare(b.id)).forEach(entry=>{
           const item=document.createElement('li');
           const title=makeElement('strong','manuscript-title',entry.title);
           const project=makeElement('div','manuscript-project');
@@ -803,7 +817,7 @@
           const projectLink=makeElement(projectUrl?'a':'span','',entry.project.toUpperCase());
           if(projectUrl){projectLink.href=projectUrl;projectLink.target='_blank';projectLink.rel='noopener noreferrer';}
           const next=makeElement('span','manuscript-next',tr('Następny krok: ')+entry.nextStep);
-          project.append(projectLink,document.createTextNode(', '),next);
+          project.append(projectLink);if(entry.nextStep)project.append(document.createTextNode(', '),next);
           const meta=makeElement('div','manuscript-meta');
           const description=makeElement('p','manuscript-description',entry.description);
           const journal=makeElement('div','manuscript-journal',tr('Docelowe czasopismo: '));
@@ -817,10 +831,12 @@
           if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{track.append(makeElement('span','manuscript-percent',entry.status||''));}
           const heading=makeElement('div','manuscript-heading');
           heading.append(title,track);
-          meta.append(project,journal);
-          item.append(heading,meta,description);list.append(item);
+          meta.append(project);if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
+          item.append(heading,meta);if(entry.description)item.append(description);list.append(item);
         });
-        target.replaceChildren(intro,list);
+        sections.append(list);
+        }
+        target.replaceChildren(intro,sections);
       }catch(error){
         target.textContent=tr('Nie udało się wczytać planowanych manuskryptów.');
         console.error(error);
