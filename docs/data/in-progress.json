@@ -465,7 +465,7 @@
     "description": "Planowana ocena rozpoznawania stanów afektywnych z ograniczonej liczby kanałów EEG między zbiorami danych i montażami.",
     "journal": "Biomedical Signal Processing and Control",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control",
     "ministerialPoints": 140,
@@ -487,7 +487,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1746-8094",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-ai/config/papers-v2.json"
   },
   {
     "id": "MSC-AFFECT-P02",
@@ -498,7 +501,7 @@
     "description": "Planowana ocena fuzji multimodalnej przy brakujących modalnościach i niepewnych pomiarach, z uwzględnieniem kalibracji.",
     "journal": "Information Fusion",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
     "ministerialPoints": 200,
@@ -520,7 +523,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1566-2535",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "planned",
+    "publicationStage": "concept",
+    "stageEvidence": "arc-ai/config/papers-v2.json"
   },
   {
     "id": "MSC-AFFECT-P03",
@@ -531,7 +537,7 @@
     "description": "Planowane modelowanie indywidualnego obciążenia poznawczego z uwzględnieniem zmian sygnałów między sesjami.",
     "journal": "IEEE Transactions on Affective Computing",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.computer.org/csdl/journal/ta",
     "ministerialPoints": 140,
@@ -553,7 +559,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1949-3045",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "planned",
+    "publicationStage": "concept",
+    "stageEvidence": "arc-ai/config/papers-v2.json"
   },
   {
     "id": "MSC-AFFECT-P04",
@@ -564,7 +573,7 @@
     "description": "Planowana ocena lokalnej analizy zachowania twarzy bez utrwalania surowych nagrań.",
     "journal": "Pattern Recognition Letters",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
     "ministerialPoints": 100,
@@ -586,7 +595,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0167-8655",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "planned",
+    "publicationStage": "concept",
+    "stageEvidence": "arc-ai/config/papers-v2.json"
   },
   {
     "id": "MSC-AFFECT-P06",
@@ -597,7 +609,7 @@
     "description": "Planowane porównanie strategii adaptacji trudności gry sterowanych niepewnością modelu.",
     "journal": "Entertainment Computing",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/entertainment-computing",
     "ministerialPoints": 70,
@@ -619,7 +631,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1875-9521",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "planned",
+    "publicationStage": "concept",
+    "stageEvidence": "arc-ai/config/papers-v2.json"
   },
   {
     "id": "MSC-AFFECT-P08",
@@ -630,7 +645,7 @@
     "description": "Planowana ocena odporności przetwarzania multimodalnego na CPU/GPU przy ograniczeniach czasu rzeczywistego.",
     "journal": "IEEE Access",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieeeaccess.ieee.org/",
     "ministerialPoints": 100,
@@ -652,7 +667,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "2169-3536",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-ai/config/papers-v2.json"
   },
   {
     "id": "MSC-AR-P01",
@@ -1701,5 +1719,20 @@
     "researchStage": "OPTIONAL_HOLD",
     "stageEvidence": "arc-robo/config/manuscript-owners.json",
     "nextGate": "G08_independent_calibration_uncertainty_coverage_and_novelty"
+  },
+  {
+    "id": "MSC-HUM-P01",
+    "project": "arc-robo",
+    "projectUrl": "https://github.com/MatPomGit/arc-robo",
+    "title": "Paradoks nadmiarowej śrubki",
+    "description": "Badanie obliczeniowe wartości niezależnej kontroli operacji montażowej przy niejednoznacznym bilansie części.",
+    "progress": null,
+    "status": "Manuskrypt roboczy; badanie obliczeniowe wykonane",
+    "researchStage": "DRAFT",
+    "stageEvidence": "arc-robo/manuscripts/MSC-HUM-P01/README.md",
+    "nextStep": "Zweryfikować źródła, PDF v1.4.1 i przeprowadzić niezależny odbiór naukowy.",
+    "journal": "Do ustalenia",
+    "ministerialPoints": null,
+    "journalConfirmed": false
   }
 ]
