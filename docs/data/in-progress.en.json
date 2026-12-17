@@ -774,5 +774,15 @@
     "title": "Neuroscientific explanations of harm and limits of reverse inference",
     "status": "Study plan",
     "journal": "To be determined"
+  },
+  "MSC-HRI-P05": {
+    "title": "Benchmark for multimodal HRI safety prediction",
+    "status": "Conditional",
+    "journal": "To be determined"
+  },
+  "MSC-HRI-P06": {
+    "title": "Real-to-sim digital twin validation for humanoid safety",
+    "status": "Conditional",
+    "journal": "To be determined"
   }
 }
