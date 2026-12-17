@@ -232,7 +232,7 @@
   },
   "MSC-AFFECT-P07": {
     "title": "Hand and gaze intent for safe robot teleoperation",
-    "description": "Research topic: Hand and gaze intent for safe robot teleoperation. Stage: planned.",
+    "description": "Planned evaluation of hand-gesture and screen-gaze teleoperation with an independent deterministic motion-safety governor. ROS 2/Gazebo experiments include conflicting commands, packet loss and missing observations; outcomes include task completion and P99 abort latency. No experimental estimates are reported.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
@@ -365,9 +365,10 @@
   },
   "MSC-S4D-P01": {
     "title": "4D semantic tokens for UAV navigation in GNSS-degraded environments",
-    "description": "Research topic: 4D semantic tokens for UAV navigation in GNSS-degraded environments. Stage: manuscript draft.",
+    "description": "UAV navigation architecture for GNSS-degraded environments using persistent semantic 4D tokens, a hierarchical spatiotemporal transformer and risk-, energy- and information-aware planning. The manuscript formalises the model and comparative protocol; confirmatory validation remains pending.",
     "status": "Manuscript draft",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Freeze benchmark and conduct field or field-analog validation.",
+    "journal": "Journal of Field Robotics"
   },
   "MSC-MUS-P01": {
     "title": "A theoretical model of AIM-ER",
