@@ -448,8 +448,11 @@
     "nextStep": "Refine the research plan.",
     "journal": "To be determined"
   },
-  "arc-dera-hri-P01": {
+  "MSC-DERA-P01": {
     "description": "Planned psychometric validation of an affective human–robot interaction questionnaire, covering factor structure, reliability and validity.",
-    "nextStep": "Prepare the pilot study protocol and psychometric analysis plan before recruitment."
+    "nextStep": "Prepare the pilot study protocol and psychometric analysis plan before recruitment.",
+    "title": "Factor structure and validity of DERA-HRI for assessing humanoid interaction experience",
+    "status": "Concept; validation data required",
+    "journal": "Behavior Research Methods"
   }
 }
