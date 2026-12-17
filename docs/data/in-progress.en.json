@@ -235,85 +235,92 @@
     "title": "Hand and gaze intent for safe robot teleoperation",
     "description": "Planned evaluation of hand-gesture and screen-gaze teleoperation with an independent deterministic motion-safety governor. ROS 2/Gazebo experiments include conflicting commands, packet loss and missing observations; outcomes include task completion and P99 abort latency. No experimental estimates are reported.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Robotics and Autonomous Systems"
   },
   "MSC-HRI-P01": {
     "title": "Scene-level multi-person risk fields for predictive humanoid safety",
     "description": "Scene-aware predictive risk architecture combining joint human-motion forecasts with independent physical protection. A reduced ROS 2 supervisor is available; physical validation remains pending.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined"
+    "journal": "Robotics and Autonomous Systems"
   },
   "MSC-HRI-P02": {
     "title": "Estimating awareness, intent and interaction addressees in human-humanoid interaction",
     "description": "Distinguishes robot awareness, interaction intention, communication addressee and future motion. Planned validation includes probabilistic calibration and independent annotations.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined"
+    "journal": "International Journal of Social Robotics"
   },
   "MSC-HRI-P03": {
     "title": "Payload dynamics and swept manipulator geometry in humanoid collision assessment",
     "description": "Payload-aware manipulation risk model incorporating swept geometry, mass and inertia. Planned experiments compare object-aware and reduced models; mechanical proxies are not injury probabilities.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined"
+    "journal": "Robotics and Autonomous Systems"
   },
   "MSC-HRI-P04": {
     "title": "Human reachability calibration under distribution shift and time constraints",
     "description": "Online calibration of probabilistic human-motion forecasts and adaptive computation. Planned evaluation covers coverage, predictive-set sharpness and latency under distribution shift.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined"
+    "journal": "Reliability Engineering & System Safety"
   },
   "MSC-HRI-P07": {
     "title": "Runtime assurance and fault-tolerant safety guarantees",
     "description": "Runtime assurance architecture with an independent safety envelope, validity monitors and fallback states. Validation plans include invariant checks and fault injection.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined"
+    "journal": "Reliability Engineering & System Safety"
   },
   "MSC-HRI-P08": {
     "title": "Perceived and objective safety of human-humanoid contact",
     "description": "Planned repeated-measures study linking perceived safety, trust and comfort to objective humanoid telemetry. Ethics approval and piloting are required.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined"
+    "journal": "International Journal of Social Robotics"
   },
   "MSC-RGBT-P01": {
     "title": "Annotated object footprint in LWIR and detection recall",
     "description": "Association between annotated vehicle footprint in LWIR imagery and detection recall at a locked false-alert operating point. Bounding-box size is not native optical resolution. No admitted empirical results.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Sensors"
   },
   "MSC-RGBT-P02": {
     "title": "Exposure registration and synchronisation for RGB/IR fusion",
     "description": "Evaluation of RGB/LWIR exposure-time alignment and spatial registration against unsynchronised and single-modality detection baselines. Prospective study.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "IEEE Transactions on Instrumentation and Measurement"
   },
   "MSC-RGBT-P03": {
     "title": "On-device RGB/LWIR processing costs: memory, latency and energy",
     "description": "Measurement of end-to-end RGB/LWIR processing energy in joules per frame under fixed recall, false-alert and latency constraints, using target-device power instrumentation.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "IEEE Transactions on Instrumentation and Measurement"
   },
   "MSC-RGBT-P04": {
     "title": "Detection robustness under degraded or missing modalities",
     "description": "Evaluation of failure-aware selective prediction under dropout, stale frames and image degradation. Primary endpoint: worst-stratum miss rate under false-alert and coverage constraints.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Image and Vision Computing"
   },
   "MSC-RGBT-P05": {
     "title": "Detector transfer across sensors and domains",
     "description": "Evaluation of RGB/LWIR detector adaptation to independent sensors and domains without held-out annotations. Primary endpoint: out-of-domain recall loss at a matched false-positive operating point.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Image and Vision Computing"
   },
   "MSC-RGBT-P06": {
     "title": "Object identity tracking in RGB/LWIR imagery",
     "description": "Evaluation of modality-aware temporal association during occlusion and intermittent sensing. Planned metrics include identity switches per trajectory, IDF1 and HOTA where annotations permit.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Image and Vision Computing"
   },
   "MSC-RVI-P01": {
     "title": "Reproducible inspection benchmark from nominal to challenging scenes",
@@ -326,43 +333,50 @@
     "title": "Robust target instance localisation amid distractors",
     "description": "Planned study of robust instance-level object localisation in multi-object environments using a humanoid robot. A manuscript template is available.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Image and Vision Computing"
   },
   "MSC-RVI-P03": {
     "title": "Whole-body humanoid kinematic constraints in viewpoint planning",
     "description": "Whole-body-aware viewpoint and path planning for humanoid inspection. A manuscript template is available without reported findings.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "IEEE Robotics and Automation Letters"
   },
   "MSC-RVI-P04": {
     "title": "Active visual coverage of partially unknown inspection scenes",
     "description": "Planned investigation of uncertainty-aware active visual coverage of partially unknown objects.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Robotics and Autonomous Systems"
   },
   "MSC-RVI-P05": {
     "title": "Repeatability of image acquisition and robot pose",
     "description": "Planned evaluation of humanoid locomotion and camera pose effects on visual acquisition repeatability.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "IEEE Transactions on Instrumentation and Measurement"
   },
   "MSC-RVI-P06": {
     "title": "Closed-loop quality-controlled image acquisition",
     "description": "Planned investigation of closed-loop quality-aware image acquisition for autonomous robotic inspection.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "IEEE Transactions on Instrumentation and Measurement"
   },
   "MSC-RVI-P07": {
     "title": "Evaluation of inspection strategy transfer from simulation to reality",
     "description": "Planned evaluation of simulation-to-real transfer in autonomous humanoid visual inspection.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "IEEE Transactions on Robot Learning"
   },
   "MSC-RVI-P08": {
     "title": "Field validation of autonomous versus manual inspection",
     "description": "Planned experimental evaluation of autonomous humanoids for standardised visual documentation. A manuscript template is available.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "journal": "Robotics and Autonomous Systems"
   },
   "MSC-S4D-P01": {
     "title": "4D semantic tokens for UAV navigation in GNSS-degraded environments",
