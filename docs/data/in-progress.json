@@ -1213,7 +1213,11 @@
       "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "3070-1120",
+    "pointsBasis": "Not listed in 2024 register; journal launched 2026-03-30",
+    "pointsEvidence": "https://www.ieee-ras.org/new-journal-launch-ieee-transactions-on-robot-learning-t-rl/",
+    "pointsStatus": "not_listed_2024"
   },
   {
     "id": "MSC-RVI-P08",
