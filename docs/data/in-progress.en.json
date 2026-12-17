@@ -60,7 +60,11 @@
     "description": "Assessment of the incremental predictive value of hand kinematics beyond basic movement parameters for cognitive demands. Randomised repeated trials in 1–3 individuals and held-out session validation are proposed; empirical results are unavailable.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Behavior Research Methods"
+    "journal": "Behavior Research Methods",
+    "legacyRecord": {
+      "description": "Use of hand kinematics to assess movement quality and task demand. The planned outputs are a model and a set of movement features.",
+      "nextStep": "Define movement tasks and measurable hand kinematic features."
+    }
   },
   "MSC-ATTACH-P01": {
     "title": "A theory of dynamic attachment regulation in adults",
@@ -150,37 +154,61 @@
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
     "description": "Planned evaluation of sparse-channel EEG affect recognition across datasets and montages.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "legacyRecord": {
+      "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
+      "nextStep": "Select two compatible public EEG datasets and define a cross-montage transfer protocol."
+    }
   },
   "MSC-AFFECT-P02": {
     "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
     "description": "Planned evaluation of multimodal fusion under missing modalities and uncertain measurements, including calibration.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "legacyRecord": {
+      "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
+      "nextStep": "Select a licensed multimodal dataset and plan missing-modality scenarios."
+    }
   },
   "MSC-AFFECT-P03": {
     "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
     "description": "Planned personalised workload modelling accounting for signal drift across sessions.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "legacyRecord": {
+      "description": "Analysis of signal and cognitive workload changes between sessions. The planned outputs are an adaptive individual model and a validation protocol.",
+      "nextStep": "Prepare a repeated-session schedule and a signal drift assessment procedure."
+    }
   },
   "MSC-AFFECT-P04": {
     "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
     "description": "Planned evaluation of on-device facial behaviour analysis without retaining raw recordings.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "legacyRecord": {
+      "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
+      "nextStep": "Freeze the on-device test scenario without recording retention."
+    }
   },
   "MSC-AFFECT-P06": {
     "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
     "description": "Planned comparison of game difficulty adaptation strategies governed by model uncertainty.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "legacyRecord": {
+      "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
+      "nextStep": "Prepare an N-of-1 experiment comparing difficulty adaptation rules."
+    }
   },
   "MSC-AFFECT-P08": {
     "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
     "description": "Planned evaluation of fault-tolerant multimodal CPU/GPU processing under real-time constraints.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Verify the current stage and next milestone.",
+    "legacyRecord": {
+      "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
+      "nextStep": "Define identical CPU/GPU test workloads and failure metrics."
+    }
   },
   "MSC-AR-P01": {
     "title": "Adaptive HUD information density and task errors in AR",
@@ -236,7 +264,11 @@
     "description": "Planned evaluation of hand-gesture and screen-gaze teleoperation with an independent deterministic motion-safety governor. ROS 2/Gazebo experiments include conflicting commands, packet loss and missing observations; outcomes include task completion and P99 abort latency. No experimental estimates are reported.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Robotics and Autonomous Systems"
+    "journal": "Robotics and Autonomous Systems",
+    "legacyRecord": {
+      "description": "Integration of gaze direction and hand motion for safe robot control. The planned outputs are a demonstrator and fail-safe mechanism tests.",
+      "nextStep": "Build a safe ROS 2/Gazebo scenario with emergency-stop tests."
+    }
   },
   "MSC-HRI-P01": {
     "title": "Scene-level multi-person risk fields for predictive humanoid safety",
@@ -285,105 +317,165 @@
     "description": "Association between annotated vehicle footprint in LWIR imagery and detection recall at a locked false-alert operating point. Bounding-box size is not native optical resolution. No admitted empirical results.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Sensors"
+    "journal": "Sensors",
+    "legacyRecord": {
+      "description": "Study of the effects of resolution and optical geometry on object detection. The planned outputs are observability limits and a set of experiments.",
+      "nextStep": "Confirm data sources with reference annotations and run the first resolution experiment."
+    }
   },
   "MSC-RGBT-P02": {
     "title": "Exposure registration and synchronisation for RGB/IR fusion",
     "description": "Evaluation of RGB/LWIR exposure-time alignment and spatial registration against unsynchronised and single-modality detection baselines. Prospective study.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "IEEE Transactions on Instrumentation and Measurement"
+    "journal": "IEEE Transactions on Instrumentation and Measurement",
+    "legacyRecord": {
+      "description": "Comparison of RGB and thermal image fusion with synchronisation and scene changes. The planned output is an evaluated modality integration method.",
+      "nextStep": "Finalise the RGB–LWIR pairing protocol and prepare a reliably synchronised dataset."
+    }
   },
   "MSC-RGBT-P03": {
     "title": "On-device RGB/LWIR processing costs: memory, latency and energy",
     "description": "Measurement of end-to-end RGB/LWIR processing energy in joules per frame under fixed recall, false-alert and latency constraints, using target-device power instrumentation.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "IEEE Transactions on Instrumentation and Measurement"
+    "journal": "IEEE Transactions on Instrumentation and Measurement",
+    "legacyRecord": {
+      "description": "Measurements of latency, memory and energy consumption on an edge device. The planned outputs are a performance profile and trade-off analysis.",
+      "nextStep": "Select a physical computing platform and start latency and memory measurements."
+    }
   },
   "MSC-RGBT-P04": {
     "title": "Detection robustness under degraded or missing modalities",
     "description": "Evaluation of failure-aware selective prediction under dropout, stale frames and image degradation. Primary endpoint: worst-stratum miss rate under false-alert and coverage constraints.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Image and Vision Computing"
+    "journal": "Image and Vision Computing",
+    "legacyRecord": {
+      "description": "Tests of sensor degradation and failure with controlled detection error risk. The planned outputs are failure detection and selective prediction mechanisms.",
+      "nextStep": "Define realistic RGB/LWIR failure scenarios and a false alarm budget."
+    }
   },
   "MSC-RGBT-P05": {
     "title": "Detector transfer across sensors and domains",
     "description": "Evaluation of RGB/LWIR detector adaptation to independent sensors and domains without held-out annotations. Primary endpoint: out-of-domain recall loss at a matched false-positive operating point.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Image and Vision Computing"
+    "journal": "Image and Vision Computing",
+    "legacyRecord": {
+      "description": "Assessment of model transfer between RGB and thermal cameras. The planned output is a cross-device validation protocol.",
+      "nextStep": "Obtain data from an independent physical sensor for cross-device validation."
+    }
   },
   "MSC-RGBT-P06": {
     "title": "Object identity tracking in RGB/LWIR imagery",
     "description": "Evaluation of modality-aware temporal association during occlusion and intermittent sensing. Planned metrics include identity switches per trajectory, IDF1 and HOTA where annotations permit.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Image and Vision Computing"
+    "journal": "Image and Vision Computing",
+    "legacyRecord": {
+      "description": "Study of tracking stability during occlusions and temporary modality loss. The planned output is a method for associating identities between frames.",
+      "nextStep": "Obtain RGB–LWIR sequences with object identity labels over time."
+    }
   },
   "MSC-RVI-P01": {
     "title": "Reproducible inspection benchmark from nominal to challenging scenes",
     "description": "Reproducible simulation benchmark for robotic inspection viewpoint planning. ICAISC manuscript v1.5.1 reports exploratory budget comparisons, coverage regret and sensitivity analysis; physical validation is not included.",
     "status": "Planned",
     "nextStep": "Evidence audit and submission decision.",
-    "journal": "ICAISC 2027 (conditional)"
+    "journal": "ICAISC 2027 (conditional)",
+    "legacyRecord": {
+      "description": "Comparison of robotic inspection methods in controlled simulation scenarios. The planned outputs are a reproducible benchmark and quality metrics.",
+      "nextStep": "Run a reproducible benchmark with a frozen scene configuration and collect initial results."
+    }
   },
   "MSC-RVI-P02": {
     "title": "Robust target instance localisation amid distractors",
     "description": "Planned study of robust instance-level object localisation in multi-object environments using a humanoid robot. A manuscript template is available.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Image and Vision Computing"
+    "journal": "Image and Vision Computing",
+    "legacyRecord": {
+      "description": "Tests of locating a specified object among similar items. The planned outputs are a localisation algorithm and a set of test scenes.",
+      "nextStep": "Define the objects, test scenes and localisation metrics."
+    }
   },
   "MSC-RVI-P03": {
     "title": "Whole-body humanoid kinematic constraints in viewpoint planning",
     "description": "Whole-body-aware viewpoint and path planning for humanoid inspection. A manuscript template is available without reported findings.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "IEEE Robotics and Automation Letters"
+    "journal": "IEEE Robotics and Automation Letters",
+    "legacyRecord": {
+      "description": "Camera pose and route planning that accounts for the humanoid's entire body. The planned output is a planner for safe observation poses.",
+      "nextStep": "Freeze the kinematic model and the camera pose planner constraints."
+    }
   },
   "MSC-RVI-P04": {
     "title": "Active visual coverage of partially unknown inspection scenes",
     "description": "Planned investigation of uncertainty-aware active visual coverage of partially unknown objects.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Robotics and Autonomous Systems"
+    "journal": "Robotics and Autonomous Systems",
+    "legacyRecord": {
+      "description": "Active selection of views with incomplete knowledge of object geometry. The planned output is a coverage and uncertainty assessment procedure.",
+      "nextStep": "Formalise object observation coverage and uncertainty metrics."
+    }
   },
   "MSC-RVI-P05": {
     "title": "Repeatability of image acquisition and robot pose",
     "description": "Planned evaluation of humanoid locomotion and camera pose effects on visual acquisition repeatability.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "IEEE Transactions on Instrumentation and Measurement"
+    "journal": "IEEE Transactions on Instrumentation and Measurement",
+    "legacyRecord": {
+      "description": "Measurement of the effects of gait and camera pose on image repeatability. The planned outputs are acquisition recommendations and error metrics.",
+      "nextStep": "Prepare a repeated-measurement protocol for camera pose during locomotion."
+    }
   },
   "MSC-RVI-P06": {
     "title": "Closed-loop quality-controlled image acquisition",
     "description": "Planned investigation of closed-loop quality-aware image acquisition for autonomous robotic inspection.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "IEEE Transactions on Instrumentation and Measurement"
+    "journal": "IEEE Transactions on Instrumentation and Measurement",
+    "legacyRecord": {
+      "description": "Selection and repetition of views based on sharpness, exposure and completeness. The planned output is a closed-loop image quality controller.",
+      "nextStep": "Define measurable thresholds for image sharpness, exposure and completeness."
+    }
   },
   "MSC-RVI-P07": {
     "title": "Evaluation of inspection strategy transfer from simulation to reality",
     "description": "Planned evaluation of simulation-to-real transfer in autonomous humanoid visual inspection.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "IEEE Transactions on Robot Learning"
+    "journal": "IEEE Transactions on Robot Learning",
+    "legacyRecord": {
+      "description": "Comparison of simulated and real scenarios, with analysis of domain differences. The planned outputs are a transfer procedure and a limitations report.",
+      "nextStep": "Identify a legally usable, comparable set of real images for sim-to-real analysis."
+    }
   },
   "MSC-RVI-P08": {
     "title": "Field validation of autonomous versus manual inspection",
     "description": "Planned experimental evaluation of autonomous humanoids for standardised visual documentation. A manuscript template is available.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Robotics and Autonomous Systems"
+    "journal": "Robotics and Autonomous Systems",
+    "legacyRecord": {
+      "description": "Validation of humanoid object documentation in repeatable field tasks. The planned outputs are an experimental protocol and utility metrics.",
+      "nextStep": "Define field validation criteria and the available hardware scope."
+    }
   },
   "MSC-S4D-P01": {
     "title": "4D semantic tokens for UAV navigation in GNSS-degraded environments",
     "description": "UAV navigation architecture for GNSS-degraded environments using persistent semantic 4D tokens, a hierarchical spatiotemporal transformer and risk-, energy- and information-aware planning. The manuscript formalises the model and comparative protocol; confirmatory validation remains pending.",
     "status": "Manuscript draft",
     "nextStep": "Freeze benchmark and conduct field or field-analog validation.",
-    "journal": "Journal of Field Robotics"
+    "journal": "Journal of Field Robotics",
+    "legacyRecord": {
+      "description": "Comparison of autonomous navigation with SLAM methods on UAV datasets, including ablations and validation under near-field conditions. The planned outputs are a navigation model and a reproducible benchmark.",
+      "nextStep": "Freeze the benchmark protocol and complete comparisons with baseline navigation methods."
+    }
   },
   "MSC-MUS-P01": {
     "title": "A theoretical model of AIM-ER",
@@ -453,6 +545,28 @@
     "nextStep": "Prepare the pilot study protocol and psychometric analysis plan before recruitment.",
     "title": "Factor structure and validity of DERA-HRI for assessing humanoid interaction experience",
     "status": "Concept; validation data required",
-    "journal": "Behavior Research Methods"
+    "journal": "Behavior Research Methods",
+    "legacyRecord": {
+      "description": "Planned assessment of the factor structure, reliability and validity of a questionnaire administered after robot interaction. The intended output is a validated measurement instrument.",
+      "nextStep": "Prepare the pilot study protocol and psychometric analysis plan before recruitment."
+    }
+  },
+  "MSC-RGBT-P07": {
+    "description": "Optional study of sensor and resolution selection under an energy budget. The intended output would be an energy-saving policy; work is on hold.",
+    "nextStep": "Resume after the canonical project gates are met.",
+    "status": "On hold (optional)",
+    "legacyRecord": {
+      "description": "Optional study of sensor and resolution selection under an energy budget. The intended output would be an energy-saving policy; work is on hold.",
+      "nextStep": "HOLD: decide whether to activate after completing the P03 performance measurements."
+    }
+  },
+  "MSC-RGBT-P08": {
+    "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
+    "nextStep": "Resume after the canonical project gates are met.",
+    "status": "On hold (optional)",
+    "legacyRecord": {
+      "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
+      "nextStep": "HOLD: decide whether to activate after the P02 calibration and registration results."
+    }
   }
 }
