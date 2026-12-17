@@ -21,12 +21,13 @@
     "title": "Gra zamkniętej pętli: wyzwanie, regulacja i powrót do celu u dzieci z ADHD",
     "progress": null,
     "description": "Ramy gry terapeutyczno-treningowej z zamkniętą pętlą adaptacji, ukierunkowanej na kontrolę wykonawczą i odzyskiwanie regulacji emocjonalnej u dzieci z ADHD. Manuskrypt przedstawia model mechanistyczny i etapowy plan ewaluacji.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Attention Disorders",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://journals.sagepub.com/home/jad",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/journal-targets.md"
   },
   {
     "id": "MSC-ADHD-P02",
@@ -35,12 +36,13 @@
     "title": "Wartość inkrementalna zachowania twarzy względem telemetrii zadania",
     "progress": null,
     "description": "Ocena wartości inkrementalnej lokalnie przetwarzanych sygnałów zachowania twarzy względem telemetrii gry adaptacyjnej. Projekt obejmuje model multimodalny, plan walidacji oraz ochronę prywatności.",
-    "journal": "Do ustalenia",
+    "journal": "Behavior Research Methods",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/journal-targets.md"
   },
   {
     "id": "MSC-ADHD-P03",
@@ -49,12 +51,13 @@
     "title": "Wpływ obustronnej stymulacji słuchowej na regulację",
     "progress": null,
     "description": "Projekt eksperymentalny dotyczący naprzemiennej obustronnej stymulacji słuchowej podczas treningu regulacji u dzieci z ADHD, z naciskiem na mechanizmy działania, randomizację i bezpieczeństwo.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Attention Disorders",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://journals.sagepub.com/home/jad",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/journal-targets.md"
   },
   {
     "id": "MSC-ADHD-P05",
@@ -63,12 +66,13 @@
     "title": "EEG Muse S Athena zsynchronizowane ze zdarzeniami regulacji",
     "progress": null,
     "description": "Projekt pomiaru dynamiki wyzwania i odzyskiwania regulacji za pomocą mobilnego EEG Muse S Athena, zsynchronizowanego ze zdarzeniami gry. Uwzględnia synchronizację, artefakty i kontrolę jakości sygnału.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Neuroscience Methods",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://shop.elsevier.com/journals/journal-of-neuroscience-methods/0165-0270",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/journal-targets.md"
   },
   {
     "id": "MSC-ADHD-R01",
@@ -77,12 +81,13 @@
     "title": "Przegląd czasowych miar powrotu do regulacji",
     "progress": null,
     "description": "Systematyczny przegląd zakresowy czasowych miar odzyskiwania regulacji w cyfrowym zdrowiu psychicznym i treningu poznawczym. Opracowanie obejmuje taksonomię wskaźników wykraczających poza poprawność zadaniową i nasilenie objawów.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Attention Disorders",
     "journalConfirmed": false,
     "status": "Przegląd literatury",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://journals.sagepub.com/home/jad",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/journal-targets.md"
   },
   {
     "id": "MSC-ADHD-R02",
@@ -91,12 +96,13 @@
     "title": "Przegląd niskokanałowego i mobilnego EEG w interwencjach poznawczych",
     "progress": null,
     "description": "Systematyczny przegląd zakresowy mobilnego i niskokanałowego EEG w badaniach ADHD i neurorozwoju dzieci, ze szczególnym uwzględnieniem synchronizacji zdarzeń zadaniowych i kontroli artefaktów.",
-    "journal": "Do ustalenia",
+    "journal": "Neuroscience & Biobehavioral Reviews",
     "journalConfirmed": false,
     "status": "Przegląd literatury",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://shop.elsevier.com/journals/neuroscience-and-biobehavioral-reviews/0149-7634",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/journal-targets.md"
   },
   {
     "id": "MSC-ADHD-S02",
@@ -105,12 +111,13 @@
     "title": "Reprodukowany schemat zdarzeń recovery i deterministyczny replay",
     "progress": null,
     "description": "Opracowanie reprodukowalnego schematu zdarzeń wyzwania, regulacji i odzyskiwania kontroli w grach adaptacyjnych. Manuskrypt obejmuje model telemetrii, walidację odtwarzania zdarzeń oraz zasady ochrony prywatności.",
-    "journal": "Do ustalenia",
+    "journal": "Behavior Research Methods",
     "journalConfirmed": false,
     "status": "Szkic metodologii",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/journal-targets.md"
   },
   {
     "id": "MSC-AFFECT-P05",
@@ -119,13 +126,13 @@
     "title": "Kinematyka dłoni jako wskaźnik wymagań poznawczych ponad intensywność ruchu",
     "progress": null,
     "description": "Ocena wartości predykcyjnej kinematyki dłoni ponad podstawowe parametry ruchu w estymacji wymagań poznawczych. Zaplanowano randomizowane próby powtarzane u 1–3 osób i walidację na odłożonych sesjach; brak wyników empirycznych.",
-    "journal": "Sensors",
+    "journal": "Behavior Research Methods",
     "journalConfirmed": false,
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": "https://www.mdpi.com/journal/sensors",
-    "ministerialPoints": 100,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/journal-targets.md"
   },
   {
     "id": "MSC-ATTACH-P01",
@@ -134,12 +141,13 @@
     "title": "Teoria dynamicznej regulacji przywiązania u dorosłych",
     "progress": null,
     "description": "Model teoretyczny przywiązania romantycznego dorosłych jako dynamicznego układu regulacji ze sprzężeniem zwrotnym, wykraczający poza statyczne wymiary lęku i unikania. Obejmuje operacjonalizację pomiaru oraz warunki falsyfikacji.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Social and Personal Relationships",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/journal-targets.md"
   },
   {
     "id": "MSC-ATTACH-P02",
@@ -148,12 +156,13 @@
     "title": "Identyfikowalność mechanizmów regulacji relacyjnej",
     "progress": null,
     "description": "Analiza identyfikowalności modeli dynamicznej regulacji relacyjnej, ze szczególnym uwzględnieniem równoważności obserwacyjnej odmiennych mechanizmów sterowania. Projekt obejmuje symulacje, analizę odporności i kryteria falsyfikacji.",
-    "journal": "Do ustalenia",
+    "journal": "Psychological Methods",
     "journalConfirmed": false,
     "status": "Szkic metodologii",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://www.apa.org/pubs/journals/met/about",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/journal-targets.md"
   },
   {
     "id": "MSC-ATTACH-P03",
@@ -162,12 +171,13 @@
     "title": "Opracowanie i walidacja skali regulacji relacyjnej",
     "progress": null,
     "description": "Opracowanie narzędzia psychometrycznego do pomiaru aktywnej regulacji relacyjnej oraz ocena odrębności tego konstruktu. Manuskrypt przedstawia program walidacji i plan analiz, bez potwierdzonych wyników walidacyjnych.",
-    "journal": "Do ustalenia",
+    "journal": "Behavior Research Methods",
     "journalConfirmed": false,
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/journal-targets.md"
   },
   {
     "id": "MSC-ATTACH-P04",
@@ -176,12 +186,13 @@
     "title": "Badanie podłużne predykcji zachowania w relacjach",
     "progress": null,
     "description": "Prospektywne badanie podłużne związku między dyspozycją do regulacji relacyjnej a codziennym zachowaniem. Projekt ma połączyć pomiar konstruktu z obserwacją jego przejawów w czasie.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Social and Personal Relationships",
     "journalConfirmed": false,
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/journal-targets.md"
   },
   {
     "id": "MSC-CR-P01",
@@ -190,12 +201,13 @@
     "title": "Jakość dowodów i retoryczna perswazja LLM: niezależny wpływ na trafność osądu",
     "progress": null,
     "description": "Badanie niezależnego wpływu jakości dowodów i perswazyjności retorycznej modeli językowych na trafność osądu. Proponowany wskaźnik ocenia zgodność oceny informacji z siłą dowodu przy kontrolowanej perswazyjności.",
-    "journal": "Do ustalenia",
+    "journal": "Computers in Human Behavior",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/journal-targets.md"
   },
   {
     "id": "MSC-EYE-P01",
@@ -204,12 +216,13 @@
     "title": "Trafność punktowego pomiaru spojrzenia z kamery Android: kalibracja i powtarzalność",
     "progress": null,
     "description": "Walidacja punktowego pomiaru spojrzenia na urządzeniu z Androidem po indywidualnej kalibracji. Protokół rozróżnia błąd względem celu, dyspersję fiksacji, dostępność oszacowań i powtarzalność międzysesyjną. Geometrię zweryfikowano syntetycznie; badanie uczestników pozostaje planowane.",
-    "journal": "Do ustalenia",
+    "journal": "IEEE Transactions on Instrumentation and Measurement",
     "journalConfirmed": false,
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/journal-targets.md"
   },
   {
     "id": "MSC-NDD-P01",
@@ -218,12 +231,13 @@
     "title": "Architektura kontekstowej fuzji multimodalnej dla NDD",
     "progress": null,
     "description": "Architektura kontekstowej fuzji multimodalnej w badaniach zaburzeń neurorozwojowych. Planowana walidacja ocenia poprawę trafności predykcji niezależnie kodowanego powrotu do zadania.",
-    "journal": "Do ustalenia",
+    "journal": "Behavior Research Methods",
     "journalConfirmed": false,
     "status": "Redakcja",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/journal-targets.md"
   },
   {
     "id": "MSC-NDD-P02",
@@ -232,12 +246,13 @@
     "title": "Kontekstowe modelowanie zachowania dzieci w środowisku Montessori",
     "progress": null,
     "description": "Kontekstowe modelowanie zachowania dzieci w środowisku Montessori. Proponowany główny wskaźnik to częstość powrotów do celu na godzinę obserwowanej aktywności.",
-    "journal": "Do ustalenia",
+    "journal": "Current Psychology",
     "journalConfirmed": false,
     "status": "Przygotowanie analiz",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://link.springer.com/journal/12144/aims-and-scope",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/journal-targets.md"
   },
   {
     "id": "MSC-PAIN-P01",
@@ -246,12 +261,13 @@
     "title": "Od zasługiwania na cierpienie do narzucania wyrzeczeń innym: teoria",
     "progress": null,
     "description": "Artykuł koncepcyjny porównujący mechanizmy zasługiwania na cierpienie i narzucania kosztów innym. Taksonomia uwzględnia role społeczne, sprawiedliwość alternatyw i rozróżnienie osądu, intencji oraz wyboru. Nie przedstawia nowych danych uczestników ani dowodów przyczynowych.",
-    "journal": "Do ustalenia",
+    "journal": "New Ideas in Psychology",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://shop.elsevier.com/journals/new-ideas-in-psychology/0732-118X",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/journal-targets.md"
   },
   {
     "id": "MSC-PAIN-P02",
@@ -260,12 +276,13 @@
     "title": "Lęk przed szczęściem, przyszłością i unikanie osobistego kosztu",
     "progress": null,
     "description": "Porównanie modeli możliwego do uniknięcia kosztu osobistego: przewidywanej straty, unikania niepewności, wartościowania wysiłku i moralizowanej samokary. Dostępne są towarzyszące symulacje eksploracyjne, lecz manuskrypt nie raportuje ich wyników liczbowych ani danych uczestników.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Mathematical Psychology",
     "journalConfirmed": false,
     "status": "Wyłącznie wyniki syntetyczne",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://shop.elsevier.com/journals/journal-of-mathematical-psychology/0022-2496",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/journal-targets.md"
   },
   {
     "id": "MSC-PAIN-P03",
@@ -274,12 +291,13 @@
     "title": "Religijność, normy moralne, karanie i współczucie",
     "progress": null,
     "description": "Synteza koncepcyjna religijności, przekonań moralnych, współczucia i przypisywania odpowiedzialności za karanie. Opracowano protokół przeglądu zakresowego i wstępną taksonomię; selekcja publikacji i ekstrakcja danych pozostają do wykonania.",
-    "journal": "Do ustalenia",
+    "journal": "Psychology of Religion and Spirituality",
     "journalConfirmed": false,
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://www.apa.org/pubs/journals/rel",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/journal-targets.md"
   },
   {
     "id": "MSC-PAIN-P06",
@@ -288,12 +306,13 @@
     "title": "Model agentowy karania i współczucia w sieciach społecznych",
     "progress": null,
     "description": "Modelowanie agentowe warunków powstawania karania, niesprawiedliwego przenoszenia kosztów, reparacji i pomocy. Istnieje eksploracyjny prototyp sieciowy; zaplanowano analizy wrażliwości i równoważności obserwacyjnej. Manuskrypt nie raportuje wyników liczbowych ani danych ludzkich.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Artificial Societies and Social Simulation",
     "journalConfirmed": false,
     "status": "Wyłącznie wyniki syntetyczne",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://www.jasss.org/",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/journal-targets.md"
   },
   {
     "id": "MSC-AFFECT-P01",
