@@ -8,28 +8,28 @@
   },
   "MSC-ADHD-P01": {
     "title": "Closed-loop gaming: challenge, regulation and goal re-engagement in children with ADHD",
-    "description": "Research topic: Closed-loop gaming: challenge, regulation and goal re-engagement in children with ADHD. Stage: in progress.",
+    "description": "A closed-loop serious game framework targeting executive control and emotion-regulation recovery in children with ADHD.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P02": {
     "title": "Incremental value of facial behaviour beyond task telemetry",
-    "description": "Research topic: Incremental value of facial behaviour beyond task telemetry. Stage: in progress.",
+    "description": "Assessment of the incremental validity of on-device facial behaviour signals beyond adaptive game telemetry, accounting for privacy.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P03": {
     "title": "Effects of bilateral auditory stimulation on regulation",
-    "description": "Research topic: Effects of bilateral auditory stimulation on regulation. Stage: in progress.",
+    "description": "Mechanism-focused experimental framework for alternating bilateral auditory stimulation during regulation training in children with ADHD.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P05": {
     "title": "Event-synchronised Muse S Athena EEG during regulation",
-    "description": "Research topic: Event-synchronised Muse S Athena EEG during regulation. Stage: in progress.",
+    "description": "Study framework for challenge and recovery dynamics using wearable Muse S Athena EEG synchronised with game events.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
@@ -119,28 +119,28 @@
   },
   "MSC-PAIN-P01": {
     "title": "From deserving suffering to imposing sacrifices on others: a theoretical account",
-    "description": "Research topic: From deserving suffering to imposing sacrifices on others: a theoretical account. Stage: in progress.",
+    "description": "Conceptual article comparing mechanisms of suffering deservingness and imposing hardship on others, proposing a taxonomy and a fairness-sensitive counterfactual rule.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P02": {
     "title": "Fear of happiness, fear of the future and avoidance of personal cost",
-    "description": "Research topic: Fear of happiness, fear of the future and avoidance of personal cost. Stage: synthetic results only.",
+    "description": "Comparison of uncertainty avoidance, expected loss, effort valuation and moralised self-punishment models. Companion simulations exist; no new participant data are reported.",
     "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P03": {
     "title": "Religiosity, moral norms, punishment and compassion",
-    "description": "Research topic: Religiosity, moral norms, punishment and compassion. Stage: in progress.",
+    "description": "Scoping review protocol and taxonomy of religious beliefs, punishment, compassion and agency attribution. Screening and data extraction remain pending.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P06": {
     "title": "Agent-based modelling of punishment and compassion in social networks",
-    "description": "Research topic: Agent-based modelling of punishment and compassion in social networks. Stage: synthetic results only.",
+    "description": "Agent-based model of suffering norms, punishment, reparation and aid, incorporating fairness, resources and compassion. A simulation prototype exists; numerical results are not reported in the manuscript.",
     "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
