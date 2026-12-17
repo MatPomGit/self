@@ -1876,5 +1876,21 @@
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "ministerialPoints": null
+  },
+  {
+    "id": "MSC-PAIN-P07",
+    "project": "arc-neuro",
+    "projectUrl": "https://github.com/MatPomGit/arc-neuro",
+    "title": "Eksperymentalne odróżnianie motywów ponoszenia osobistego kosztu",
+    "progress": null,
+    "description": "Prospektywny eksperyment różnicujący motywy ponoszenia osobistego kosztu. Opracowano projekt prerejestracji i symulację mocy obejmującą 9000 replikacji; bez danych uczestników.",
+    "nextStep": "Zweryfikować wykonalność, założenia modelu i uzyskać decyzję etyczną przed zamrożeniem protokołu.",
+    "status": "Projekt prospektywny; symulacja mocy wykonana",
+    "researchStage": "PROSPECTIVE",
+    "recordKind": "IDEA",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P07/README.md",
+    "journal": "Do ustalenia",
+    "journalConfirmed": false,
+    "ministerialPoints": null
   }
 ]
