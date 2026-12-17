@@ -6,12 +6,13 @@
     "title": "Redukcja obciążenia poznawczego dzięki kontekstowej adaptacji interfejsu Smart Home",
     "progress": null,
     "description": "Eksperyment wewnątrzosobniczy 2 × 2 ma ocenić wpływ adaptacji interfejsu inteligentnego domu i złożoności zadania na wymagania umysłowe (NASA-TLX). Demonstrator przeszedł 29 testów automatycznych; wykonano wstępną symulację precyzji estymacji. Brak danych uczestników.",
-    "journal": "Do ustalenia",
+    "journal": "International Journal of Human-Computer Studies",
     "journalConfirmed": false,
     "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
-    "journalUrl": null,
-    "ministerialPoints": null
+    "journalUrl": "https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies",
+    "ministerialPoints": null,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/README.md; journal-targets.md (2026-11-22)"
   },
   {
     "id": "MSC-ADHD-P01",
