@@ -238,42 +238,42 @@
   },
   "MSC-HRI-P01": {
     "title": "Scene-level multi-person risk fields for predictive humanoid safety",
-    "description": "Research topic: Scene-level multi-person risk fields for predictive humanoid safety. Stage: planned.",
+    "description": "Scene-aware predictive risk architecture combining joint human-motion forecasts with independent physical protection. A reduced ROS 2 supervisor is available; physical validation remains pending.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P02": {
     "title": "Estimating awareness, intent and interaction addressees in human-humanoid interaction",
-    "description": "Research topic: Estimating awareness, intent and interaction addressees in human-humanoid interaction. Stage: planned.",
+    "description": "Distinguishes robot awareness, interaction intention, communication addressee and future motion. Planned validation includes probabilistic calibration and independent annotations.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P03": {
     "title": "Payload dynamics and swept manipulator geometry in humanoid collision assessment",
-    "description": "Research topic: Payload dynamics and swept manipulator geometry in humanoid collision assessment. Stage: planned.",
+    "description": "Payload-aware manipulation risk model incorporating swept geometry, mass and inertia. Planned experiments compare object-aware and reduced models; mechanical proxies are not injury probabilities.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P04": {
     "title": "Human reachability calibration under distribution shift and time constraints",
-    "description": "Research topic: Human reachability calibration under distribution shift and time constraints. Stage: planned.",
+    "description": "Online calibration of probabilistic human-motion forecasts and adaptive computation. Planned evaluation covers coverage, predictive-set sharpness and latency under distribution shift.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P07": {
     "title": "Runtime assurance and fault-tolerant safety guarantees",
-    "description": "Research topic: Runtime assurance and fault-tolerant safety guarantees. Stage: planned.",
+    "description": "Runtime assurance architecture with an independent safety envelope, validity monitors and fallback states. Validation plans include invariant checks and fault injection.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P08": {
     "title": "Perceived and objective safety of human-humanoid contact",
-    "description": "Research topic: Perceived and objective safety of human-humanoid contact. Stage: planned.",
+    "description": "Planned repeated-measures study linking perceived safety, trust and comfort to objective humanoid telemetry. Ethics approval and piloting are required.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
