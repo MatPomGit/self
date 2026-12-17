@@ -70,35 +70,35 @@
   },
   "MSC-ATTACH-P02": {
     "title": "Identifiability of relational regulation mechanisms",
-    "description": "Research topic: Identifiability of relational regulation mechanisms. Stage: methods draft.",
+    "description": "Analysis of identifiability in dynamic relational regulation models, focusing on observational equivalence between distinct control mechanisms. The study framework includes simulations, robustness analysis and falsification criteria.",
     "status": "Methods draft",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ATTACH-P03": {
     "title": "Development and validation of a relational regulation scale",
-    "description": "Research topic: Development and validation of a relational regulation scale. Stage: planned.",
+    "description": "Development of a psychometric measure of active relational regulation and assessment of its construct distinctiveness. The manuscript outlines a validation programme and analysis plan; validation results are not confirmed.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ATTACH-P04": {
     "title": "Longitudinal prediction of relational behaviour",
-    "description": "Research topic: Longitudinal prediction of relational behaviour. Stage: planned.",
+    "description": "A prospective longitudinal study linking relational regulation propensity to everyday behaviour, designed to connect construct measurement with its behavioural manifestations over time.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-CR-P01": {
     "title": "Evidence quality and LLM rhetorical persuasion: independent effects on judgement accuracy",
-    "description": "Research topic: Evidence quality and LLM rhetorical persuasion: independent effects on judgement accuracy. Stage: in progress.",
+    "description": "Investigation of the independent effects of evidence quality and large language model rhetorical persuasion on judgement accuracy. The proposed endpoint assesses alignment of information judgements with evidence strength under controlled persuasiveness.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-EYE-P01": {
     "title": "Validity of point-of-gaze estimation using Android cameras: calibration and repeatability",
-    "description": "Research topic: Validity of point-of-gaze estimation using Android cameras: calibration and repeatability. Stage: planned.",
+    "description": "Validation of Android point-of-gaze estimation following individual calibration, distinguishing target error, within-fixation dispersion, estimate availability and between-session repeatability. Geometry calculations were verified on synthetic cases; participant testing remains planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
