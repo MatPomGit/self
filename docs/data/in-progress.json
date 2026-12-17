@@ -825,14 +825,14 @@
     "projectUrl": null,
     "title": "Model teoretyczny AIM-ER",
     "progress": null,
-    "description": "Tematyka: Model teoretyczny AIM-ER. Etap: przygotowanie protokołu.",
+    "description": "Model psychologicznych funkcji tworzenia muzyki z generatywną AI, ze szczególnym uwzględnieniem regulacji emocji.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P02",
@@ -840,14 +840,14 @@
     "projectUrl": null,
     "title": "Wywiady i analiza tematyczna",
     "progress": null,
-    "description": "Tematyka: Wywiady i analiza tematyczna. Etap: przygotowanie protokołu.",
+    "description": "Badanie jakościowe doświadczeń osób tworzących muzykę z AI i ich osobistych interpretacji.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P03",
@@ -855,14 +855,14 @@
     "projectUrl": null,
     "title": "Ankieta epizodyczna",
     "progress": null,
-    "description": "Tematyka: Ankieta epizodyczna. Etap: przygotowanie protokołu.",
+    "description": "Badanie funkcji psychologicznych poszczególnych epizodów tworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P04",
@@ -870,14 +870,14 @@
     "projectUrl": null,
     "title": "Ekspresja i aleksytymia",
     "progress": null,
-    "description": "Tematyka: Ekspresja i aleksytymia. Etap: przygotowanie protokołu.",
+    "description": "Badanie związku ekspresji emocjonalnej i aleksytymii z tworzeniem muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P05",
@@ -885,14 +885,14 @@
     "projectUrl": null,
     "title": "Walidacja AI-MRFS",
     "progress": null,
-    "description": "Tematyka: Walidacja AI-MRFS. Etap: przygotowanie protokołu.",
+    "description": "Opracowanie i walidacja narzędzia pomiarowego AI-MRFS dotyczącego funkcji psychologicznych tworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P06",
@@ -900,14 +900,14 @@
     "projectUrl": null,
     "title": "Dzienniczek unikania i interferencji",
     "progress": null,
-    "description": "Tematyka: Dzienniczek unikania i interferencji. Etap: przygotowanie protokołu.",
+    "description": "Badanie unikania i interferencji z codziennym funkcjonowaniem w kontekście tworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P07",
@@ -915,14 +915,14 @@
     "projectUrl": null,
     "title": "Dynamika afektu (EMA)",
     "progress": null,
-    "description": "Tematyka: Dynamika afektu (EMA). Etap: przygotowanie protokołu.",
+    "description": "Badanie dynamiki stanów afektywnych związanych z tworzeniem muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P08",
@@ -930,14 +930,14 @@
     "projectUrl": null,
     "title": "Sprawstwo i własność psychologiczna",
     "progress": null,
-    "description": "Tematyka: Sprawstwo i własność psychologiczna. Etap: przygotowanie protokołu.",
+    "description": "Badanie poczucia sprawstwa i własności psychologicznej w procesie współtworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "MSC-MUS-P09",
@@ -945,14 +945,14 @@
     "projectUrl": null,
     "title": "Rozumienie doświadczeń autobiograficznych",
     "progress": null,
-    "description": "Tematyka: Rozumienie doświadczeń autobiograficznych. Etap: przygotowanie protokołu.",
+    "description": "Badanie roli tworzenia muzyki z AI w rozumieniu osobistych doświadczeń autobiograficznych.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Przygotowanie protokołu",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": false
   },
   {
     "id": "arc-dera-hri-P01",
