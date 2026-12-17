@@ -1786,7 +1786,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Podłużny transfer samodzielnego osądu u dorosłych po korzystaniu z AI.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P03",
@@ -1800,7 +1802,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Językowa dyfuzja norm w sieciach społecznych z AI.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P04",
@@ -1814,7 +1818,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Ramowanie porad LLM i brakujący kontekst a rozpoznanie nieuprawnionych założeń.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P05",
@@ -1828,7 +1834,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Rozwojowa mapa zaufania i samodzielnego myślenia wobec AI.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P06",
@@ -1842,7 +1850,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Krótka edukacja o AI a niezależność poznawcza.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P07",
@@ -1856,7 +1866,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Pewny ton pierwszej odpowiedzi LLM a bezkrytyczne przyjmowanie rekomendacji.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P08",
@@ -1870,7 +1882,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Naturalne prompty uczniów a ujawnianie założeń i jakość własnego uzasadnienia.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P09",
@@ -1884,7 +1898,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Porady AI, odpowiedzialność i relacje rówieśnicze.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-CR-P10",
@@ -1898,7 +1914,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Etap edukacji a odroczony transfer samodzielnego osądu u uczniów korzystających z AI.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-PAIN-P04",
@@ -1912,7 +1930,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Korekta faktów a normy moralne: warunkowa metaanaliza.",
+    "nextStep": "Zweryfikować warunki rozpoczęcia badania i dostępność danych."
   },
   {
     "id": "MSC-PAIN-P05",
@@ -1926,7 +1946,9 @@
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Neuronaukowe wyjaśnianie krzywdy i granice wnioskowania odwrotnego.",
+    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
   },
   {
     "id": "MSC-HRI-P05",
@@ -1939,7 +1961,9 @@
     "stageEvidence": "arc-robo/config/manuscript-owners.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Benchmark multimodalnej predykcji bezpieczeństwa HRI.",
+    "nextStep": "Zweryfikować warunki rozpoczęcia badania i dostępność danych."
   },
   {
     "id": "MSC-HRI-P06",
@@ -1952,6 +1976,8 @@
     "stageEvidence": "arc-robo/config/manuscript-owners.json",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "description": "Plan badawczy dotyczący zagadnienia: Walidacja real-to-sim digital twin dla bezpieczeństwa humanoida.",
+    "nextStep": "Zweryfikować warunki rozpoczęcia badania i dostępność danych."
   }
 ]
