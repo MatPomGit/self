@@ -1828,5 +1828,53 @@
     "journalConfirmed": false,
     "description": "Warunkowa ocena zachowania obserwabli bezpieczeństwa i wniosków porównawczych w dopasowanych próbach fizycznych i symulacyjnych Unitree G1.",
     "nextStep": "Przygotować sparowane próby, ustalić tolerancje obserwabli i ocenić kryteria GO/NO-GO po pilotażu."
+  },
+  {
+    "id": "MSC-ADHD-P07",
+    "project": "arc-neuro",
+    "projectUrl": "https://github.com/MatPomGit/arc-neuro",
+    "title": "Indywidualny dobór strategii regulacji i skuteczność w kontekście",
+    "progress": null,
+    "description": "Analiza syntetyczna heterogeniczności skuteczności strategii regulacji; 700 replikacji podstawowych. Przedziały indywidualne wymagają dalszej kalibracji.",
+    "nextStep": "Zakwalifikować nowy wynik złożony i ponownie ocenić kalibrację w symulacji.",
+    "status": "Analizy syntetyczne; koncepcja odroczona",
+    "researchStage": "DEFER",
+    "recordKind": "IDEA",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-ADHD-P07/results/T05_REVIEW.md",
+    "journal": "Do ustalenia",
+    "journalConfirmed": false,
+    "ministerialPoints": null
+  },
+  {
+    "id": "MSC-ADHD-P10",
+    "project": "arc-neuro",
+    "projectUrl": "https://github.com/MatPomGit/arc-neuro",
+    "title": "Wnioskowanie o czasie recovery przy cenzorowaniu i niepełnej obserwacji",
+    "progress": null,
+    "description": "Porównanie estymatorów skumulowanej częstości powrotu do celu przy zdarzeniach konkurencyjnych, cenzorowaniu i lukach obserwacji.",
+    "nextStep": "Dokończyć walidację syntetyczną obciążenia i pokrycia przedziałów (T04).",
+    "status": "Implementacja estymatorów; walidacja syntetyczna",
+    "researchStage": "DEFER",
+    "recordKind": "IDEA",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-ADHD-P10/ROADMAP.md",
+    "journal": "Do ustalenia",
+    "journalConfirmed": false,
+    "ministerialPoints": null
+  },
+  {
+    "id": "MSC-NDD-P05",
+    "project": "arc-neuro",
+    "projectUrl": "https://github.com/MatPomGit/arc-neuro",
+    "title": "Dynamika ruchów myszy jako kandydat na cyfrowe markery behawioralne zaburzeń neurorozwojowych",
+    "progress": null,
+    "description": "Projekt oceny trafności przyrostowej cech trajektorii kursora względem klasycznych miar neuropsychologicznych w różnicowaniu ADHD, ASD i DCD.",
+    "nextStep": "Przygotować kwalifikację metrologiczną i pilotaż test–retest baterii zadań.",
+    "status": "Projekt metodologiczny; bez danych empirycznych",
+    "researchStage": "IDEA_REVIEW",
+    "recordKind": "IDEA",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-NDD-P05/study.md",
+    "journal": "Do ustalenia",
+    "journalConfirmed": false,
+    "ministerialPoints": null
   }
 ]
