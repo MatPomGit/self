@@ -132,7 +132,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/journal-targets.md"
+    "journalEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-affective-P05",
+      "project": "arc-neuro",
+      "projectUrl": "https://github.com/MatPomGit/arc-neuro",
+      "title": "Hand-Kinematic Quality and Task-Demand Estimation",
+      "progress": 9,
+      "description": "Wykorzystanie kinematyki dłoni do oceny jakości ruchu oraz obciążenia zadaniem. Powstanie model i zbiór cech ruchowych.",
+      "journal": "Sensors",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Zdefiniować zadania ruchowe i zestaw mierzalnych cech kinematycznych dłoni.",
+      "journalUrl": "https://www.mdpi.com/journal/sensors",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-ATTACH-P01",
@@ -328,7 +343,22 @@
     "journalUrl": "https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control",
     "ministerialPoints": 140,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "legacyRecord": {
+      "id": "arc-affective-P01",
+      "project": "arc-ai",
+      "projectUrl": "https://github.com/MatPomGit/arc-ai",
+      "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
+      "progress": 14,
+      "description": "Ocena rozpoznawania stanów afektywnych z ograniczonej liczby kanałów EEG między zbiorami danych. Powstaną reprezentacje i benchmark odporności.",
+      "journal": "Biomedical Signal Processing and Control",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Wybrać dwa kompatybilne publiczne zbiory EEG i ustalić protokół transferu między montażami.",
+      "journalUrl": "https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-AFFECT-P02",
@@ -344,7 +374,22 @@
     "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
     "ministerialPoints": 200,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "legacyRecord": {
+      "id": "arc-affective-P02",
+      "project": "arc-ai",
+      "projectUrl": "https://github.com/MatPomGit/arc-ai",
+      "title": "Uncertainty- and Missing-Modality-Aware Multimodal Fusion",
+      "progress": 13,
+      "description": "Badanie fuzji sygnałów przy brakujących modalnościach i niepewnych pomiarach. Rezultatem będzie algorytm fuzji z oceną kalibracji.",
+      "journal": "Information Fusion",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Wybrać licencjonowany zbiór multimodalny i zaplanować scenariusze brakujących modalności.",
+      "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
+      "ministerialPoints": 200,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-AFFECT-P03",
@@ -360,7 +405,22 @@
     "journalUrl": "https://www.computer.org/csdl/journal/ta",
     "ministerialPoints": 140,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "legacyRecord": {
+      "id": "arc-affective-P03",
+      "project": "arc-ai",
+      "projectUrl": "https://github.com/MatPomGit/arc-ai",
+      "title": "Personalised Drift-Aware Workload Estimation Over Sessions",
+      "progress": 11,
+      "description": "Analiza zmian sygnałów i obciążenia poznawczego między sesjami. Powstanie adaptacyjny model indywidualny i protokół walidacji.",
+      "journal": "IEEE Transactions on Affective Computing",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Przygotować harmonogram powtarzanych sesji i procedurę oceny dryfu sygnału.",
+      "journalUrl": "https://www.computer.org/csdl/journal/ta",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-AFFECT-P04",
@@ -376,7 +436,22 @@
     "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
     "ministerialPoints": 100,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "legacyRecord": {
+      "id": "arc-affective-P04",
+      "project": "arc-ai",
+      "projectUrl": "https://github.com/MatPomGit/arc-ai",
+      "title": "Privacy-Preserving On-Device Facial-Behaviour Modelling",
+      "progress": 10,
+      "description": "Testy analizy mimiki lokalnie na urządzeniu bez utrwalania surowych nagrań. Rezultatem będzie model z oceną prywatności i jakości.",
+      "journal": "Pattern Recognition Letters",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Zamrozić scenariusz testowy przetwarzania na urządzeniu bez retencji nagrań.",
+      "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-AFFECT-P06",
@@ -392,7 +467,22 @@
     "journalUrl": "https://www.sciencedirect.com/journal/entertainment-computing",
     "ministerialPoints": null,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "legacyRecord": {
+      "id": "arc-affective-P06",
+      "project": "arc-ai",
+      "projectUrl": "https://github.com/MatPomGit/arc-ai",
+      "title": "Uncertainty-Gated Adaptation of Game Difficulty",
+      "progress": 8,
+      "description": "Porównanie adaptacji poziomu trudności sterowanej niepewnością modelu. Wynikiem będzie strategia personalizacji i walidacja eksperymentalna.",
+      "journal": "Entertainment Computing",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Przygotować eksperyment N-of-1 z porównaniem zasad adaptacji trudności.",
+      "journalUrl": "https://www.sciencedirect.com/journal/entertainment-computing",
+      "ministerialPoints": null,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-AFFECT-P08",
@@ -408,7 +498,22 @@
     "journalUrl": "https://ieeeaccess.ieee.org/",
     "ministerialPoints": 100,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "legacyRecord": {
+      "id": "arc-affective-P08",
+      "project": "arc-ai",
+      "projectUrl": "https://github.com/MatPomGit/arc-ai",
+      "title": "Real-Time Fault-Tolerant Multimodal Edge Inference",
+      "progress": 7,
+      "description": "Benchmarki odpornego przetwarzania sygnałów na CPU/GPU przy ograniczeniach czasu rzeczywistego. Powstanie architektura inferencji i pomiary.",
+      "journal": "IEEE Access",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Ustalić identyczne obciążenia testowe CPU/GPU i metryki awarii.",
+      "journalUrl": "https://ieeeaccess.ieee.org/",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-AR-P01",
@@ -528,7 +633,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": null,
-    "journalEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/journal-targets.md"
+    "journalEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-affective-P07",
+      "project": "arc-robo",
+      "projectUrl": "https://github.com/MatPomGit/arc-robo",
+      "title": "Gaze/Hand Intent and Fail-Safe Robot Teleoperation",
+      "progress": 7,
+      "description": "Łączenie kierunku spojrzenia i ruchu dłoni dla bezpiecznego sterowania robotem. Powstanie demonstrator i testy mechanizmów awaryjnych.",
+      "journal": "Robotics and Autonomous Systems",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Zbudować bezpieczny scenariusz ROS 2/Gazebo z testami zatrzymania awaryjnego.",
+      "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-HRI-P01",
@@ -633,7 +753,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.mdpi.com/journal/sensors/about",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P01/journal-targets.md"
+    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P01/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rgbt-P01",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Low-resolution RGB–thermal detection limits",
+      "progress": 27,
+      "description": "Badanie wpływu rozdzielczości i geometrii optycznej na detekcję obiektów. Powstaną charakterystyki ograniczeń obserwowalności i zestaw eksperymentów.",
+      "journal": "Sensors",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Potwierdzić źródła danych z referencyjnymi oznaczeniami i przeprowadzić pierwszy eksperyment rozdzielczości.",
+      "journalUrl": "https://www.mdpi.com/journal/sensors",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RGBT-P02",
@@ -648,7 +783,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P02/journal-targets.md"
+    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P02/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rgbt-P02",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Adaptive and temporal RGB–thermal fusion",
+      "progress": 25,
+      "description": "Porównanie fuzji RGB i obrazu termicznego z uwzględnieniem synchronizacji oraz zmian sceny. Wynikiem będzie oceniona metoda integracji modalności.",
+      "journal": "Information Fusion",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Zamknąć protokół parowania RGB–LWIR i przygotować zbiór z wiarygodną synchronizacją.",
+      "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
+      "ministerialPoints": 200,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RGBT-P03",
@@ -663,7 +813,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P03/journal-targets.md"
+    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P03/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rgbt-P03",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Embedded RGB–thermal inference efficiency",
+      "progress": 17,
+      "description": "Pomiary opóźnień, pamięci i poboru energii na urządzeniu brzegowym. Rezultatem będzie profil wydajności i analiza kompromisów.",
+      "journal": "IEEE Access",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Wybrać fizyczną platformę obliczeniową i rozpocząć pomiar latencji oraz pamięci.",
+      "journalUrl": "https://ieeeaccess.ieee.org/",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RGBT-P04",
@@ -678,7 +843,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P04/journal-targets.md"
+    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P04/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rgbt-P04",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Failure-aware RGB–thermal detection",
+      "progress": 13,
+      "description": "Testy degradacji i awarii jednego z sensorów przy kontrolowanym ryzyku błędnej detekcji. Powstanie mechanizm wykrywania awarii i selektywnej predykcji.",
+      "journal": "Pattern Recognition Letters",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Zdefiniować realistyczne scenariusze awarii RGB/LWIR oraz budżet fałszywych alarmów.",
+      "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RGBT-P05",
@@ -693,7 +873,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P05/journal-targets.md"
+    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P05/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rgbt-P05",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Cross-sensor generalization of RGB–thermal detection",
+      "progress": 12,
+      "description": "Ocena przenoszenia modelu pomiędzy różnymi kamerami RGB i termicznymi. Rezultatem będzie protokół walidacji międzyurządzeniowej.",
+      "journal": "Machine Vision and Applications",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Pozyskać dane z niezależnego fizycznego sensora do walidacji międzyurządzeniowej.",
+      "journalUrl": "https://link.springer.com/journal/138",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RGBT-P06",
@@ -708,7 +903,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P06/journal-targets.md"
+    "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P06/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rgbt-P06",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Temporal consistency in RGB–thermal aerial tracking",
+      "progress": 10,
+      "description": "Badanie stabilności śledzenia obiektów podczas zasłonięć i chwilowej utraty modalności. Powstanie metoda asocjacji tożsamości między klatkami.",
+      "journal": "Computer Vision and Image Understanding",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Pozyskać sekwencje RGB–LWIR z etykietami tożsamości obiektów w czasie.",
+      "journalUrl": "https://www.sciencedirect.com/journal/computer-vision-and-image-understanding",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P01",
@@ -723,7 +933,22 @@
     "nextStep": "Audyt dowodów i decyzja o zgłoszeniu.",
     "journalUrl": "https://icaisc.eu/",
     "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "legacyRecord": {
+      "id": "arc-rvi-P01",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Reproducible Simulation Benchmark for Autonomous Robotic Visual Inspection",
+      "progress": 21,
+      "description": "Porównanie metod inspekcji robotycznej w kontrolowanych scenariuszach symulacyjnych. Powstanie odtwarzalny benchmark i metryki jakości.",
+      "journal": "Robotics and Autonomous Systems",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Uruchomić powtarzalny benchmark na zamrożonej konfiguracji scen i zebrać pierwsze wyniki.",
+      "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P02",
@@ -738,7 +963,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P02/arc-study-plan/journal-targets.md"
+    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P02/arc-study-plan/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rvi-P02",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Robust Instance-Level Object Localization in Multi-Object Environments for Humanoid Robots",
+      "progress": 17,
+      "description": "Testowanie lokalizacji wskazanego obiektu pośród wielu podobnych elementów. Rezultatem będzie algorytm lokalizacji i zbiór scen testowych.",
+      "journal": "Journal of Intelligent & Robotic Systems",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Ustalić zestaw obiektów i scen testowych wraz z metrykami lokalizacji.",
+      "journalUrl": "https://link.springer.com/journal/10846",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P03",
@@ -753,7 +993,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.ieee-ras.org/publications/ieee-robotics-and-automation-letters/",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P03/arc-study-plan/journal-targets.md"
+    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P03/arc-study-plan/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rvi-P03",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Whole-Body-Aware Viewpoint and Path Planning for Humanoid Visual Inspection",
+      "progress": 16,
+      "description": "Planowanie pozycji kamery i trasy z uwzględnieniem całego ciała humanoida. Powstanie planista bezpiecznych punktów obserwacji.",
+      "journal": "Autonomous Robots",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Zamrozić model kinematyczny i ograniczenia planisty pozycji kamery.",
+      "journalUrl": "https://link.springer.com/journal/10514",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P04",
@@ -768,7 +1023,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P04/arc-study-plan/journal-targets.md"
+    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P04/arc-study-plan/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rvi-P04",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Uncertainty-Aware Active Visual Coverage of Partially Unknown Objects",
+      "progress": 14,
+      "description": "Aktywny dobór kolejnych ujęć przy niepełnej znajomości geometrii obiektu. Powstanie procedura oceny pokrycia i niepewności.",
+      "journal": "Robotics and Autonomous Systems",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Sformalizować metrykę pokrycia i niepewności obserwacji obiektu.",
+      "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P05",
@@ -783,7 +1053,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P05/arc-study-plan/journal-targets.md"
+    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P05/arc-study-plan/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rvi-P05",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Influence of Humanoid Locomotion and Camera Pose on Visual Acquisition Repeatability",
+      "progress": 13,
+      "description": "Pomiar wpływu chodu i ustawienia kamery na powtarzalność zdjęć. Wynikiem będą zalecenia akwizycji i metryki błędów.",
+      "journal": "Sensors",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Przygotować protokół powtarzanych pomiarów położenia kamery podczas lokomocji.",
+      "journalUrl": "https://www.mdpi.com/journal/sensors",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P06",
@@ -798,7 +1083,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P06/arc-study-plan/journal-targets.md"
+    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P06/arc-study-plan/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rvi-P06",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Closed-Loop Quality-Aware Image Acquisition for Autonomous Robotic Inspection",
+      "progress": 12,
+      "description": "Dobór i ponawianie ujęć na podstawie ostrości, ekspozycji oraz kompletności. Powstanie zamknięta pętla kontroli jakości obrazu.",
+      "journal": "Robotics and Autonomous Systems",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Zdefiniować mierzalne progi ostrości, ekspozycji i kompletności obrazów.",
+      "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P07",
@@ -813,7 +1113,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.ieee-ras.org/publications/t-rl/",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P07/arc-study-plan/journal-targets.md"
+    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P07/arc-study-plan/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rvi-P07",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Closing the Sim-to-Real Gap in Autonomous Humanoid Visual Inspection",
+      "progress": 9,
+      "description": "Porównanie scenariuszy symulacyjnych z rzeczywistymi oraz analiza różnic domenowych. Rezultatem będzie procedura transferu i raport ograniczeń.",
+      "journal": "Journal of Field Robotics",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Ustalić legalny, porównywalny zbiór rzeczywistych ujęć do analizy sim-to-real.",
+      "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-RVI-P08",
@@ -828,7 +1143,22 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": null,
-    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P08/arc-study-plan/journal-targets.md"
+    "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P08/arc-study-plan/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-rvi-P08",
+      "project": "arc-rvi",
+      "projectUrl": "https://matpomgit.github.io/arc-rvi/",
+      "title": "Experimental Evaluation of Autonomous Humanoid Robots for Standardized Visual Documentation",
+      "progress": 8,
+      "description": "Walidacja dokumentowania obiektów przez humanoida w powtarzalnych zadaniach terenowych. Powstanie protokół eksperymentu i metryki użyteczności.",
+      "journal": "Journal of Field Robotics",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Określić kryteria walidacji terenowej i zakres dostępnego sprzętu.",
+      "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-S4D-P01",
@@ -843,7 +1173,22 @@
     "nextStep": "Zamrożenie benchmarku i walidacja terenowa lub równoważna.",
     "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
     "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "legacyRecord": {
+      "id": "arc-s4d-tam-P01",
+      "project": "arc-s4d-tam",
+      "projectUrl": "https://matpomgit.github.io/arc-s4d-tam/",
+      "title": "S4D-TAM: hierarchical perception and navigation in GNSS-degraded environments",
+      "progress": 68,
+      "description": "Porównanie autonomicznej nawigacji z metodami SLAM na zbiorach UAV, ablacje i walidacja w warunkach zbliżonych do terenowych. Rezultatem będzie model nawigacji i powtarzalny benchmark.",
+      "journal": "Journal of Field Robotics",
+      "journalConfirmed": true,
+      "status": "Manuskrypt i protokół; brak pełnej walidacji",
+      "nextStep": "Zamrozić protokół benchmarku i wykonać pełne porównania z bazowymi metodami nawigacji.",
+      "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
+      "ministerialPoints": 140,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   },
   {
     "id": "MSC-MUS-P01",
@@ -1001,13 +1346,73 @@
       "projectUrl": "https://matpomgit.github.io/arc-dera-hri/",
       "title": "DERA-HRI: development and psychometric validation of an affective human–robot interaction questionnaire",
       "progress": 24,
-      "description": "Planowana walidacja psychometryczna kwestionariusza afektywnej interakcji człowiek–robot, obejmująca strukturę czynnikową, rzetelność i trafność.",
+      "description": "Planowana ocena struktury czynnikowej, rzetelności i trafności kwestionariusza po interakcji z robotem. Rezultatem byłoby zwalidowane narzędzie pomiarowe.",
       "journal": "International Journal of Social Robotics",
       "journalConfirmed": false,
       "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
       "nextStep": "Przygotować protokół badania pilotażowego i plan analizy psychometrycznej przed rekrutacją.",
       "journalUrl": "https://link.springer.com/journal/12369",
       "ministerialPoints": null,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
+  },
+  {
+    "id": "MSC-RGBT-P07",
+    "project": "arc-robo",
+    "projectUrl": "https://github.com/MatPomGit/arc-robo",
+    "title": "Energy-aware adaptive multimodal inference",
+    "progress": null,
+    "description": "Opcjonalne badanie sterowania wyborem sensora i rozdzielczości zależnie od budżetu energii. Rezultatem byłaby polityka oszczędzania energii; praca wstrzymana.",
+    "journal": "IEEE Access",
+    "journalConfirmed": false,
+    "status": "Wstrzymany (opcjonalny)",
+    "nextStep": "Wznowić po spełnieniu warunków projektu kanonicznego.",
+    "journalUrl": "https://ieeeaccess.ieee.org/",
+    "ministerialPoints": null,
+    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "legacyRecord": {
+      "id": "arc-rgbt-P07",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Energy-aware adaptive multimodal inference",
+      "progress": 0,
+      "description": "Opcjonalne badanie sterowania wyborem sensora i rozdzielczości zależnie od budżetu energii. Rezultatem byłaby polityka oszczędzania energii; praca wstrzymana.",
+      "journal": "IEEE Access",
+      "journalConfirmed": false,
+      "status": "HOLD: etap opcjonalny",
+      "nextStep": "HOLD: zdecydować o aktywacji po zakończeniu pomiarów wydajności P03.",
+      "journalUrl": "https://ieeeaccess.ieee.org/",
+      "ministerialPoints": 100,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
+  },
+  {
+    "id": "MSC-RGBT-P08",
+    "project": "arc-robo",
+    "projectUrl": "https://github.com/MatPomGit/arc-robo",
+    "title": "Uncertainty-aware RGB–thermal registration",
+    "progress": null,
+    "description": "Opcjonalna analiza niepewności kalibracji przestrzenno-czasowej i wpływu na ryzyko detekcji. Rezultatem byłyby granice niepewności; praca wstrzymana.",
+    "journal": "Information Fusion",
+    "journalConfirmed": false,
+    "status": "Wstrzymany (opcjonalny)",
+    "nextStep": "Wznowić po spełnieniu warunków projektu kanonicznego.",
+    "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
+    "ministerialPoints": null,
+    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "legacyRecord": {
+      "id": "arc-rgbt-P08",
+      "project": "arc-rgbt",
+      "projectUrl": "https://matpomgit.github.io/arc-rgbt/",
+      "title": "Uncertainty-aware RGB–thermal registration",
+      "progress": 0,
+      "description": "Opcjonalna analiza niepewności kalibracji przestrzenno-czasowej i wpływu na ryzyko detekcji. Rezultatem byłyby granice niepewności; praca wstrzymana.",
+      "journal": "Information Fusion",
+      "journalConfirmed": false,
+      "status": "HOLD: etap opcjonalny",
+      "nextStep": "HOLD: zdecydować o aktywacji po wynikach kalibracji i rejestracji P02.",
+      "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
+      "ministerialPoints": 200,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     }
   }
