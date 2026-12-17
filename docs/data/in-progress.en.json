@@ -316,49 +316,50 @@
   },
   "MSC-RVI-P01": {
     "title": "Reproducible inspection benchmark from nominal to challenging scenes",
-    "description": "Research topic: Reproducible inspection benchmark from nominal to challenging scenes. Stage: planned.",
+    "description": "Reproducible simulation benchmark for robotic inspection viewpoint planning. ICAISC manuscript v1.5.1 reports exploratory budget comparisons, coverage regret and sensitivity analysis; physical validation is not included.",
     "status": "Planned",
-    "nextStep": "Verify the current stage and next milestone."
+    "nextStep": "Evidence audit and submission decision.",
+    "journal": "ICAISC 2027 (conditional)"
   },
   "MSC-RVI-P02": {
     "title": "Robust target instance localisation amid distractors",
-    "description": "Research topic: Robust target instance localisation amid distractors. Stage: planned.",
+    "description": "Planned study of robust instance-level object localisation in multi-object environments using a humanoid robot. A manuscript template is available.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P03": {
     "title": "Whole-body humanoid kinematic constraints in viewpoint planning",
-    "description": "Research topic: Whole-body humanoid kinematic constraints in viewpoint planning. Stage: planned.",
+    "description": "Whole-body-aware viewpoint and path planning for humanoid inspection. A manuscript template is available without reported findings.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P04": {
     "title": "Active visual coverage of partially unknown inspection scenes",
-    "description": "Research topic: Active visual coverage of partially unknown inspection scenes. Stage: planned.",
+    "description": "Planned investigation of uncertainty-aware active visual coverage of partially unknown objects.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P05": {
     "title": "Repeatability of image acquisition and robot pose",
-    "description": "Research topic: Repeatability of image acquisition and robot pose. Stage: planned.",
+    "description": "Planned evaluation of humanoid locomotion and camera pose effects on visual acquisition repeatability.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P06": {
     "title": "Closed-loop quality-controlled image acquisition",
-    "description": "Research topic: Closed-loop quality-controlled image acquisition. Stage: planned.",
+    "description": "Planned investigation of closed-loop quality-aware image acquisition for autonomous robotic inspection.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P07": {
     "title": "Evaluation of inspection strategy transfer from simulation to reality",
-    "description": "Research topic: Evaluation of inspection strategy transfer from simulation to reality. Stage: planned.",
+    "description": "Planned evaluation of simulation-to-real transfer in autonomous humanoid visual inspection.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P08": {
     "title": "Field validation of autonomous versus manual inspection",
-    "description": "Research topic: Field validation of autonomous versus manual inspection. Stage: planned.",
+    "description": "Planned experimental evaluation of autonomous humanoids for standardised visual documentation. A manuscript template is available.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
