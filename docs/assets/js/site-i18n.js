@@ -205,7 +205,7 @@
       if (!translation || !translation.description || !translation.nextStep) {
         throw new Error('Missing translation for manuscript: ' + original.id);
       }
-      return { ...original, description: translation.description, nextStep: translation.nextStep };
+      return { ...original, title: translation.title || original.title, status: translation.status || original.status, journal: translation.journal || original.journal, description: translation.description, nextStep: translation.nextStep };
     });
   }
 
