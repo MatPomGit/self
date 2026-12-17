@@ -719,5 +719,60 @@
     "status": "Manuscript draft; computational study completed",
     "nextStep": "Validate sources and PDF v1.4.1 and conduct independent scientific review.",
     "journal": "To be determined"
+  },
+  "MSC-CR-P02": {
+    "title": "Longitudinal transfer of independent judgment in adults after AI use",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P03": {
+    "title": "Linguistic diffusion of norms in social networks with AI",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P04": {
+    "title": "LLM advice framing and missing context in detecting unwarranted assumptions",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P05": {
+    "title": "Developmental mapping of trust and independent thinking with AI",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P06": {
+    "title": "Brief AI education and cognitive independence",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P07": {
+    "title": "Confident tone of the first LLM response and uncritical acceptance of recommendations",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P08": {
+    "title": "Students' natural prompts, disclosure of assumptions and quality of independent reasoning",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P09": {
+    "title": "AI advice, responsibility and peer relationships",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-CR-P10": {
+    "title": "Educational stage and delayed transfer of independent judgment in students using AI",
+    "status": "Prospective manuscript",
+    "journal": "To be determined"
+  },
+  "MSC-PAIN-P04": {
+    "title": "Correction of facts and moral norms: a conditional meta-analysis",
+    "status": "Conditional",
+    "journal": "To be determined"
+  },
+  "MSC-PAIN-P05": {
+    "title": "Neuroscientific explanations of harm and limits of reverse inference",
+    "status": "Study plan",
+    "journal": "To be determined"
   }
 }
