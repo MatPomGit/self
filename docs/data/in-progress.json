@@ -1773,15 +1773,15 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Korekta faktów a normy moralne: warunkowa metaanaliza",
     "progress": null,
-    "status": "Warunkowy",
+    "status": "Protokół syntezy jakościowej; metaanaliza warunkowa",
     "researchStage": "CONDITIONAL",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/catalog.json",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P04/README.md",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "description": "Plan badawczy dotyczący zagadnienia: Korekta faktów a normy moralne: warunkowa metaanaliza.",
-    "nextStep": "Zweryfikować warunki rozpoczęcia badania i dostępność danych."
+    "description": "Synteza badań nad różnicami między aktualizacją przekonań faktualnych, normami moralnymi i zmianą zachowania po korekcie informacji. Metaanaliza zależy od porównywalności efektów.",
+    "nextStep": "Przeprowadzić niezależną selekcję badań, ocenę ryzyka błędu i audyt porównywalności efektów."
   },
   {
     "id": "MSC-PAIN-P05",
@@ -1789,15 +1789,15 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Neuronaukowe wyjaśnianie krzywdy i granice wnioskowania odwrotnego",
     "progress": null,
-    "status": "Plan badania",
+    "status": "Szkic syntezy krytycznej",
     "researchStage": "PLAN",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/catalog.json",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P05/README.md",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "description": "Plan badawczy dotyczący zagadnienia: Neuronaukowe wyjaśnianie krzywdy i granice wnioskowania odwrotnego.",
-    "nextStep": "Doprecyzować protokół, główny estymand i plan analizy."
+    "description": "Krytyczna synteza neuronaukowa rozróżniająca lęk antycypacyjny, ocenę moralną, decyzje o karaniu i znaczenie religijne, z kontrolą wnioskowania odwrotnego.",
+    "nextStep": "Uzupełnić macierz dowodów zadanie–kontrast–konstrukt i przeprowadzić audyt wnioskowania odwrotnego."
   },
   {
     "id": "MSC-HRI-P05",
@@ -1805,14 +1805,14 @@
     "projectUrl": "https://github.com/MatPomGit/arc-robo",
     "title": "Benchmark multimodalnej predykcji bezpieczeństwa HRI",
     "progress": null,
-    "status": "Warunkowy",
+    "status": "Warunkowy projekt przed pilotażem",
     "researchStage": "CONDITIONAL",
-    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "stageEvidence": "msc-hri-safety/manuscripts/conditional_publication_gates.md",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "description": "Plan badawczy dotyczący zagadnienia: Benchmark multimodalnej predykcji bezpieczeństwa HRI.",
-    "nextStep": "Zweryfikować warunki rozpoczęcia badania i dostępność danych."
+    "description": "Warunkowy benchmark multimodalnej percepcji, predykcji i decyzji związanych z bezpieczeństwem interakcji człowiek–humanoid, uwzględniający zmianę rozkładu danych.",
+    "nextStep": "Po pilotażu ocenić kompletność danych, rozłączność prób, zadania benchmarkowe, modele bazowe i kryteria udostępnienia."
   },
   {
     "id": "MSC-HRI-P06",
@@ -1820,13 +1820,13 @@
     "projectUrl": "https://github.com/MatPomGit/arc-robo",
     "title": "Walidacja real-to-sim digital twin dla bezpieczeństwa humanoida",
     "progress": null,
-    "status": "Warunkowy",
+    "status": "Warunkowy projekt przed pilotażem",
     "researchStage": "CONDITIONAL",
-    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "stageEvidence": "msc-hri-safety/manuscripts/conditional_publication_gates.md",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "description": "Plan badawczy dotyczący zagadnienia: Walidacja real-to-sim digital twin dla bezpieczeństwa humanoida.",
-    "nextStep": "Zweryfikować warunki rozpoczęcia badania i dostępność danych."
+    "description": "Warunkowa ocena zachowania obserwabli bezpieczeństwa i wniosków porównawczych w dopasowanych próbach fizycznych i symulacyjnych Unitree G1.",
+    "nextStep": "Przygotować sparowane próby, ustalić tolerancje obserwabli i ocenić kryteria GO/NO-GO po pilotażu."
   }
 ]
