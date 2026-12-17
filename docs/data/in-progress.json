@@ -981,18 +981,34 @@
     "publicListingReviewRequired": false
   },
   {
-    "id": "arc-dera-hri-P01",
-    "project": "arc-dera-hri",
-    "projectUrl": "https://matpomgit.github.io/arc-dera-hri/",
-    "title": "DERA-HRI: development and psychometric validation of an affective human–robot interaction questionnaire",
-    "progress": 24,
+    "id": "MSC-DERA-P01",
+    "project": "arc-neuro",
+    "projectUrl": "https://github.com/MatPomGit/arc-neuro/tree/main/manuscripts/MSC-DERA-P01",
+    "title": "Struktura czynnikowa i trafność narzędzia DERA-HRI do oceny doświadczenia interakcji z humanoidem",
+    "progress": null,
     "description": "Planowana walidacja psychometryczna kwestionariusza afektywnej interakcji człowiek–robot, obejmująca strukturę czynnikową, rzetelność i trafność.",
-    "journal": "International Journal of Social Robotics",
+    "journal": "Behavior Research Methods",
     "journalConfirmed": false,
-    "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+    "status": "Koncepcja; wymagane dane walidacyjne",
     "nextStep": "Przygotować protokół badania pilotażowego i plan analizy psychometrycznej przed rekrutacją.",
-    "journalUrl": "https://link.springer.com/journal/12369",
+    "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-DERA-P01/journal-targets.md",
+    "legacyRecord": {
+      "id": "arc-dera-hri-P01",
+      "project": "arc-dera-hri",
+      "projectUrl": "https://matpomgit.github.io/arc-dera-hri/",
+      "title": "DERA-HRI: development and psychometric validation of an affective human–robot interaction questionnaire",
+      "progress": 24,
+      "description": "Planowana walidacja psychometryczna kwestionariusza afektywnej interakcji człowiek–robot, obejmująca strukturę czynnikową, rzetelność i trafność.",
+      "journal": "International Journal of Social Robotics",
+      "journalConfirmed": false,
+      "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
+      "nextStep": "Przygotować protokół badania pilotażowego i plan analizy psychometrycznej przed rekrutacją.",
+      "journalUrl": "https://link.springer.com/journal/12369",
+      "ministerialPoints": null,
+      "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
+    }
   }
 ]
