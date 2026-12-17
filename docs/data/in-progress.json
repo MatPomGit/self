@@ -15,7 +15,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/README.md; journal-targets.md (2026-11-22)",
     "journalIssn": "1071-5819",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "SOURCE_PLANNED_ARTICLE",
+    "recordKind": "IDEA",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ADHD-P01",
@@ -33,7 +36,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/journal-targets.md",
     "journalIssn": "1087-0547",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ADHD-P02",
@@ -51,7 +57,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/journal-targets.md",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ADHD-P03",
@@ -69,7 +78,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/journal-targets.md",
     "journalIssn": "1087-0547",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ADHD-P05",
@@ -87,7 +99,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/journal-targets.md",
     "journalIssn": "0165-0270",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ADHD-R01",
@@ -98,14 +113,17 @@
     "description": "Systematyczny przegląd zakresowy czasowych miar odzyskiwania regulacji w cyfrowym zdrowiu psychicznym i treningu poznawczym. Opracowanie obejmuje taksonomię wskaźników wykraczających poza poprawność zadaniową i nasilenie objawów.",
     "journal": "Journal of Attention Disorders",
     "journalConfirmed": false,
-    "status": "Przegląd literatury",
+    "status": "Przegląd literatury w toku",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/journal-targets.md",
     "journalIssn": "1087-0547",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "REVIEW_IN_PROGRESS",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ADHD-R02",
@@ -116,14 +134,17 @@
     "description": "Systematyczny przegląd zakresowy mobilnego i niskokanałowego EEG w badaniach ADHD i neurorozwoju dzieci, ze szczególnym uwzględnieniem synchronizacji zdarzeń zadaniowych i kontroli artefaktów.",
     "journal": "Neuroscience & Biobehavioral Reviews",
     "journalConfirmed": false,
-    "status": "Przegląd literatury",
+    "status": "Przegląd literatury w toku",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/neuroscience-and-biobehavioral-reviews/0149-7634",
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/journal-targets.md",
     "journalIssn": "0149-7634",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "REVIEW_IN_PROGRESS",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ADHD-S02",
@@ -134,14 +155,17 @@
     "description": "Opracowanie reprodukowalnego schematu zdarzeń wyzwania, regulacji i odzyskiwania kontroli w grach adaptacyjnych. Manuskrypt obejmuje model telemetrii, walidację odtwarzania zdarzeń oraz zasady ochrony prywatności.",
     "journal": "Behavior Research Methods",
     "journalConfirmed": false,
-    "status": "Szkic metodologii",
+    "status": "Opracowanie metodologii",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/journal-targets.md",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "METHODS_DRAFT",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-AFFECT-P05",
@@ -174,7 +198,10 @@
     },
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ATTACH-P01",
@@ -192,7 +219,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/journal-targets.md",
     "journalIssn": "0265-4075",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ATTACH-P02",
@@ -203,14 +233,17 @@
     "description": "Analiza identyfikowalności modeli dynamicznej regulacji relacyjnej, ze szczególnym uwzględnieniem równoważności obserwacyjnej odmiennych mechanizmów sterowania. Projekt obejmuje symulacje, analizę odporności i kryteria falsyfikacji.",
     "journal": "Psychological Methods",
     "journalConfirmed": false,
-    "status": "Szkic metodologii",
+    "status": "Opracowanie metodologii",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.apa.org/pubs/journals/met/about",
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/journal-targets.md",
     "journalIssn": "1082-989X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "METHODS_DRAFT",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ATTACH-P03",
@@ -228,7 +261,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/journal-targets.md",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-ATTACH-P04",
@@ -246,7 +282,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/journal-targets.md",
     "journalIssn": "0265-4075",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-CR-P01",
@@ -264,7 +303,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/journal-targets.md",
     "journalIssn": "0747-5632",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-EYE-P01",
@@ -282,7 +324,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/journal-targets.md",
     "journalIssn": "0018-9456",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-NDD-P01",
@@ -300,7 +345,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/journal-targets.md",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "REVISION",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-NDD-P02",
@@ -318,7 +366,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/journal-targets.md",
     "journalIssn": "1046-1310",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PREANALYSIS",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-PAIN-P01",
@@ -336,7 +387,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/journal-targets.md",
     "journalIssn": "0732-118X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-PAIN-P02",
@@ -354,7 +408,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/journal-targets.md",
     "journalIssn": "0022-2496",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "SYNTHETIC_ONLY",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-PAIN-P03",
@@ -372,7 +429,10 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/journal-targets.md",
     "journalIssn": "1941-1022",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "ACTIVE",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-PAIN-P06",
@@ -391,7 +451,10 @@
     "journalIssn": "1460-7425",
     "pointsBasis": "2024; verified against UJ and SGH journal registers",
     "pointsEvidence": "https://apacz.matinf.uj.edu.pl/czasopisma/229990-jasss_the_journal_of_artificial_societies_and_social_simulation",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "SYNTHETIC_ONLY",
+    "recordKind": "MANUSCRIPT",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-AFFECT-P01",
@@ -1512,7 +1575,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1554-351X",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "CANDIDATE_VALIDATION_DATA_REQUIRED",
+    "recordKind": "IDEA",
+    "stageEvidence": "arc-neuro/manuscripts/catalog.json"
   },
   {
     "id": "MSC-RGBT-P07",
