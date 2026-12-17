@@ -11,8 +11,10 @@
     "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/README.md; journal-targets.md (2026-11-22)"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/README.md; journal-targets.md (2026-11-22)",
+    "journalIssn": "1071-5819",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ADHD-P01",
@@ -26,8 +28,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/journal-targets.md",
+    "journalIssn": "1087-0547",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ADHD-P02",
@@ -41,8 +45,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/journal-targets.md",
+    "journalIssn": "1554-351X",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ADHD-P03",
@@ -56,8 +62,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/journal-targets.md",
+    "journalIssn": "1087-0547",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ADHD-P05",
@@ -71,8 +79,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/journal-of-neuroscience-methods/0165-0270",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/journal-targets.md"
+    "ministerialPoints": 100,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/journal-targets.md",
+    "journalIssn": "0165-0270",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ADHD-R01",
@@ -86,8 +96,10 @@
     "status": "Przegląd literatury",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/journal-targets.md",
+    "journalIssn": "1087-0547",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ADHD-R02",
@@ -101,8 +113,10 @@
     "status": "Przegląd literatury",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/neuroscience-and-biobehavioral-reviews/0149-7634",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/journal-targets.md"
+    "ministerialPoints": 200,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/journal-targets.md",
+    "journalIssn": "0149-7634",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ADHD-S02",
@@ -116,8 +130,10 @@
     "status": "Szkic metodologii",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/journal-targets.md",
+    "journalIssn": "1554-351X",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-AFFECT-P05",
@@ -131,7 +147,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
-    "ministerialPoints": null,
+    "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/journal-targets.md",
     "legacyRecord": {
       "id": "arc-affective-P05",
@@ -147,7 +163,9 @@
       "journalUrl": "https://www.mdpi.com/journal/sensors",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1554-351X",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ATTACH-P01",
@@ -161,8 +179,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/journal-targets.md"
+    "ministerialPoints": 100,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/journal-targets.md",
+    "journalIssn": "0265-4075",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ATTACH-P02",
@@ -176,8 +196,10 @@
     "status": "Szkic metodologii",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.apa.org/pubs/journals/met/about",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/journal-targets.md"
+    "ministerialPoints": 200,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/journal-targets.md",
+    "journalIssn": "1082-989X",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ATTACH-P03",
@@ -191,8 +213,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/journal-targets.md",
+    "journalIssn": "1554-351X",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-ATTACH-P04",
@@ -206,8 +230,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/journal-targets.md"
+    "ministerialPoints": 100,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/journal-targets.md",
+    "journalIssn": "0265-4075",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-CR-P01",
@@ -221,8 +247,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/journal-targets.md",
+    "journalIssn": "0747-5632",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-EYE-P01",
@@ -236,8 +264,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/journal-targets.md"
+    "ministerialPoints": 100,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/journal-targets.md",
+    "journalIssn": "0018-9456",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-NDD-P01",
@@ -251,8 +281,10 @@
     "status": "Redakcja",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/journal-targets.md",
+    "journalIssn": "1554-351X",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-NDD-P02",
@@ -266,8 +298,10 @@
     "status": "Przygotowanie analiz",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/12144/aims-and-scope",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/journal-targets.md"
+    "ministerialPoints": 70,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/journal-targets.md",
+    "journalIssn": "1046-1310",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-PAIN-P01",
@@ -281,8 +315,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/new-ideas-in-psychology/0732-118X",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/journal-targets.md"
+    "ministerialPoints": 70,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/journal-targets.md",
+    "journalIssn": "0732-118X",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-PAIN-P02",
@@ -296,8 +332,10 @@
     "status": "Wyłącznie wyniki syntetyczne",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/journal-of-mathematical-psychology/0022-2496",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/journal-targets.md"
+    "ministerialPoints": 100,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/journal-targets.md",
+    "journalIssn": "0022-2496",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-PAIN-P03",
@@ -311,8 +349,10 @@
     "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.apa.org/pubs/journals/rel",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/journal-targets.md"
+    "ministerialPoints": 200,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/journal-targets.md",
+    "journalIssn": "1941-1022",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-PAIN-P06",
@@ -342,7 +382,7 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control",
     "ministerialPoints": 140,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "publicListingReviewRequired": true,
     "legacyRecord": {
       "id": "arc-affective-P01",
@@ -358,7 +398,8 @@
       "journalUrl": "https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1746-8094"
   },
   {
     "id": "MSC-AFFECT-P02",
@@ -373,7 +414,7 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
     "ministerialPoints": 200,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "publicListingReviewRequired": true,
     "legacyRecord": {
       "id": "arc-affective-P02",
@@ -389,7 +430,8 @@
       "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
       "ministerialPoints": 200,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1566-2535"
   },
   {
     "id": "MSC-AFFECT-P03",
@@ -404,7 +446,7 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.computer.org/csdl/journal/ta",
     "ministerialPoints": 140,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "publicListingReviewRequired": true,
     "legacyRecord": {
       "id": "arc-affective-P03",
@@ -420,7 +462,8 @@
       "journalUrl": "https://www.computer.org/csdl/journal/ta",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1949-3045"
   },
   {
     "id": "MSC-AFFECT-P04",
@@ -435,7 +478,7 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
     "ministerialPoints": 100,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "publicListingReviewRequired": true,
     "legacyRecord": {
       "id": "arc-affective-P04",
@@ -451,7 +494,8 @@
       "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0167-8655"
   },
   {
     "id": "MSC-AFFECT-P06",
@@ -465,8 +509,8 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.sciencedirect.com/journal/entertainment-computing",
-    "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "ministerialPoints": 70,
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "publicListingReviewRequired": true,
     "legacyRecord": {
       "id": "arc-affective-P06",
@@ -482,7 +526,8 @@
       "journalUrl": "https://www.sciencedirect.com/journal/entertainment-computing",
       "ministerialPoints": null,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1875-9521"
   },
   {
     "id": "MSC-AFFECT-P08",
@@ -497,7 +542,7 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieeeaccess.ieee.org/",
     "ministerialPoints": 100,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "publicListingReviewRequired": true,
     "legacyRecord": {
       "id": "arc-affective-P08",
@@ -513,7 +558,8 @@
       "journalUrl": "https://ieeeaccess.ieee.org/",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "2169-3536"
   },
   {
     "id": "MSC-AR-P01",
@@ -632,7 +678,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
-    "ministerialPoints": null,
+    "ministerialPoints": 140,
     "journalEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/journal-targets.md",
     "legacyRecord": {
       "id": "arc-affective-P07",
@@ -648,7 +694,9 @@
       "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0921-8890",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-HRI-P01",
@@ -662,8 +710,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
-    "ministerialPoints": null,
-    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P01/arc-study-plan/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P01/arc-study-plan/journal-targets.md",
+    "journalIssn": "0921-8890",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-HRI-P02",
@@ -677,8 +727,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/12369/aims-and-scope",
-    "ministerialPoints": null,
-    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P02/arc-study-plan/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P02/arc-study-plan/journal-targets.md",
+    "journalIssn": "1875-4791",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-HRI-P03",
@@ -692,8 +744,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
-    "ministerialPoints": null,
-    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P03/arc-study-plan/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P03/arc-study-plan/journal-targets.md",
+    "journalIssn": "0921-8890",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-HRI-P04",
@@ -707,8 +761,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/reliability-engineering-and-system-safety/0951-8320",
-    "ministerialPoints": null,
-    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P04/arc-study-plan/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P04/arc-study-plan/journal-targets.md",
+    "journalIssn": "0951-8320",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-HRI-P07",
@@ -722,8 +778,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/reliability-engineering-and-system-safety/0951-8320",
-    "ministerialPoints": null,
-    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P07/arc-study-plan/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P07/arc-study-plan/journal-targets.md",
+    "journalIssn": "0951-8320",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-HRI-P08",
@@ -737,8 +795,10 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/12369/aims-and-scope",
-    "ministerialPoints": null,
-    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P08/arc-study-plan/journal-targets.md"
+    "ministerialPoints": 140,
+    "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P08/arc-study-plan/journal-targets.md",
+    "journalIssn": "1875-4791",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RGBT-P01",
@@ -752,7 +812,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.mdpi.com/journal/sensors/about",
-    "ministerialPoints": null,
+    "ministerialPoints": 100,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P01/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rgbt-P01",
@@ -768,7 +828,9 @@
       "journalUrl": "https://www.mdpi.com/journal/sensors",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1424-8220",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RGBT-P02",
@@ -782,7 +844,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
-    "ministerialPoints": null,
+    "ministerialPoints": 100,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P02/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rgbt-P02",
@@ -798,7 +860,9 @@
       "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
       "ministerialPoints": 200,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0018-9456",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RGBT-P03",
@@ -812,7 +876,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
-    "ministerialPoints": null,
+    "ministerialPoints": 100,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P03/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rgbt-P03",
@@ -828,7 +892,9 @@
       "journalUrl": "https://ieeeaccess.ieee.org/",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0018-9456",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RGBT-P04",
@@ -842,7 +908,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
-    "ministerialPoints": null,
+    "ministerialPoints": 70,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P04/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rgbt-P04",
@@ -858,7 +924,9 @@
       "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0262-8856",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RGBT-P05",
@@ -872,7 +940,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
-    "ministerialPoints": null,
+    "ministerialPoints": 70,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P05/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rgbt-P05",
@@ -888,7 +956,9 @@
       "journalUrl": "https://link.springer.com/journal/138",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0262-8856",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RGBT-P06",
@@ -902,7 +972,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
-    "ministerialPoints": null,
+    "ministerialPoints": 70,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P06/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rgbt-P06",
@@ -918,7 +988,9 @@
       "journalUrl": "https://www.sciencedirect.com/journal/computer-vision-and-image-understanding",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0262-8856",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RVI-P01",
@@ -932,8 +1004,8 @@
     "status": "Planowany",
     "nextStep": "Audyt dowodów i decyzja o zgłoszeniu.",
     "journalUrl": "https://icaisc.eu/",
-    "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "ministerialPoints": 20,
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; konferencje, LP 670",
     "legacyRecord": {
       "id": "arc-rvi-P01",
       "project": "arc-rvi",
@@ -962,7 +1034,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
-    "ministerialPoints": null,
+    "ministerialPoints": 70,
     "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P02/arc-study-plan/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rvi-P02",
@@ -978,7 +1050,9 @@
       "journalUrl": "https://link.springer.com/journal/10846",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0262-8856",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RVI-P03",
@@ -992,7 +1066,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.ieee-ras.org/publications/ieee-robotics-and-automation-letters/",
-    "ministerialPoints": null,
+    "ministerialPoints": 200,
     "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P03/arc-study-plan/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rvi-P03",
@@ -1008,7 +1082,9 @@
       "journalUrl": "https://link.springer.com/journal/10514",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "2377-3766",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RVI-P04",
@@ -1022,7 +1098,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
-    "ministerialPoints": null,
+    "ministerialPoints": 140,
     "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P04/arc-study-plan/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rvi-P04",
@@ -1038,7 +1114,9 @@
       "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0921-8890",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RVI-P05",
@@ -1052,7 +1130,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
-    "ministerialPoints": null,
+    "ministerialPoints": 100,
     "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P05/arc-study-plan/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rvi-P05",
@@ -1068,7 +1146,9 @@
       "journalUrl": "https://www.mdpi.com/journal/sensors",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0018-9456",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RVI-P06",
@@ -1082,7 +1162,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
-    "ministerialPoints": null,
+    "ministerialPoints": 100,
     "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P06/arc-study-plan/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rvi-P06",
@@ -1098,7 +1178,9 @@
       "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0018-9456",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-RVI-P07",
@@ -1142,7 +1224,7 @@
     "status": "Planowany",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
-    "ministerialPoints": null,
+    "ministerialPoints": 140,
     "journalEvidence": "msc-rvi/manuscripts/MSC-RVI-P08/arc-study-plan/journal-targets.md",
     "legacyRecord": {
       "id": "arc-rvi-P08",
@@ -1158,7 +1240,9 @@
       "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "0921-8890",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
   },
   {
     "id": "MSC-S4D-P01",
@@ -1172,8 +1256,8 @@
     "status": "Szkic manuskryptu",
     "nextStep": "Zamrożenie benchmarku i walidacja terenowa lub równoważna.",
     "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
-    "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "ministerialPoints": 140,
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "legacyRecord": {
       "id": "arc-s4d-tam-P01",
       "project": "arc-s4d-tam",
@@ -1188,7 +1272,8 @@
       "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1556-4959"
   },
   {
     "id": "MSC-MUS-P01",
@@ -1337,8 +1422,8 @@
     "status": "Koncepcja; wymagane dane walidacyjne",
     "nextStep": "Przygotować protokół badania pilotażowego i plan analizy psychometrycznej przed rekrutacją.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
-    "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "ministerialPoints": 140,
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "journalEvidence": "arc-neuro/manuscripts/MSC-DERA-P01/journal-targets.md",
     "legacyRecord": {
       "id": "arc-dera-hri-P01",
@@ -1354,7 +1439,8 @@
       "journalUrl": "https://link.springer.com/journal/12369",
       "ministerialPoints": null,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1554-351X"
   },
   {
     "id": "MSC-RGBT-P07",
@@ -1368,8 +1454,8 @@
     "status": "Wstrzymany (opcjonalny)",
     "nextStep": "Wznowić po spełnieniu warunków projektu kanonicznego.",
     "journalUrl": "https://ieeeaccess.ieee.org/",
-    "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "ministerialPoints": 100,
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "legacyRecord": {
       "id": "arc-rgbt-P07",
       "project": "arc-rgbt",
@@ -1384,7 +1470,8 @@
       "journalUrl": "https://ieeeaccess.ieee.org/",
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "2169-3536"
   },
   {
     "id": "MSC-RGBT-P08",
@@ -1398,8 +1485,8 @@
     "status": "Wstrzymany (opcjonalny)",
     "nextStep": "Wznowić po spełnieniu warunków projektu kanonicznego.",
     "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
-    "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "ministerialPoints": 200,
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "legacyRecord": {
       "id": "arc-rgbt-P08",
       "project": "arc-rgbt",
@@ -1414,6 +1501,7 @@
       "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
       "ministerialPoints": 200,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "journalIssn": "1566-2535"
   }
 ]
