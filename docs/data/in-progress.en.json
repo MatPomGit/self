@@ -193,145 +193,46 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P01": {
+    "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
+    "nextStep": "Select two compatible public EEG datasets and define a cross-montage transfer protocol.",
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
-    "description": "Planned evaluation of sparse-channel EEG affect recognition across datasets and montages.",
-    "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
-    "legacyRecord": {
-      "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
-      "nextStep": "Select two compatible public EEG datasets and define a cross-montage transfer protocol."
-    },
-    "journal": "Biomedical Signal Processing and Control",
-    "ministerialPoints": 140,
-    "pointsStatus": "historical_2024"
+    "status": "Research plan",
+    "journal": "Biomedical Signal Processing and Control"
   },
   "MSC-AFFECT-P02": {
-    "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
-    "description": "Planned evaluation of multimodal fusion under missing modalities and uncertain measurements, including calibration.",
-    "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
-    "legacyRecord": {
-      "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
-      "nextStep": "Select a licensed multimodal dataset and plan missing-modality scenarios."
-    },
-    "journal": "Information Fusion",
-    "ministerialPoints": 200,
-    "pointsStatus": "historical_2024"
+    "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
+    "nextStep": "Select a licensed multimodal dataset and plan missing-modality scenarios.",
+    "title": "Uncertainty- and Missing-Modality-Aware Multimodal Fusion",
+    "status": "Research plan",
+    "journal": "Information Fusion"
   },
   "MSC-AFFECT-P03": {
-    "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
-    "description": "Planned personalised workload modelling accounting for signal drift across sessions.",
-    "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
-    "legacyRecord": {
-      "description": "Analysis of signal and cognitive workload changes between sessions. The planned outputs are an adaptive individual model and a validation protocol.",
-      "nextStep": "Prepare a repeated-session schedule and a signal drift assessment procedure."
-    },
-    "journal": "IEEE Transactions on Affective Computing",
-    "ministerialPoints": 140,
-    "pointsStatus": "historical_2024"
+    "description": "Analysis of signal and cognitive workload changes between sessions. The planned outputs are an adaptive individual model and a validation protocol.",
+    "nextStep": "Prepare a repeated-session schedule and a signal drift assessment procedure.",
+    "title": "Personalised Drift-Aware Workload Estimation Over Sessions",
+    "status": "Research plan",
+    "journal": "IEEE Transactions on Affective Computing"
   },
   "MSC-AFFECT-P04": {
-    "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
-    "description": "Planned evaluation of on-device facial behaviour analysis without retaining raw recordings.",
-    "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
-    "legacyRecord": {
-      "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
-      "nextStep": "Freeze the on-device test scenario without recording retention."
-    },
-    "journal": "Pattern Recognition Letters",
-    "ministerialPoints": 100,
-    "pointsStatus": "historical_2024"
+    "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
+    "nextStep": "Freeze the on-device test scenario without recording retention.",
+    "title": "Privacy-Preserving On-Device Facial-Behaviour Modelling",
+    "status": "Research plan",
+    "journal": "Pattern Recognition Letters"
   },
   "MSC-AFFECT-P06": {
-    "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
-    "description": "Planned comparison of game difficulty adaptation strategies governed by model uncertainty.",
-    "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
-    "legacyRecord": {
-      "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
-      "nextStep": "Prepare an N-of-1 experiment comparing difficulty adaptation rules."
-    },
-    "journal": "Entertainment Computing",
-    "ministerialPoints": 70,
-    "pointsStatus": "historical_2024"
+    "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
+    "nextStep": "Prepare an N-of-1 experiment comparing difficulty adaptation rules.",
+    "title": "Uncertainty-Gated Adaptation of Game Difficulty",
+    "status": "Research plan",
+    "journal": "Entertainment Computing"
   },
   "MSC-AFFECT-P08": {
-    "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
-    "description": "Planned evaluation of fault-tolerant multimodal CPU/GPU processing under real-time constraints.",
-    "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
-    "legacyRecord": {
-      "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
-      "nextStep": "Define identical CPU/GPU test workloads and failure metrics."
-    },
-    "journal": "IEEE Access",
-    "ministerialPoints": 100,
-    "pointsStatus": "historical_2024"
-  },
-  "MSC-AR-P01": {
-    "title": "Adaptive HUD information density and task errors in AR",
-    "description": "Comparison of multimodal cognitive-load-driven HUD adaptation with static and unimodal interfaces, focusing on task accuracy.",
-    "status": "Planned article",
-    "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
-  },
-  "MSC-AR-P02": {
-    "title": "Detection of frustration and attentional lapses during manual AR procedures",
-    "description": "Evaluation of personalisation and continual learning for recognising self-reported frustration and supporting manual procedures through microinterventions.",
-    "status": "Planned article",
-    "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
-  },
-  "MSC-AR-P03": {
-    "title": "AR rendering latency and oculomotor discomfort",
-    "description": "Investigation of controlled occlusion errors and asynchrony in relation to comfort, user experience and performance during extended AR sessions.",
-    "status": "Planned article",
-    "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
-  },
-  "MSC-AR-P04": {
-    "title": "3D spatial grounding of vision-language models in AR manipulation tasks",
-    "description": "Comparison of vision-language models integrated with 3D geometry against image-only approaches for referent identification and instruction placement.",
-    "status": "Planned article",
-    "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
-  },
-  "MSC-AR-P05": {
-    "title": "Autonomous AR assistant for manual procedure verification",
-    "description": "Evaluation of temporal procedure graphs against video-only analysis in terms of missed errors and false alarms.",
-    "status": "Planned article",
-    "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
-  },
-  "MSC-AR-P06": {
-    "title": "Multimodal human-agent communication and shared attention in AR",
-    "description": "Investigation of how agent message representation and modality affect shared attention, task performance and trust.",
-    "status": "Planned article",
-    "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
-  },
-  "MSC-ADHD-P04": {
-    "title": "Transfer of regulation to embodied interaction and AR",
-    "description": "Research topic: Transfer of regulation to embodied interaction and AR. Stage: planned.",
-    "status": "In progress",
-    "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
+    "nextStep": "Define identical CPU/GPU test workloads and failure metrics.",
+    "title": "Real-Time Fault-Tolerant Multimodal Edge Inference",
+    "status": "Research plan",
+    "journal": "IEEE Access"
   },
   "MSC-AFFECT-P07": {
     "title": "Hand and gaze intent for safe robot teleoperation",
@@ -699,7 +600,8 @@
     },
     "journal": "IEEE Access",
     "ministerialPoints": 100,
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "title": "Energy-aware adaptive multimodal inference"
   },
   "MSC-RGBT-P08": {
     "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
@@ -711,7 +613,8 @@
     },
     "journal": "Information Fusion",
     "ministerialPoints": 200,
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "title": "Uncertainty-aware RGB–thermal registration"
   },
   "MSC-HUM-P01": {
     "title": "The Leftover Screw Paradox: When Does an Operation-Specific Check Pay for Itself?",
