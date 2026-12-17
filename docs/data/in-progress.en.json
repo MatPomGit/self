@@ -625,66 +625,66 @@
   },
   "MSC-CR-P02": {
     "title": "Longitudinal transfer of independent judgment in adults after AI use",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: Longitudinal transfer of independent judgment in adults after AI use.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Longitudinal study of independent judgment transfer after AI use in adults.",
+    "nextStep": "Specify transfer measures and the longitudinal protocol."
   },
   "MSC-CR-P03": {
     "title": "Linguistic diffusion of norms in social networks with AI",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: Linguistic diffusion of norms in social networks with AI.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Modelling linguistic diffusion of norms in social networks involving AI.",
+    "nextStep": "Validate the diffusion model and plan independent human behavioural validation."
   },
   "MSC-CR-P04": {
     "title": "LLM advice framing and missing context in detecting unwarranted assumptions",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: LLM advice framing and missing context in detecting unwarranted assumptions.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Study of how LLM advice framing and missing context affect detection of unwarranted assumptions.",
+    "nextStep": "Pilot and validate the manipulations before preregistration."
   },
   "MSC-CR-P05": {
     "title": "Developmental mapping of trust and independent thinking with AI",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: Developmental mapping of trust and independent thinking with AI.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Developmental comparison of trust in AI and independent thinking.",
+    "nextStep": "Specify the developmental comparison protocol."
   },
   "MSC-CR-P06": {
     "title": "Brief AI education and cognitive independence",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: Brief AI education and cognitive independence.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Intervention study of brief AI education and independent judgment.",
+    "nextStep": "Prepare the intervention and independent judgment transfer measures."
   },
   "MSC-CR-P07": {
     "title": "Confident tone of the first LLM response and uncritical acceptance of recommendations",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: Confident tone of the first LLM response and uncritical acceptance of recommendations.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "A 2 × 2 experiment separating confidence tone and LLM advice accuracy when assessing reliance on AI.",
+    "nextStep": "Pilot and preregister the design with a risk-difference estimand."
   },
   "MSC-CR-P08": {
     "title": "Students' natural prompts, disclosure of assumptions and quality of independent reasoning",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: Students' natural prompts, disclosure of assumptions and quality of independent reasoning.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Study of pupils' natural prompts, disclosure of assumptions and quality of independent reasoning.",
+    "nextStep": "Prepare independent coding of prompts and reasoning, and ethics review."
   },
   "MSC-CR-P09": {
     "title": "AI advice, responsibility and peer relationships",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: AI advice, responsibility and peer relationships.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Study of AI advice sources, attribution of responsibility and consequences for peer relationships.",
+    "nextStep": "Experimentally separate advice source from attribution of responsibility."
   },
   "MSC-CR-P10": {
     "title": "Educational stage and delayed transfer of independent judgment in students using AI",
-    "status": "Prospective manuscript",
+    "status": "Prospective study",
     "journal": "To be determined",
-    "description": "Research plan addressing: Educational stage and delayed transfer of independent judgment in students using AI.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Study of delayed transfer of independent judgment without AI across educational stages.",
+    "nextStep": "Check scale comparability and plan delayed measurement and hierarchical analysis."
   },
   "MSC-PAIN-P04": {
     "title": "Correction of facts and moral norms: a conditional meta-analysis",
