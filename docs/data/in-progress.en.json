@@ -47,7 +47,7 @@
   "MSC-ADHD-R01": {
     "title": "Review of temporal measures of recovery to regulation",
     "description": "A systematic scoping review of temporal recovery metrics in digital mental health and cognitive training, including a taxonomy of endpoints beyond task accuracy and symptom severity.",
-    "status": "Literature review",
+    "status": "Literature review in progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "Journal of Attention Disorders",
     "ministerialPoints": 140,
@@ -56,7 +56,7 @@
   "MSC-ADHD-R02": {
     "title": "Review of low-channel-count and mobile EEG in cognitive interventions",
     "description": "A systematic scoping review of wearable and low-density EEG in ADHD and paediatric neurodevelopmental research, focusing on task-event synchronisation and artefact control.",
-    "status": "Literature review",
+    "status": "Literature review in progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "Neuroscience & Biobehavioral Reviews",
     "ministerialPoints": 200,
