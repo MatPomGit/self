@@ -36,34 +36,34 @@
   },
   "MSC-ADHD-R01": {
     "title": "Review of temporal measures of recovery to regulation",
-    "description": "Research topic: Review of temporal measures of recovery to regulation. Stage: literature review.",
+    "description": "A systematic scoping review of temporal recovery metrics in digital mental health and cognitive training, including a taxonomy of endpoints beyond task accuracy and symptom severity.",
     "status": "Literature review",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-R02": {
     "title": "Review of low-channel-count and mobile EEG in cognitive interventions",
-    "description": "Research topic: Review of low-channel-count and mobile EEG in cognitive interventions. Stage: literature review.",
+    "description": "A systematic scoping review of wearable and low-density EEG in ADHD and paediatric neurodevelopmental research, focusing on task-event synchronisation and artefact control.",
     "status": "Literature review",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-S02": {
     "title": "Reproducible recovery event schema and deterministic replay",
-    "description": "Research topic: Reproducible recovery event schema and deterministic replay. Stage: methods draft.",
+    "description": "Development of a reproducible challenge–regulation–recovery event schema for adaptive serious games, covering telemetry modelling, replay validation and privacy governance.",
     "status": "Methods draft",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AFFECT-P05": {
     "title": "Hand kinematics as an indicator of cognitive demands beyond movement intensity",
-    "description": "Research topic: Hand kinematics as an indicator of cognitive demands beyond movement intensity. Stage: planned.",
+    "description": "Assessment of the incremental predictive value of hand kinematics beyond basic movement parameters for cognitive demands. Randomised repeated trials in 1–3 individuals and held-out session validation are proposed; empirical results are unavailable.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-ATTACH-P01": {
     "title": "A theory of dynamic attachment regulation in adults",
-    "description": "Research topic: A theory of dynamic attachment regulation in adults. Stage: in progress.",
+    "description": "A theoretical feedback-regulation framework for adult romantic attachment beyond static anxiety and avoidance dimensions, including measurement operationalisation and falsification criteria.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
