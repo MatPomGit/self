@@ -681,12 +681,15 @@
     "description": "Porównanie adaptacji HUD na podstawie multimodalnej estymacji obciążenia poznawczego z interfejsem statycznym i adaptacją jednomodalną. Głównym przedmiotem oceny jest poprawność wykonania zadania.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": true,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P01/paper.json"
   },
   {
     "id": "MSC-AR-P02",
@@ -697,12 +700,15 @@
     "description": "Ocena personalizacji i uczenia ciągłego w rozpoznawaniu deklarowanej frustracji oraz skuteczności mikrointerwencji wspierających wykonywanie procedur manualnych.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": true,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P02/paper.json"
   },
   {
     "id": "MSC-AR-P03",
@@ -713,12 +719,15 @@
     "description": "Badanie wpływu kontrolowanych błędów okluzji i asynchronii na komfort, doświadczenie użytkownika oraz wydajność podczas długich sesji AR.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": true,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P03/paper.json"
   },
   {
     "id": "MSC-AR-P04",
@@ -729,12 +738,15 @@
     "description": "Porównanie integracji modeli wizyjno-językowych z geometrią 3D i podejścia obrazowego pod względem poprawności wskazywania obiektów oraz pozycjonowania instrukcji.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": true,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P04/paper.json"
   },
   {
     "id": "MSC-AR-P05",
@@ -745,12 +757,15 @@
     "description": "Ocena temporalnego grafu procedury względem analizy strumienia wideo pod kątem pominiętych błędów i fałszywych alarmów.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": true,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P05/paper.json"
   },
   {
     "id": "MSC-AR-P06",
@@ -761,12 +776,15 @@
     "description": "Badanie wpływu reprezentacji i modalności komunikatów agenta na współdzielenie uwagi, sprawność zadaniową i zaufanie.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": true,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "planned",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P06/paper.json"
   },
   {
     "id": "MSC-ADHD-P04",
@@ -782,7 +800,10 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": true,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "active",
+    "publicationStage": "draft",
+    "stageEvidence": "arc-xr/manuscripts/MSC-ADHD-P04/paper.json"
   },
   {
     "id": "MSC-AFFECT-P07",
@@ -1484,7 +1505,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P02",
@@ -1500,7 +1523,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P03",
@@ -1516,7 +1541,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P04",
@@ -1532,7 +1559,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P05",
@@ -1548,7 +1577,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P06",
@@ -1564,7 +1595,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P07",
@@ -1580,7 +1613,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P08",
@@ -1596,7 +1631,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-MUS-P09",
@@ -1612,7 +1649,9 @@
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "pointsStatus": "venue_not_publicly_confirmed",
+    "researchStage": "protocol_preparation",
+    "stageEvidence": "Program-level status; individual stage not yet verified"
   },
   {
     "id": "MSC-DERA-P01",
