@@ -366,8 +366,11 @@
     "status": "Wyłącznie wyniki syntetyczne",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.jasss.org/",
-    "ministerialPoints": null,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/journal-targets.md"
+    "ministerialPoints": 70,
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/journal-targets.md",
+    "journalIssn": "1460-7425",
+    "pointsBasis": "2024; verified against UJ and SGH journal registers",
+    "pointsEvidence": "https://apacz.matinf.uj.edu.pl/czasopisma/229990-jasss_the_journal_of_artificial_societies_and_social_simulation"
   },
   {
     "id": "MSC-AFFECT-P01",
