@@ -195,7 +195,7 @@
   "MSC-AFFECT-P01": {
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
     "description": "Planned evaluation of sparse-channel EEG affect recognition across datasets and montages.",
-    "status": "Planned",
+    "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "legacyRecord": {
       "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
@@ -208,7 +208,7 @@
   "MSC-AFFECT-P02": {
     "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
     "description": "Planned evaluation of multimodal fusion under missing modalities and uncertain measurements, including calibration.",
-    "status": "Planned",
+    "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "legacyRecord": {
       "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
@@ -221,7 +221,7 @@
   "MSC-AFFECT-P03": {
     "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
     "description": "Planned personalised workload modelling accounting for signal drift across sessions.",
-    "status": "Planned",
+    "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "legacyRecord": {
       "description": "Analysis of signal and cognitive workload changes between sessions. The planned outputs are an adaptive individual model and a validation protocol.",
@@ -234,7 +234,7 @@
   "MSC-AFFECT-P04": {
     "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
     "description": "Planned evaluation of on-device facial behaviour analysis without retaining raw recordings.",
-    "status": "Planned",
+    "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "legacyRecord": {
       "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
@@ -247,7 +247,7 @@
   "MSC-AFFECT-P06": {
     "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
     "description": "Planned comparison of game difficulty adaptation strategies governed by model uncertainty.",
-    "status": "Planned",
+    "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "legacyRecord": {
       "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
@@ -260,7 +260,7 @@
   "MSC-AFFECT-P08": {
     "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
     "description": "Planned evaluation of fault-tolerant multimodal CPU/GPU processing under real-time constraints.",
-    "status": "Planned",
+    "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "legacyRecord": {
       "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
@@ -712,5 +712,12 @@
     "journal": "Information Fusion",
     "ministerialPoints": 200,
     "pointsStatus": "historical_2024"
+  },
+  "MSC-HUM-P01": {
+    "title": "The Leftover Screw Paradox: When Does an Operation-Specific Check Pay for Itself?",
+    "description": "Computational study of the value of independent assembly checks under ambiguous part counts.",
+    "status": "Manuscript draft; computational study completed",
+    "nextStep": "Validate sources and PDF v1.4.1 and conduct independent scientific review.",
+    "journal": "To be determined"
   }
 }
