@@ -734,5 +734,12 @@
     "nextStep": "Prepare metrological qualification and a test–retest pilot of the task battery.",
     "status": "Methodological design; no empirical data",
     "journal": "To be determined"
+  },
+  "MSC-PAIN-P07": {
+    "title": "Experimental differentiation of motives for incurring personal costs",
+    "description": "Prospective experiment distinguishing motives for incurring personal costs. A preregistration draft and power simulation with 9,000 replications are available; no participant data.",
+    "nextStep": "Verify feasibility and model assumptions and obtain ethics approval before freezing the protocol.",
+    "status": "Prospective study; power simulation completed",
+    "journal": "To be determined"
   }
 }
