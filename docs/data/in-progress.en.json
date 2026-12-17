@@ -1,35 +1,35 @@
 {
   "MSC-AAL-P02": {
     "title": "Reducing cognitive load through context-aware smart home interface adaptation",
-    "description": "Research topic: Reducing cognitive load through context-aware smart home interface adaptation. Stage: planned article.",
+    "description": "A 2 × 2 within-subject experiment is proposed to assess smart-home interface adaptation and task complexity using NASA-TLX Mental Demand. The demonstrator passed 29 automated tests; preliminary estimation-precision simulations were conducted. No participant data are available.",
     "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P01": {
     "title": "Closed-loop gaming: challenge, regulation and goal re-engagement in children with ADHD",
-    "description": "A closed-loop serious game framework targeting executive control and emotion-regulation recovery in children with ADHD.",
+    "description": "A closed-loop serious-game framework targeting executive control and emotion-regulation recovery in children with ADHD. The manuscript presents a mechanistic model and staged evaluation plan.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P02": {
     "title": "Incremental value of facial behaviour beyond task telemetry",
-    "description": "Assessment of the incremental validity of on-device facial behaviour signals beyond adaptive game telemetry, accounting for privacy.",
+    "description": "Assessment of the incremental validity of on-device facial behaviour signals beyond adaptive-game telemetry, including multimodal modelling, validation planning and privacy safeguards.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P03": {
     "title": "Effects of bilateral auditory stimulation on regulation",
-    "description": "Mechanism-focused experimental framework for alternating bilateral auditory stimulation during regulation training in children with ADHD.",
+    "description": "A mechanism-focused experimental framework for alternating bilateral auditory stimulation during regulation training in children with ADHD, addressing randomisation and safety.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P05": {
     "title": "Event-synchronised Muse S Athena EEG during regulation",
-    "description": "Study framework for challenge and recovery dynamics using wearable Muse S Athena EEG synchronised with game events.",
+    "description": "An event-locked wearable EEG study framework using Muse S Athena to investigate challenge and recovery dynamics, addressing synchronisation, artefacts and signal quality.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
