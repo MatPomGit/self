@@ -396,13 +396,14 @@
     "projectUrl": "https://github.com/MatPomGit/arc-xr",
     "title": "Adaptacja zagęszczenia informacji HUD a błędy zadaniowe w AR",
     "progress": null,
-    "description": "Tematyka: Adaptacja zagęszczenia informacji HUD a błędy zadaniowe w AR. Etap: planowany.",
+    "description": "Porównanie adaptacji HUD na podstawie multimodalnej estymacji obciążenia poznawczego z interfejsem statycznym i adaptacją jednomodalną. Głównym przedmiotem oceny jest poprawność wykonania zadania.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
-    "ministerialPoints": null
+    "ministerialPoints": null,
+    "publicListingReviewRequired": true
   },
   {
     "id": "MSC-AR-P02",
@@ -410,13 +411,14 @@
     "projectUrl": "https://github.com/MatPomGit/arc-xr",
     "title": "Detekcja frustracji i dekoncentracji podczas procedur manualnych w AR",
     "progress": null,
-    "description": "Tematyka: Detekcja frustracji i dekoncentracji podczas procedur manualnych w AR. Etap: planowany.",
+    "description": "Ocena personalizacji i uczenia ciągłego w rozpoznawaniu deklarowanej frustracji oraz skuteczności mikrointerwencji wspierających wykonywanie procedur manualnych.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
-    "ministerialPoints": null
+    "ministerialPoints": null,
+    "publicListingReviewRequired": true
   },
   {
     "id": "MSC-AR-P03",
@@ -424,13 +426,14 @@
     "projectUrl": "https://github.com/MatPomGit/arc-xr",
     "title": "Opóźnienie renderowania AR a dyskomfort okulomotoryczny",
     "progress": null,
-    "description": "Tematyka: Opóźnienie renderowania AR a dyskomfort okulomotoryczny. Etap: planowany.",
+    "description": "Badanie wpływu kontrolowanych błędów okluzji i asynchronii na komfort, doświadczenie użytkownika oraz wydajność podczas długich sesji AR.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
-    "ministerialPoints": null
+    "ministerialPoints": null,
+    "publicListingReviewRequired": true
   },
   {
     "id": "MSC-AR-P04",
@@ -438,13 +441,14 @@
     "projectUrl": "https://github.com/MatPomGit/arc-xr",
     "title": "Grounding przestrzenny 3D modeli VLM w zadaniach manipulacyjnych AR",
     "progress": null,
-    "description": "Tematyka: Grounding przestrzenny 3D modeli VLM w zadaniach manipulacyjnych AR. Etap: planowany.",
+    "description": "Porównanie integracji modeli wizyjno-językowych z geometrią 3D i podejścia obrazowego pod względem poprawności wskazywania obiektów oraz pozycjonowania instrukcji.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
-    "ministerialPoints": null
+    "ministerialPoints": null,
+    "publicListingReviewRequired": true
   },
   {
     "id": "MSC-AR-P05",
@@ -452,13 +456,14 @@
     "projectUrl": "https://github.com/MatPomGit/arc-xr",
     "title": "Autonomiczny asystent AR do weryfikacji procedur manualnych",
     "progress": null,
-    "description": "Tematyka: Autonomiczny asystent AR do weryfikacji procedur manualnych. Etap: planowany.",
+    "description": "Ocena temporalnego grafu procedury względem analizy strumienia wideo pod kątem pominiętych błędów i fałszywych alarmów.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
-    "ministerialPoints": null
+    "ministerialPoints": null,
+    "publicListingReviewRequired": true
   },
   {
     "id": "MSC-AR-P06",
@@ -466,13 +471,14 @@
     "projectUrl": "https://github.com/MatPomGit/arc-xr",
     "title": "Multimodalna komunikacja człowiek–agent oraz współdzielenie uwagi w AR",
     "progress": null,
-    "description": "Tematyka: Multimodalna komunikacja człowiek–agent oraz współdzielenie uwagi w AR. Etap: planowany.",
+    "description": "Badanie wpływu reprezentacji i modalności komunikatów agenta na współdzielenie uwagi, sprawność zadaniową i zaufanie.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
-    "ministerialPoints": null
+    "ministerialPoints": null,
+    "publicListingReviewRequired": true
   },
   {
     "id": "MSC-ADHD-P04",
@@ -483,10 +489,11 @@
     "description": "Tematyka: Transfer regulacji do ucieleśnionej interakcji i AR. Etap: planowany.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "W realizacji",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": null,
-    "ministerialPoints": null
+    "ministerialPoints": null,
+    "publicListingReviewRequired": true
   },
   {
     "id": "MSC-AFFECT-P07",
