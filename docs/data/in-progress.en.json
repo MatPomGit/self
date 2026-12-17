@@ -4,56 +4,72 @@
     "description": "A 2 × 2 within-subject experiment is proposed to assess smart-home interface adaptation and task complexity using NASA-TLX Mental Demand. The demonstrator passed 29 automated tests; preliminary estimation-precision simulations were conducted. No participant data are available.",
     "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "International Journal of Human-Computer Studies"
+    "journal": "International Journal of Human-Computer Studies",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P01": {
     "title": "Closed-loop gaming: challenge, regulation and goal re-engagement in children with ADHD",
     "description": "A closed-loop serious-game framework targeting executive control and emotion-regulation recovery in children with ADHD. The manuscript presents a mechanistic model and staged evaluation plan.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Attention Disorders"
+    "journal": "Journal of Attention Disorders",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P02": {
     "title": "Incremental value of facial behaviour beyond task telemetry",
     "description": "Assessment of the incremental validity of on-device facial behaviour signals beyond adaptive-game telemetry, including multimodal modelling, validation planning and privacy safeguards.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Behavior Research Methods"
+    "journal": "Behavior Research Methods",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P03": {
     "title": "Effects of bilateral auditory stimulation on regulation",
     "description": "A mechanism-focused experimental framework for alternating bilateral auditory stimulation during regulation training in children with ADHD, addressing randomisation and safety.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Attention Disorders"
+    "journal": "Journal of Attention Disorders",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P05": {
     "title": "Event-synchronised Muse S Athena EEG during regulation",
     "description": "An event-locked wearable EEG study framework using Muse S Athena to investigate challenge and recovery dynamics, addressing synchronisation, artefacts and signal quality.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Neuroscience Methods"
+    "journal": "Journal of Neuroscience Methods",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-R01": {
     "title": "Review of temporal measures of recovery to regulation",
     "description": "A systematic scoping review of temporal recovery metrics in digital mental health and cognitive training, including a taxonomy of endpoints beyond task accuracy and symptom severity.",
     "status": "Literature review",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Attention Disorders"
+    "journal": "Journal of Attention Disorders",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-R02": {
     "title": "Review of low-channel-count and mobile EEG in cognitive interventions",
     "description": "A systematic scoping review of wearable and low-density EEG in ADHD and paediatric neurodevelopmental research, focusing on task-event synchronisation and artefact control.",
     "status": "Literature review",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Neuroscience & Biobehavioral Reviews"
+    "journal": "Neuroscience & Biobehavioral Reviews",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-S02": {
     "title": "Reproducible recovery event schema and deterministic replay",
     "description": "Development of a reproducible challenge–regulation–recovery event schema for adaptive serious games, covering telemetry modelling, replay validation and privacy governance.",
     "status": "Methods draft",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Behavior Research Methods"
+    "journal": "Behavior Research Methods",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P05": {
     "title": "Hand kinematics as an indicator of cognitive demands beyond movement intensity",
@@ -64,91 +80,117 @@
     "legacyRecord": {
       "description": "Use of hand kinematics to assess movement quality and task demand. The planned outputs are a model and a set of movement features.",
       "nextStep": "Define movement tasks and measurable hand kinematic features."
-    }
+    },
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P01": {
     "title": "A theory of dynamic attachment regulation in adults",
     "description": "A theoretical feedback-regulation framework for adult romantic attachment beyond static anxiety and avoidance dimensions, including measurement operationalisation and falsification criteria.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Social and Personal Relationships"
+    "journal": "Journal of Social and Personal Relationships",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P02": {
     "title": "Identifiability of relational regulation mechanisms",
     "description": "Analysis of identifiability in dynamic relational regulation models, focusing on observational equivalence between distinct control mechanisms. The study framework includes simulations, robustness analysis and falsification criteria.",
     "status": "Methods draft",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Psychological Methods"
+    "journal": "Psychological Methods",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P03": {
     "title": "Development and validation of a relational regulation scale",
     "description": "Development of a psychometric measure of active relational regulation and assessment of its construct distinctiveness. The manuscript outlines a validation programme and analysis plan; validation results are not confirmed.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Behavior Research Methods"
+    "journal": "Behavior Research Methods",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P04": {
     "title": "Longitudinal prediction of relational behaviour",
     "description": "A prospective longitudinal study linking relational regulation propensity to everyday behaviour, designed to connect construct measurement with its behavioural manifestations over time.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Social and Personal Relationships"
+    "journal": "Journal of Social and Personal Relationships",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P01": {
     "title": "Evidence quality and LLM rhetorical persuasion: independent effects on judgement accuracy",
     "description": "Investigation of the independent effects of evidence quality and large language model rhetorical persuasion on judgement accuracy. The proposed endpoint assesses alignment of information judgements with evidence strength under controlled persuasiveness.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Computers in Human Behavior"
+    "journal": "Computers in Human Behavior",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-EYE-P01": {
     "title": "Validity of point-of-gaze estimation using Android cameras: calibration and repeatability",
     "description": "Validation of Android point-of-gaze estimation following individual calibration, distinguishing target error, within-fixation dispersion, estimate availability and between-session repeatability. Geometry calculations were verified on synthetic cases; participant testing remains planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "IEEE Transactions on Instrumentation and Measurement"
+    "journal": "IEEE Transactions on Instrumentation and Measurement",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-NDD-P01": {
     "title": "Context-aware multimodal fusion architecture for neurodevelopmental disorders",
     "description": "A context-aware multimodal fusion architecture for neurodevelopmental research. Planned validation assesses improvements in predicting independently coded task re-engagement.",
     "status": "Revision",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Behavior Research Methods"
+    "journal": "Behavior Research Methods",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-NDD-P02": {
     "title": "Contextual modelling of children's behaviour in Montessori environments",
     "description": "Contextual modelling of children's behaviour in Montessori environments, with the proposed primary endpoint defined as goal re-engagement events per hour of observed activity.",
     "status": "Analysis preparation",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Current Psychology"
+    "journal": "Current Psychology",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P01": {
     "title": "From deserving suffering to imposing sacrifices on others: a theoretical account",
     "description": "A conceptual article comparing mechanisms of deserved suffering and imposed hardship. Its taxonomy distinguishes social roles, fairness of alternatives, judgement, intention and choice. No new participant data or causal evidence are reported.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "New Ideas in Psychology"
+    "journal": "New Ideas in Psychology",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P02": {
     "title": "Fear of happiness, fear of the future and avoidance of personal cost",
     "description": "Comparison of models of avoidable self-cost: anticipated loss, uncertainty avoidance, effort valuation and moralised self-punishment. Exploratory companion simulations exist, but the manuscript reports neither numerical simulation results nor participant data.",
     "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Mathematical Psychology"
+    "journal": "Journal of Mathematical Psychology",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P03": {
     "title": "Religiosity, moral norms, punishment and compassion",
     "description": "A conceptual synthesis of religiosity, moral beliefs, compassion and attribution of responsibility for punishment. A scoping review protocol and provisional taxonomy are presented; systematic screening and data extraction remain pending.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Psychology of Religion and Spirituality"
+    "journal": "Psychology of Religion and Spirituality",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P06": {
     "title": "Agent-based modelling of punishment and compassion in social networks",
     "description": "Agent-based modelling of punishment, unjust burden transfer, reparation and relief. An exploratory network prototype exists; sensitivity and observational-equivalence analyses are planned. The manuscript reports no numerical results or human data.",
     "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Journal of Artificial Societies and Social Simulation"
+    "journal": "Journal of Artificial Societies and Social Simulation",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P01": {
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
@@ -158,7 +200,10 @@
     "legacyRecord": {
       "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
       "nextStep": "Select two compatible public EEG datasets and define a cross-montage transfer protocol."
-    }
+    },
+    "journal": "Biomedical Signal Processing and Control",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P02": {
     "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
@@ -168,7 +213,10 @@
     "legacyRecord": {
       "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
       "nextStep": "Select a licensed multimodal dataset and plan missing-modality scenarios."
-    }
+    },
+    "journal": "Information Fusion",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P03": {
     "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
@@ -178,7 +226,10 @@
     "legacyRecord": {
       "description": "Analysis of signal and cognitive workload changes between sessions. The planned outputs are an adaptive individual model and a validation protocol.",
       "nextStep": "Prepare a repeated-session schedule and a signal drift assessment procedure."
-    }
+    },
+    "journal": "IEEE Transactions on Affective Computing",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P04": {
     "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
@@ -188,7 +239,10 @@
     "legacyRecord": {
       "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
       "nextStep": "Freeze the on-device test scenario without recording retention."
-    }
+    },
+    "journal": "Pattern Recognition Letters",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P06": {
     "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
@@ -198,7 +252,10 @@
     "legacyRecord": {
       "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
       "nextStep": "Prepare an N-of-1 experiment comparing difficulty adaptation rules."
-    }
+    },
+    "journal": "Entertainment Computing",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P08": {
     "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
@@ -208,56 +265,73 @@
     "legacyRecord": {
       "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
       "nextStep": "Define identical CPU/GPU test workloads and failure metrics."
-    }
+    },
+    "journal": "IEEE Access",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P01": {
     "title": "Adaptive HUD information density and task errors in AR",
     "description": "Comparison of multimodal cognitive-load-driven HUD adaptation with static and unimodal interfaces, focusing on task accuracy.",
     "status": "Planned",
     "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-AR-P02": {
     "title": "Detection of frustration and attentional lapses during manual AR procedures",
     "description": "Evaluation of personalisation and continual learning for recognising self-reported frustration and supporting manual procedures through microinterventions.",
     "status": "Planned",
     "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-AR-P03": {
     "title": "AR rendering latency and oculomotor discomfort",
     "description": "Investigation of controlled occlusion errors and asynchrony in relation to comfort, user experience and performance during extended AR sessions.",
     "status": "Planned",
     "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-AR-P04": {
     "title": "3D spatial grounding of vision-language models in AR manipulation tasks",
     "description": "Comparison of vision-language models integrated with 3D geometry against image-only approaches for referent identification and instruction placement.",
     "status": "Planned",
     "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-AR-P05": {
     "title": "Autonomous AR assistant for manual procedure verification",
     "description": "Evaluation of temporal procedure graphs against video-only analysis in terms of missed errors and false alarms.",
     "status": "Planned",
     "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-AR-P06": {
     "title": "Multimodal human-agent communication and shared attention in AR",
     "description": "Investigation of how agent message representation and modality affect shared attention, task performance and trust.",
     "status": "Planned",
     "nextStep": "Refine the protocol and validation plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-ADHD-P04": {
     "title": "Transfer of regulation to embodied interaction and AR",
     "description": "Research topic: Transfer of regulation to embodied interaction and AR. Stage: planned.",
     "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-AFFECT-P07": {
     "title": "Hand and gaze intent for safe robot teleoperation",
@@ -268,49 +342,63 @@
     "legacyRecord": {
       "description": "Integration of gaze direction and hand motion for safe robot control. The planned outputs are a demonstrator and fail-safe mechanism tests.",
       "nextStep": "Build a safe ROS 2/Gazebo scenario with emergency-stop tests."
-    }
+    },
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P01": {
     "title": "Scene-level multi-person risk fields for predictive humanoid safety",
     "description": "Scene-aware predictive risk architecture combining joint human-motion forecasts with independent physical protection. A reduced ROS 2 supervisor is available; physical validation remains pending.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Robotics and Autonomous Systems"
+    "journal": "Robotics and Autonomous Systems",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P02": {
     "title": "Estimating awareness, intent and interaction addressees in human-humanoid interaction",
     "description": "Distinguishes robot awareness, interaction intention, communication addressee and future motion. Planned validation includes probabilistic calibration and independent annotations.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "International Journal of Social Robotics"
+    "journal": "International Journal of Social Robotics",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P03": {
     "title": "Payload dynamics and swept manipulator geometry in humanoid collision assessment",
     "description": "Payload-aware manipulation risk model incorporating swept geometry, mass and inertia. Planned experiments compare object-aware and reduced models; mechanical proxies are not injury probabilities.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Robotics and Autonomous Systems"
+    "journal": "Robotics and Autonomous Systems",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P04": {
     "title": "Human reachability calibration under distribution shift and time constraints",
     "description": "Online calibration of probabilistic human-motion forecasts and adaptive computation. Planned evaluation covers coverage, predictive-set sharpness and latency under distribution shift.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Reliability Engineering & System Safety"
+    "journal": "Reliability Engineering & System Safety",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P07": {
     "title": "Runtime assurance and fault-tolerant safety guarantees",
     "description": "Runtime assurance architecture with an independent safety envelope, validity monitors and fallback states. Validation plans include invariant checks and fault injection.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "Reliability Engineering & System Safety"
+    "journal": "Reliability Engineering & System Safety",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P08": {
     "title": "Perceived and objective safety of human-humanoid contact",
     "description": "Planned repeated-measures study linking perceived safety, trust and comfort to objective humanoid telemetry. Ethics approval and piloting are required.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
-    "journal": "International Journal of Social Robotics"
+    "journal": "International Journal of Social Robotics",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P01": {
     "title": "Annotated object footprint in LWIR and detection recall",
@@ -321,7 +409,9 @@
     "legacyRecord": {
       "description": "Study of the effects of resolution and optical geometry on object detection. The planned outputs are observability limits and a set of experiments.",
       "nextStep": "Confirm data sources with reference annotations and run the first resolution experiment."
-    }
+    },
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P02": {
     "title": "Exposure registration and synchronisation for RGB/IR fusion",
@@ -332,7 +422,9 @@
     "legacyRecord": {
       "description": "Comparison of RGB and thermal image fusion with synchronisation and scene changes. The planned output is an evaluated modality integration method.",
       "nextStep": "Finalise the RGB–LWIR pairing protocol and prepare a reliably synchronised dataset."
-    }
+    },
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P03": {
     "title": "On-device RGB/LWIR processing costs: memory, latency and energy",
@@ -343,7 +435,9 @@
     "legacyRecord": {
       "description": "Measurements of latency, memory and energy consumption on an edge device. The planned outputs are a performance profile and trade-off analysis.",
       "nextStep": "Select a physical computing platform and start latency and memory measurements."
-    }
+    },
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P04": {
     "title": "Detection robustness under degraded or missing modalities",
@@ -354,7 +448,9 @@
     "legacyRecord": {
       "description": "Tests of sensor degradation and failure with controlled detection error risk. The planned outputs are failure detection and selective prediction mechanisms.",
       "nextStep": "Define realistic RGB/LWIR failure scenarios and a false alarm budget."
-    }
+    },
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P05": {
     "title": "Detector transfer across sensors and domains",
@@ -365,7 +461,9 @@
     "legacyRecord": {
       "description": "Assessment of model transfer between RGB and thermal cameras. The planned output is a cross-device validation protocol.",
       "nextStep": "Obtain data from an independent physical sensor for cross-device validation."
-    }
+    },
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P06": {
     "title": "Object identity tracking in RGB/LWIR imagery",
@@ -376,18 +474,22 @@
     "legacyRecord": {
       "description": "Study of tracking stability during occlusions and temporary modality loss. The planned output is a method for associating identities between frames.",
       "nextStep": "Obtain RGB–LWIR sequences with object identity labels over time."
-    }
+    },
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P01": {
     "title": "Reproducible inspection benchmark from nominal to challenging scenes",
     "description": "Reproducible simulation benchmark for robotic inspection viewpoint planning. ICAISC manuscript v1.5.1 reports exploratory budget comparisons, coverage regret and sensitivity analysis; physical validation is not included.",
     "status": "Planned",
     "nextStep": "Evidence audit and submission decision.",
-    "journal": "ICAISC 2027 (conditional)",
+    "journal": "ICAISC 2027 (warunkowo)",
     "legacyRecord": {
       "description": "Comparison of robotic inspection methods in controlled simulation scenarios. The planned outputs are a reproducible benchmark and quality metrics.",
       "nextStep": "Run a reproducible benchmark with a frozen scene configuration and collect initial results."
-    }
+    },
+    "ministerialPoints": 20,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P02": {
     "title": "Robust target instance localisation amid distractors",
@@ -398,7 +500,9 @@
     "legacyRecord": {
       "description": "Tests of locating a specified object among similar items. The planned outputs are a localisation algorithm and a set of test scenes.",
       "nextStep": "Define the objects, test scenes and localisation metrics."
-    }
+    },
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P03": {
     "title": "Whole-body humanoid kinematic constraints in viewpoint planning",
@@ -409,7 +513,9 @@
     "legacyRecord": {
       "description": "Camera pose and route planning that accounts for the humanoid's entire body. The planned output is a planner for safe observation poses.",
       "nextStep": "Freeze the kinematic model and the camera pose planner constraints."
-    }
+    },
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P04": {
     "title": "Active visual coverage of partially unknown inspection scenes",
@@ -420,7 +526,9 @@
     "legacyRecord": {
       "description": "Active selection of views with incomplete knowledge of object geometry. The planned output is a coverage and uncertainty assessment procedure.",
       "nextStep": "Formalise object observation coverage and uncertainty metrics."
-    }
+    },
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P05": {
     "title": "Repeatability of image acquisition and robot pose",
@@ -431,7 +539,9 @@
     "legacyRecord": {
       "description": "Measurement of the effects of gait and camera pose on image repeatability. The planned outputs are acquisition recommendations and error metrics.",
       "nextStep": "Prepare a repeated-measurement protocol for camera pose during locomotion."
-    }
+    },
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P06": {
     "title": "Closed-loop quality-controlled image acquisition",
@@ -442,7 +552,9 @@
     "legacyRecord": {
       "description": "Selection and repetition of views based on sharpness, exposure and completeness. The planned output is a closed-loop image quality controller.",
       "nextStep": "Define measurable thresholds for image sharpness, exposure and completeness."
-    }
+    },
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P07": {
     "title": "Evaluation of inspection strategy transfer from simulation to reality",
@@ -453,7 +565,9 @@
     "legacyRecord": {
       "description": "Comparison of simulated and real scenarios, with analysis of domain differences. The planned outputs are a transfer procedure and a limitations report.",
       "nextStep": "Identify a legally usable, comparable set of real images for sim-to-real analysis."
-    }
+    },
+    "ministerialPoints": null,
+    "pointsStatus": "not_listed_2024"
   },
   "MSC-RVI-P08": {
     "title": "Field validation of autonomous versus manual inspection",
@@ -464,7 +578,9 @@
     "legacyRecord": {
       "description": "Validation of humanoid object documentation in repeatable field tasks. The planned outputs are an experimental protocol and utility metrics.",
       "nextStep": "Define field validation criteria and the available hardware scope."
-    }
+    },
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-S4D-P01": {
     "title": "4D semantic tokens for UAV navigation in GNSS-degraded environments",
@@ -475,70 +591,90 @@
     "legacyRecord": {
       "description": "Comparison of autonomous navigation with SLAM methods on UAV datasets, including ablations and validation under near-field conditions. The planned outputs are a navigation model and a reproducible benchmark.",
       "nextStep": "Freeze the benchmark protocol and complete comparisons with baseline navigation methods."
-    }
+    },
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P01": {
     "title": "A theoretical model of AIM-ER",
     "description": "Model of the psychological functions of generative AI music creation, focusing on emotion regulation.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P02": {
     "title": "Interviews and thematic analysis",
     "description": "Qualitative study of experiences and personal interpretations of AI-assisted music creation.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P03": {
     "title": "Episode-based survey",
     "description": "Study of psychological functions of individual AI-assisted music creation episodes.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P04": {
     "title": "Emotional expression and alexithymia",
     "description": "Study of emotional expression and alexithymia in relation to AI-assisted music creation.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P05": {
     "title": "Validation of AI-MRFS",
     "description": "Development and validation of AI-MRFS, a measure of psychological functions of AI-assisted music creation.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P06": {
     "title": "Diary study of avoidance and interference",
     "description": "Study of avoidance and interference with daily functioning in AI-assisted music creation.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P07": {
     "title": "Affect dynamics using ecological momentary assessment",
     "description": "Study of affective dynamics associated with AI-assisted music creation.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P08": {
     "title": "Agency and psychological ownership",
     "description": "Study of agency and psychological ownership in AI-assisted music co-creation.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P09": {
     "title": "Understanding autobiographical experiences",
     "description": "Study of the role of AI-assisted music creation in understanding personal autobiographical experiences.",
     "status": "Protocol preparation",
     "nextStep": "Refine the research plan.",
-    "journal": "To be determined"
+    "journal": "To be determined",
+    "ministerialPoints": null,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-DERA-P01": {
     "description": "Planned psychometric validation of an affective human–robot interaction questionnaire, covering factor structure, reliability and validity.",
@@ -549,7 +685,9 @@
     "legacyRecord": {
       "description": "Planned assessment of the factor structure, reliability and validity of a questionnaire administered after robot interaction. The intended output is a validated measurement instrument.",
       "nextStep": "Prepare the pilot study protocol and psychometric analysis plan before recruitment."
-    }
+    },
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P07": {
     "description": "Optional study of sensor and resolution selection under an energy budget. The intended output would be an energy-saving policy; work is on hold.",
@@ -558,7 +696,10 @@
     "legacyRecord": {
       "description": "Optional study of sensor and resolution selection under an energy budget. The intended output would be an energy-saving policy; work is on hold.",
       "nextStep": "HOLD: decide whether to activate after completing the P03 performance measurements."
-    }
+    },
+    "journal": "IEEE Access",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P08": {
     "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
@@ -567,6 +708,9 @@
     "legacyRecord": {
       "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
       "nextStep": "HOLD: decide whether to activate after the P02 calibration and registration results."
-    }
+    },
+    "journal": "Information Fusion",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   }
 }
