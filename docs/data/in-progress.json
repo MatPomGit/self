@@ -775,7 +775,7 @@
     "description": "Planowana ocena interfejsu teleoperacji wykorzystującego gesty dłoni i spojrzenie na ekran, z niezależnym deterministycznym nadzorcą bezpieczeństwa ruchu. Eksperymenty ROS 2/Gazebo obejmują sprzeczne polecenia, utratę pakietów i brak obserwacji; miary to ukończenie zadania i opóźnienie przerwania P99. Brak wyników eksperymentalnych.",
     "journal": "Robotics and Autonomous Systems",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": 140,
@@ -797,7 +797,9 @@
     },
     "journalIssn": "0921-8890",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-HRI-P01",
@@ -808,14 +810,16 @@
     "description": "Architektura predykcyjnej oceny ryzyka uwzględniająca wspólny rozkład ruchu ludzi i niezależną ochronę fizyczną. Dostępny jest uproszczony nadzorca ROS 2; walidacja fizyczna pozostaje planowana.",
     "journal": "Robotics and Autonomous Systems",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P01/arc-study-plan/journal-targets.md",
     "journalIssn": "0921-8890",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-HRI-P02",
@@ -826,14 +830,16 @@
     "description": "Rozdzielenie świadomości obecności robota, intencji interakcji, adresata komunikacji i przyszłego ruchu. Planowana walidacja obejmuje kalibrację probabilistyczną i niezależne adnotacje.",
     "journal": "International Journal of Social Robotics",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/12369/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P02/arc-study-plan/journal-targets.md",
     "journalIssn": "1875-4791",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-HRI-P03",
@@ -844,14 +850,16 @@
     "description": "Model ryzyka manipulacji uwzględniający geometrię omiataną, masę i bezwładność ładunku. Planowane eksperymenty porównują modele uwzględniające obiekt z uproszczonymi; miary mechaniczne nie są prawdopodobieństwami urazu.",
     "journal": "Robotics and Autonomous Systems",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P03/arc-study-plan/journal-targets.md",
     "journalIssn": "0921-8890",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-HRI-P04",
@@ -862,14 +870,16 @@
     "description": "Kalibracja online probabilistycznych prognoz ruchu człowieka i adaptacyjny przydział obliczeń. Planowana ocena obejmuje pokrycie, ostrość zbiorów predykcyjnych i opóźnienia przy zmianie rozkładu.",
     "journal": "Reliability Engineering & System Safety",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/reliability-engineering-and-system-safety/0951-8320",
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P04/arc-study-plan/journal-targets.md",
     "journalIssn": "0951-8320",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-HRI-P07",
@@ -880,14 +890,16 @@
     "description": "Architektura runtime assurance z niezależną obwiednią bezpieczeństwa, monitorami poprawności i stanami awaryjnymi. Plan walidacji obejmuje testy niezmienników i wstrzykiwanie usterek.",
     "journal": "Reliability Engineering & System Safety",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/reliability-engineering-and-system-safety/0951-8320",
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P07/arc-study-plan/journal-targets.md",
     "journalIssn": "0951-8320",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-HRI-P08",
@@ -898,14 +910,16 @@
     "description": "Planowane badanie wewnątrzosobnicze relacji między postrzeganym bezpieczeństwem, zaufaniem i komfortem a obiektywną telemetrią humanoida. Realizacja wymaga zgody etycznej i pilotażu.",
     "journal": "International Journal of Social Robotics",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://link.springer.com/journal/12369/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P08/arc-study-plan/journal-targets.md",
     "journalIssn": "1875-4791",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-RGBT-P01",
@@ -916,8 +930,8 @@
     "description": "Zależność między rozmiarem adnotacji pojazdu w obrazie LWIR a czułością detekcji przy ustalonym poziomie fałszywych alarmów. Rozmiar ramki nie jest miarą natywnej rozdzielczości optycznej. Brak zatwierdzonych wyników empirycznych.",
     "journal": "Sensors",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany artykuł",
+    "nextStep": "Pozyskać niezależne, oznakowane dane rzeczywiste i oszacować niepewność.",
     "journalUrl": "https://www.mdpi.com/journal/sensors/about",
     "ministerialPoints": 100,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P01/journal-targets.md",
@@ -938,7 +952,10 @@
     },
     "journalIssn": "1424-8220",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "independent_labelled_real_data_and_uncertainty"
   },
   {
     "id": "MSC-RGBT-P02",
@@ -949,8 +966,8 @@
     "description": "Ocena wpływu synchronizacji czasu ekspozycji i rejestracji przestrzennej RGB/LWIR na czułość detekcji względem wariantów niesynchronizowanych i jednomodalnych. Badanie planowane.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany artykuł",
+    "nextStep": "Zweryfikować estymator jakości, znaczniki ekspozycji i zbiór testowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": 100,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P02/journal-targets.md",
@@ -971,7 +988,10 @@
     },
     "journalIssn": "0018-9456",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "non_oracle_quality_estimator_exposure_timestamps_and_holdout"
   },
   {
     "id": "MSC-RGBT-P03",
@@ -982,8 +1002,8 @@
     "description": "Pomiar energii całego toru przetwarzania RGB/LWIR w dżulach na klatkę przy ustalonych wymaganiach czułości, fałszywych alarmów i opóźnienia. Plan obejmuje pomiary mocy na urządzeniu docelowym.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany artykuł",
+    "nextStep": "Zmierzyć RAM, flash, opóźnienie i energię na określonym urządzeniu.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": 100,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P03/journal-targets.md",
@@ -1004,7 +1024,10 @@
     },
     "journalIssn": "0018-9456",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "measured_ram_flash_latency_energy_on_named_device"
   },
   {
     "id": "MSC-RGBT-P04",
@@ -1015,8 +1038,8 @@
     "description": "Ocena selektywnej predykcji uwzględniającej awarie modalności, z kontrolowanym zanikiem danych, nieaktualnymi klatkami i degradacją obrazu. Główna miara: odsetek przeoczeń w najtrudniejszej warstwie przy ograniczeniach fałszywych alarmów i pokrycia.",
     "journal": "Image and Vision Computing",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany artykuł",
+    "nextStep": "Zweryfikować niezależne kategorie awarii oraz pokrycie ryzyka.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": 70,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P04/journal-targets.md",
@@ -1037,7 +1060,10 @@
     },
     "journalIssn": "0262-8856",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "G04_independent_fault_strata_and_risk_coverage"
   },
   {
     "id": "MSC-RGBT-P05",
@@ -1048,8 +1074,8 @@
     "description": "Ocena adaptacji detektorów RGB/LWIR do niezależnych sensorów i domen bez dostępu do adnotacji testowych. Główna miara: spadek czułości poza domeną przy porównywalnym poziomie fałszywych alarmów.",
     "journal": "Image and Vision Computing",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany artykuł",
+    "nextStep": "Zweryfikować dwie niezależne domeny danych.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": 70,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P05/journal-targets.md",
@@ -1070,7 +1096,10 @@
     },
     "journalIssn": "0262-8856",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "G05_two_verified_independent_domains"
   },
   {
     "id": "MSC-RGBT-P06",
@@ -1081,8 +1110,8 @@
     "description": "Ocena asocjacji czasowej uwzględniającej modalność podczas okluzji i przerw pomiarowych. Planowane miary obejmują zmiany tożsamości na trajektorię oraz IDF1 i HOTA, jeśli pozwolą na to adnotacje.",
     "journal": "Image and Vision Computing",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany artykuł",
+    "nextStep": "Zweryfikować identyfikatory ścieżek i parowanie czasowe.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": 70,
     "journalEvidence": "msc-rgbt/manuscripts/MSC-RGBT-P06/journal-targets.md",
@@ -1103,7 +1132,10 @@
     },
     "journalIssn": "0262-8856",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "G06_verified_track_ids_and_temporal_pairing"
   },
   {
     "id": "MSC-RVI-P01",
@@ -1114,7 +1146,7 @@
     "description": "Reprodukowalny benchmark symulacyjny planowania punktów obserwacji w inspekcji robotycznej. Manuskrypt ICAISC v1.5.1 raportuje eksploracyjne porównania budżetów, stratę pokrycia i analizę wrażliwości; nie obejmuje walidacji fizycznej.",
     "journal": "ICAISC 2027 (warunkowo)",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Audyt dowodów i decyzja o zgłoszeniu.",
     "journalUrl": "https://icaisc.eu/",
     "ministerialPoints": 20,
@@ -1134,7 +1166,10 @@
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "conditional_GO"
   },
   {
     "id": "MSC-RVI-P02",
@@ -1145,7 +1180,7 @@
     "description": "Planowane badanie odpornej lokalizacji konkretnego egzemplarza obiektu w środowisku wieloobiektowym z wykorzystaniem robota humanoidalnego. Dostępny jest szablon manuskryptu.",
     "journal": "Image and Vision Computing",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
     "ministerialPoints": 70,
@@ -1167,7 +1202,9 @@
     },
     "journalIssn": "0262-8856",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-RVI-P03",
@@ -1178,7 +1215,7 @@
     "description": "Planowanie punktów obserwacji i trajektorii inspekcji z uwzględnieniem całego ciała humanoida. Dostępny jest szablon manuskryptu, bez raportowanych wyników.",
     "journal": "IEEE Robotics and Automation Letters",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.ieee-ras.org/publications/ieee-robotics-and-automation-letters/",
     "ministerialPoints": 200,
@@ -1200,7 +1237,9 @@
     },
     "journalIssn": "2377-3766",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-RVI-P04",
@@ -1211,7 +1250,7 @@
     "description": "Planowane badanie aktywnego pokrycia wizualnego częściowo nieznanych obiektów z uwzględnieniem niepewności obserwacji.",
     "journal": "Robotics and Autonomous Systems",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": 140,
@@ -1233,7 +1272,9 @@
     },
     "journalIssn": "0921-8890",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-RVI-P05",
@@ -1244,7 +1285,7 @@
     "description": "Planowana ocena wpływu lokomocji humanoida i pozy kamery na powtarzalność akwizycji obrazu.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": 100,
@@ -1266,7 +1307,9 @@
     },
     "journalIssn": "0018-9456",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-RVI-P06",
@@ -1277,7 +1320,7 @@
     "description": "Planowane badanie akwizycji obrazu w zamkniętej pętli z uwzględnieniem jakości danych podczas autonomicznej inspekcji.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": 100,
@@ -1299,7 +1342,9 @@
     },
     "journalIssn": "0018-9456",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-RVI-P07",
@@ -1310,7 +1355,7 @@
     "description": "Planowana ocena transferu metod autonomicznej inspekcji humanoidalnej z symulacji do środowiska fizycznego.",
     "journal": "IEEE Transactions on Robot Learning",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://www.ieee-ras.org/publications/t-rl/",
     "ministerialPoints": null,
@@ -1333,7 +1378,9 @@
     "journalIssn": "3070-1120",
     "pointsBasis": "Not listed in 2024 register; journal launched 2026-03-30",
     "pointsEvidence": "https://www.ieee-ras.org/new-journal-launch-ieee-transactions-on-robot-learning-t-rl/",
-    "pointsStatus": "not_listed_2024"
+    "pointsStatus": "not_listed_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-RVI-P08",
@@ -1344,7 +1391,7 @@
     "description": "Planowana eksperymentalna ocena humanoidów autonomicznych w standaryzowanej dokumentacji wizualnej. Dostępny jest szablon manuskryptu.",
     "journal": "Robotics and Autonomous Systems",
     "journalConfirmed": false,
-    "status": "Planowany",
+    "status": "Planowany artykuł",
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": 140,
@@ -1366,7 +1413,9 @@
     },
     "journalIssn": "0921-8890",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "PLANNED",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json"
   },
   {
     "id": "MSC-S4D-P01",
@@ -1377,7 +1426,7 @@
     "description": "Architektura nawigacji UAV przy osłabionym GNSS, wykorzystująca trwałe semantyczne tokeny 4D, hierarchiczny transformer czasoprzestrzenny i planowanie uwzględniające ryzyko, energię oraz wartość informacji. Manuskrypt formalizuje model i protokół porównawczy; walidacja potwierdzająca pozostaje planowana.",
     "journal": "Journal of Field Robotics",
     "journalConfirmed": true,
-    "status": "Szkic manuskryptu",
+    "status": "Manuskrypt roboczy",
     "nextStep": "Zamrożenie benchmarku i walidacja terenowa lub równoważna.",
     "journalUrl": "https://onlinelibrary.wiley.com/journal/15564967",
     "ministerialPoints": 140,
@@ -1398,7 +1447,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1556-4959",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "DRAFT",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "frozen_offline_confirmatory_benchmark"
   },
   {
     "id": "MSC-MUS-P01",
@@ -1590,7 +1642,7 @@
     "journal": "IEEE Access",
     "journalConfirmed": false,
     "status": "Wstrzymany (opcjonalny)",
-    "nextStep": "Wznowić po spełnieniu warunków projektu kanonicznego.",
+    "nextStep": "Potwierdzić fizyczny benchmark P03, adaptacyjne zużycie energii i nowość.",
     "journalUrl": "https://ieeeaccess.ieee.org/",
     "ministerialPoints": 100,
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
@@ -1610,7 +1662,10 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "2169-3536",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "OPTIONAL_HOLD",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "G07_physical_P03_baseline_adaptive_power_and_novelty"
   },
   {
     "id": "MSC-RGBT-P08",
@@ -1622,7 +1677,7 @@
     "journal": "Information Fusion",
     "journalConfirmed": false,
     "status": "Wstrzymany (opcjonalny)",
-    "nextStep": "Wznowić po spełnieniu warunków projektu kanonicznego.",
+    "nextStep": "Zweryfikować niezależną kalibrację, pokrycie niepewności i nowość.",
     "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
     "ministerialPoints": 200,
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
@@ -1642,6 +1697,9 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1566-2535",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "researchStage": "OPTIONAL_HOLD",
+    "stageEvidence": "arc-robo/config/manuscript-owners.json",
+    "nextGate": "G08_independent_calibration_uncertainty_coverage_and_novelty"
   }
 ]
