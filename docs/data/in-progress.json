@@ -14,7 +14,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/README.md; journal-targets.md (2026-11-22)",
     "journalIssn": "1071-5819",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ADHD-P01",
@@ -31,7 +32,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/journal-targets.md",
     "journalIssn": "1087-0547",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ADHD-P02",
@@ -48,7 +50,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/journal-targets.md",
     "journalIssn": "1554-351X",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ADHD-P03",
@@ -65,7 +68,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/journal-targets.md",
     "journalIssn": "1087-0547",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ADHD-P05",
@@ -82,7 +86,8 @@
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/journal-targets.md",
     "journalIssn": "0165-0270",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ADHD-R01",
@@ -99,7 +104,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/journal-targets.md",
     "journalIssn": "1087-0547",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ADHD-R02",
@@ -116,7 +122,8 @@
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/journal-targets.md",
     "journalIssn": "0149-7634",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ADHD-S02",
@@ -133,7 +140,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/journal-targets.md",
     "journalIssn": "1554-351X",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AFFECT-P05",
@@ -165,7 +173,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1554-351X",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ATTACH-P01",
@@ -182,7 +191,8 @@
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/journal-targets.md",
     "journalIssn": "0265-4075",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ATTACH-P02",
@@ -199,7 +209,8 @@
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/journal-targets.md",
     "journalIssn": "1082-989X",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ATTACH-P03",
@@ -216,7 +227,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/journal-targets.md",
     "journalIssn": "1554-351X",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-ATTACH-P04",
@@ -233,7 +245,8 @@
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/journal-targets.md",
     "journalIssn": "0265-4075",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-CR-P01",
@@ -250,7 +263,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/journal-targets.md",
     "journalIssn": "0747-5632",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-EYE-P01",
@@ -267,7 +281,8 @@
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/journal-targets.md",
     "journalIssn": "0018-9456",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-NDD-P01",
@@ -284,7 +299,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/journal-targets.md",
     "journalIssn": "1554-351X",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-NDD-P02",
@@ -301,7 +317,8 @@
     "ministerialPoints": 70,
     "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/journal-targets.md",
     "journalIssn": "1046-1310",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-PAIN-P01",
@@ -318,7 +335,8 @@
     "ministerialPoints": 70,
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/journal-targets.md",
     "journalIssn": "0732-118X",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-PAIN-P02",
@@ -335,7 +353,8 @@
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/journal-targets.md",
     "journalIssn": "0022-2496",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-PAIN-P03",
@@ -352,7 +371,8 @@
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/journal-targets.md",
     "journalIssn": "1941-1022",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-PAIN-P06",
@@ -370,7 +390,8 @@
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/journal-targets.md",
     "journalIssn": "1460-7425",
     "pointsBasis": "2024; verified against UJ and SGH journal registers",
-    "pointsEvidence": "https://apacz.matinf.uj.edu.pl/czasopisma/229990-jasss_the_journal_of_artificial_societies_and_social_simulation"
+    "pointsEvidence": "https://apacz.matinf.uj.edu.pl/czasopisma/229990-jasss_the_journal_of_artificial_societies_and_social_simulation",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AFFECT-P01",
@@ -402,7 +423,8 @@
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "1746-8094"
+    "journalIssn": "1746-8094",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AFFECT-P02",
@@ -434,7 +456,8 @@
       "ministerialPoints": 200,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "1566-2535"
+    "journalIssn": "1566-2535",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AFFECT-P03",
@@ -466,7 +489,8 @@
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "1949-3045"
+    "journalIssn": "1949-3045",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AFFECT-P04",
@@ -498,7 +522,8 @@
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "0167-8655"
+    "journalIssn": "0167-8655",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AFFECT-P06",
@@ -530,7 +555,8 @@
       "ministerialPoints": null,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "1875-9521"
+    "journalIssn": "1875-9521",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AFFECT-P08",
@@ -562,7 +588,8 @@
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "2169-3536"
+    "journalIssn": "2169-3536",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-AR-P01",
@@ -577,7 +604,8 @@
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-AR-P02",
@@ -592,7 +620,8 @@
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-AR-P03",
@@ -607,7 +636,8 @@
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-AR-P04",
@@ -622,7 +652,8 @@
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-AR-P05",
@@ -637,7 +668,8 @@
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-AR-P06",
@@ -652,7 +684,8 @@
     "nextStep": "Dopracowanie protokołu i planu walidacji.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-ADHD-P04",
@@ -667,7 +700,8 @@
     "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": true
+    "publicListingReviewRequired": true,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-AFFECT-P07",
@@ -699,7 +733,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0921-8890",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-HRI-P01",
@@ -716,7 +751,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P01/arc-study-plan/journal-targets.md",
     "journalIssn": "0921-8890",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-HRI-P02",
@@ -733,7 +769,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P02/arc-study-plan/journal-targets.md",
     "journalIssn": "1875-4791",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-HRI-P03",
@@ -750,7 +787,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P03/arc-study-plan/journal-targets.md",
     "journalIssn": "0921-8890",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-HRI-P04",
@@ -767,7 +805,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P04/arc-study-plan/journal-targets.md",
     "journalIssn": "0951-8320",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-HRI-P07",
@@ -784,7 +823,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P07/arc-study-plan/journal-targets.md",
     "journalIssn": "0951-8320",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-HRI-P08",
@@ -801,7 +841,8 @@
     "ministerialPoints": 140,
     "journalEvidence": "msc-hri-safety/manuscripts/MSC-HRI-P08/arc-study-plan/journal-targets.md",
     "journalIssn": "1875-4791",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P01",
@@ -833,7 +874,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "1424-8220",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P02",
@@ -865,7 +907,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0018-9456",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P03",
@@ -897,7 +940,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0018-9456",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P04",
@@ -929,7 +973,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0262-8856",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P05",
@@ -961,7 +1006,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0262-8856",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P06",
@@ -993,7 +1039,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0262-8856",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RVI-P01",
@@ -1023,7 +1070,8 @@
       "journalUrl": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
-    }
+    },
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RVI-P02",
@@ -1055,7 +1103,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0262-8856",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RVI-P03",
@@ -1087,7 +1136,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "2377-3766",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RVI-P04",
@@ -1119,7 +1169,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0921-8890",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RVI-P05",
@@ -1151,7 +1202,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0018-9456",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RVI-P06",
@@ -1183,7 +1235,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0018-9456",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RVI-P07",
@@ -1249,7 +1302,8 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "journalIssn": "0921-8890",
-    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu"
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-S4D-P01",
@@ -1280,7 +1334,8 @@
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "1556-4959"
+    "journalIssn": "1556-4959",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-MUS-P01",
@@ -1295,7 +1350,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P02",
@@ -1310,7 +1366,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P03",
@@ -1325,7 +1382,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P04",
@@ -1340,7 +1398,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P05",
@@ -1355,7 +1414,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P06",
@@ -1370,7 +1430,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P07",
@@ -1385,7 +1446,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P08",
@@ -1400,7 +1462,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-MUS-P09",
@@ -1415,7 +1478,8 @@
     "nextStep": "Dopracowanie planu badawczego.",
     "journalUrl": null,
     "ministerialPoints": null,
-    "publicListingReviewRequired": false
+    "publicListingReviewRequired": false,
+    "pointsStatus": "venue_not_publicly_confirmed"
   },
   {
     "id": "MSC-DERA-P01",
@@ -1447,7 +1511,8 @@
       "ministerialPoints": null,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "1554-351X"
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P07",
@@ -1478,7 +1543,8 @@
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "2169-3536"
+    "journalIssn": "2169-3536",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-RGBT-P08",
@@ -1509,6 +1575,7 @@
       "ministerialPoints": 200,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "journalIssn": "1566-2535"
+    "journalIssn": "1566-2535",
+    "pointsStatus": "historical_2024"
   }
 ]
