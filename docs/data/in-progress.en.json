@@ -1,432 +1,432 @@
 {
   "MSC-AAL-P02": {
-    "title": "Redukcja obciążenia poznawczego dzięki kontekstowej adaptacji interfejsu Smart Home",
-    "description": "ARC Neuro registry stage: SOURCE_PLANNED_ARTICLE.",
-    "status": "SOURCE_PLANNED_ARTICLE",
+    "title": "Reducing cognitive load through context-aware smart home interface adaptation",
+    "description": "Research topic: Reducing cognitive load through context-aware smart home interface adaptation. Stage: planned article.",
+    "status": "Planned article",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P01": {
-    "title": "Gra zamkniętej pętli: wyzwanie, regulacja i powrót do celu u dzieci z ADHD",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "Closed-loop gaming: challenge, regulation and goal re-engagement in children with ADHD",
+    "description": "Research topic: Closed-loop gaming: challenge, regulation and goal re-engagement in children with ADHD. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P02": {
-    "title": "Wartość inkrementalna zachowania twarzy względem telemetrii zadania",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "Incremental value of facial behaviour beyond task telemetry",
+    "description": "Research topic: Incremental value of facial behaviour beyond task telemetry. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P03": {
-    "title": "Wpływ obustronnej stymulacji słuchowej na regulację",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "Effects of bilateral auditory stimulation on regulation",
+    "description": "Research topic: Effects of bilateral auditory stimulation on regulation. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P05": {
-    "title": "EEG Muse S Athena zsynchronizowane ze zdarzeniami regulacji",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "Event-synchronised Muse S Athena EEG during regulation",
+    "description": "Research topic: Event-synchronised Muse S Athena EEG during regulation. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-R01": {
-    "title": "Przegląd czasowych miar powrotu do regulacji",
-    "description": "ARC Neuro registry stage: REVIEW_IN_PROGRESS.",
-    "status": "REVIEW_IN_PROGRESS",
+    "title": "Review of temporal measures of recovery to regulation",
+    "description": "Research topic: Review of temporal measures of recovery to regulation. Stage: literature review.",
+    "status": "Literature review",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-R02": {
-    "title": "Przegląd niskokanałowego i mobilnego EEG w interwencjach poznawczych",
-    "description": "ARC Neuro registry stage: REVIEW_IN_PROGRESS.",
-    "status": "REVIEW_IN_PROGRESS",
+    "title": "Review of low-channel-count and mobile EEG in cognitive interventions",
+    "description": "Research topic: Review of low-channel-count and mobile EEG in cognitive interventions. Stage: literature review.",
+    "status": "Literature review",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-S02": {
-    "title": "Reprodukowany schemat zdarzeń recovery i deterministyczny replay",
-    "description": "ARC Neuro registry stage: METHODS_DRAFT.",
-    "status": "METHODS_DRAFT",
+    "title": "Reproducible recovery event schema and deterministic replay",
+    "description": "Research topic: Reproducible recovery event schema and deterministic replay. Stage: methods draft.",
+    "status": "Methods draft",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AFFECT-P05": {
-    "title": "Kinematyka dłoni jako wskaźnik wymagań poznawczych ponad intensywność ruchu",
-    "description": "ARC Neuro registry stage: PLANNED.",
-    "status": "PLANNED",
+    "title": "Hand kinematics as an indicator of cognitive demands beyond movement intensity",
+    "description": "Research topic: Hand kinematics as an indicator of cognitive demands beyond movement intensity. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-ATTACH-P01": {
-    "title": "Teoria dynamicznej regulacji przywiązania u dorosłych",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "A theory of dynamic attachment regulation in adults",
+    "description": "Research topic: A theory of dynamic attachment regulation in adults. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ATTACH-P02": {
-    "title": "Identyfikowalność mechanizmów regulacji relacyjnej",
-    "description": "ARC Neuro registry stage: METHODS_DRAFT.",
-    "status": "METHODS_DRAFT",
+    "title": "Identifiability of relational regulation mechanisms",
+    "description": "Research topic: Identifiability of relational regulation mechanisms. Stage: methods draft.",
+    "status": "Methods draft",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ATTACH-P03": {
-    "title": "Opracowanie i walidacja skali regulacji relacyjnej",
-    "description": "ARC Neuro registry stage: PLANNED.",
-    "status": "PLANNED",
+    "title": "Development and validation of a relational regulation scale",
+    "description": "Research topic: Development and validation of a relational regulation scale. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ATTACH-P04": {
-    "title": "Badanie podłużne predykcji zachowania w relacjach",
-    "description": "ARC Neuro registry stage: PLANNED.",
-    "status": "PLANNED",
+    "title": "Longitudinal prediction of relational behaviour",
+    "description": "Research topic: Longitudinal prediction of relational behaviour. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-CR-P01": {
-    "title": "Jakość dowodów i retoryczna perswazja LLM: niezależny wpływ na trafność osądu",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "Evidence quality and LLM rhetorical persuasion: independent effects on judgement accuracy",
+    "description": "Research topic: Evidence quality and LLM rhetorical persuasion: independent effects on judgement accuracy. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-EYE-P01": {
-    "title": "Trafność punktowego pomiaru spojrzenia z kamery Android: kalibracja i powtarzalność",
-    "description": "ARC Neuro registry stage: PLANNED.",
-    "status": "PLANNED",
+    "title": "Validity of point-of-gaze estimation using Android cameras: calibration and repeatability",
+    "description": "Research topic: Validity of point-of-gaze estimation using Android cameras: calibration and repeatability. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-NDD-P01": {
-    "title": "Architektura kontekstowej fuzji multimodalnej dla NDD",
-    "description": "ARC Neuro registry stage: REVISION.",
-    "status": "REVISION",
+    "title": "Context-aware multimodal fusion architecture for neurodevelopmental disorders",
+    "description": "Research topic: Context-aware multimodal fusion architecture for neurodevelopmental disorders. Stage: revision.",
+    "status": "Revision",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-NDD-P02": {
-    "title": "Kontekstowe modelowanie zachowania dzieci w środowisku Montessori",
-    "description": "ARC Neuro registry stage: PREANALYSIS.",
-    "status": "PREANALYSIS",
+    "title": "Contextual modelling of children's behaviour in Montessori environments",
+    "description": "Research topic: Contextual modelling of children's behaviour in Montessori environments. Stage: analysis preparation.",
+    "status": "Analysis preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P01": {
-    "title": "Od zasługiwania na cierpienie do narzucania wyrzeczeń innym: teoria",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "From deserving suffering to imposing sacrifices on others: a theoretical account",
+    "description": "Research topic: From deserving suffering to imposing sacrifices on others: a theoretical account. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P02": {
-    "title": "Lęk przed szczęściem, przyszłością i unikanie osobistego kosztu",
-    "description": "ARC Neuro registry stage: SYNTHETIC_ONLY.",
-    "status": "SYNTHETIC_ONLY",
+    "title": "Fear of happiness, fear of the future and avoidance of personal cost",
+    "description": "Research topic: Fear of happiness, fear of the future and avoidance of personal cost. Stage: synthetic results only.",
+    "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P03": {
-    "title": "Religijność, normy moralne, karanie i współczucie",
-    "description": "ARC Neuro registry stage: ACTIVE.",
-    "status": "ACTIVE",
+    "title": "Religiosity, moral norms, punishment and compassion",
+    "description": "Research topic: Religiosity, moral norms, punishment and compassion. Stage: in progress.",
+    "status": "In progress",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-PAIN-P06": {
-    "title": "Model agentowy karania i współczucia w sieciach społecznych",
-    "description": "ARC Neuro registry stage: SYNTHETIC_ONLY.",
-    "status": "SYNTHETIC_ONLY",
+    "title": "Agent-based modelling of punishment and compassion in social networks",
+    "description": "Research topic: Agent-based modelling of punishment and compassion in social networks. Stage: synthetic results only.",
+    "status": "Synthetic results only",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AFFECT-P01": {
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
-    "description": "Planned manuscript; empirical results not confirmed.",
+    "description": "Research topic: Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P02": {
     "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
-    "description": "Planned manuscript; empirical results not confirmed.",
+    "description": "Research topic: Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P03": {
     "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
-    "description": "Planned manuscript; empirical results not confirmed.",
+    "description": "Research topic: Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P04": {
     "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
-    "description": "Planned manuscript; empirical results not confirmed.",
+    "description": "Research topic: Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P06": {
     "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
-    "description": "Planned manuscript; empirical results not confirmed.",
+    "description": "Research topic: Uncertainty-Gated Affective Adaptation for Single-User Digital Games. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P08": {
     "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
-    "description": "Planned manuscript; empirical results not confirmed.",
+    "description": "Research topic: Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AR-P01": {
-    "title": "Adaptacja zagęszczenia informacji HUD a błędy zadaniowe w AR",
-    "description": "Research plan.",
+    "title": "Adaptive HUD information density and task errors in AR",
+    "description": "Research topic: Adaptive HUD information density and task errors in AR. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AR-P02": {
-    "title": "Detekcja frustracji i dekoncentracji podczas procedur manualnych w AR",
-    "description": "Research plan.",
+    "title": "Detection of frustration and attentional lapses during manual AR procedures",
+    "description": "Research topic: Detection of frustration and attentional lapses during manual AR procedures. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AR-P03": {
-    "title": "Opóźnienie renderowania AR a dyskomfort okulomotoryczny",
-    "description": "Research plan.",
+    "title": "AR rendering latency and oculomotor discomfort",
+    "description": "Research topic: AR rendering latency and oculomotor discomfort. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AR-P04": {
-    "title": "Grounding przestrzenny 3D modeli VLM w zadaniach manipulacyjnych AR",
-    "description": "Research plan.",
+    "title": "3D spatial grounding of vision-language models in AR manipulation tasks",
+    "description": "Research topic: 3D spatial grounding of vision-language models in AR manipulation tasks. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AR-P05": {
-    "title": "Autonomiczny asystent AR do weryfikacji procedur manualnych",
-    "description": "Research plan.",
+    "title": "Autonomous AR assistant for manual procedure verification",
+    "description": "Research topic: Autonomous AR assistant for manual procedure verification. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AR-P06": {
-    "title": "Multimodalna komunikacja człowiek–agent oraz współdzielenie uwagi w AR",
-    "description": "Research plan.",
+    "title": "Multimodal human-agent communication and shared attention in AR",
+    "description": "Research topic: Multimodal human-agent communication and shared attention in AR. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-ADHD-P04": {
-    "title": "Transfer regulacji do ucieleśnionej interakcji i AR",
-    "description": "Cross-program research plan.",
+    "title": "Transfer of regulation to embodied interaction and AR",
+    "description": "Research topic: Transfer of regulation to embodied interaction and AR. Stage: planned.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-AFFECT-P07": {
-    "title": "Intencje dłoni i gaze dla bezpiecznej teleoperacji robota",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Hand and gaze intent for safe robot teleoperation",
+    "description": "Research topic: Hand and gaze intent for safe robot teleoperation. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-HRI-P01": {
-    "title": "Scenowe pola ryzyka dla wielu osób w predykcyjnym bezpieczeństwie humanoida",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Scene-level multi-person risk fields for predictive humanoid safety",
+    "description": "Research topic: Scene-level multi-person risk fields for predictive humanoid safety. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P02": {
-    "title": "Estymacja świadomości, intencji i adresata interakcji człowiek-humanoid",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Estimating awareness, intent and interaction addressees in human-humanoid interaction",
+    "description": "Research topic: Estimating awareness, intent and interaction addressees in human-humanoid interaction. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P03": {
-    "title": "Dynamika ładunku i omiatana geometria manipulatora w ocenie kolizji humanoida",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Payload dynamics and swept manipulator geometry in humanoid collision assessment",
+    "description": "Research topic: Payload dynamics and swept manipulator geometry in humanoid collision assessment. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P04": {
-    "title": "Kalibracja zasięgalności człowieka pod zmianą rozkładu i ograniczeniami czasu",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Human reachability calibration under distribution shift and time constraints",
+    "description": "Research topic: Human reachability calibration under distribution shift and time constraints. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P07": {
-    "title": "Runtime assurance i odporne na błędy gwaranty bezpieczeństwa",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Runtime assurance and fault-tolerant safety guarantees",
+    "description": "Research topic: Runtime assurance and fault-tolerant safety guarantees. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-HRI-P08": {
-    "title": "Postrzegane i obiektywne bezpieczeństwo kontaktu człowieka z humanoidem",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Perceived and objective safety of human-humanoid contact",
+    "description": "Research topic: Perceived and objective safety of human-humanoid contact. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-RGBT-P01": {
-    "title": "Rozdzielczość źródłowa i fizyczne granice detekcji RGB/LWIR",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Native resolution and physical limits of RGB/LWIR detection",
+    "description": "Research topic: Native resolution and physical limits of RGB/LWIR detection. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P02": {
-    "title": "Rejestracja ekspozycji i synchronizacja fuzji RGB/IR",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Exposure registration and synchronisation for RGB/IR fusion",
+    "description": "Research topic: Exposure registration and synchronisation for RGB/IR fusion. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P03": {
-    "title": "Koszt stałego przetwarzania RGB/LWIR na urządzeniu: pamięć, opóźnienie i energia",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "On-device RGB/LWIR processing costs: memory, latency and energy",
+    "description": "Research topic: On-device RGB/LWIR processing costs: memory, latency and energy. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P04": {
-    "title": "Odporność detekcji przy uszkodzonych lub brakujących modalnościach",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Detection robustness under degraded or missing modalities",
+    "description": "Research topic: Detection robustness under degraded or missing modalities. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P05": {
-    "title": "Transfer detektorów pomiędzy sensorami i domenami",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Detector transfer across sensors and domains",
+    "description": "Research topic: Detector transfer across sensors and domains. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P06": {
-    "title": "Śledzenie tożsamości obiektów w obrazie RGB/LWIR",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Object identity tracking in RGB/LWIR imagery",
+    "description": "Research topic: Object identity tracking in RGB/LWIR imagery. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P01": {
-    "title": "Reprodukowany benchmark inspekcji od nominalnych do trudnych scen",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Reproducible inspection benchmark from nominal to challenging scenes",
+    "description": "Research topic: Reproducible inspection benchmark from nominal to challenging scenes. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P02": {
-    "title": "Odporna lokalizacja właściwego egzemplarza przy dystraktorach",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Robust target instance localisation amid distractors",
+    "description": "Research topic: Robust target instance localisation amid distractors. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P03": {
-    "title": "Kinematyczne ograniczenia całego ciała humanoida w planowaniu punktów obserwacji",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Whole-body humanoid kinematic constraints in viewpoint planning",
+    "description": "Research topic: Whole-body humanoid kinematic constraints in viewpoint planning. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P04": {
-    "title": "Aktywne pokrycie wizualne w nieznanej częściowo scenie inspekcyjnej",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Active visual coverage of partially unknown inspection scenes",
+    "description": "Research topic: Active visual coverage of partially unknown inspection scenes. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P05": {
-    "title": "Powtarzalność akwizycji i pozy robota",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Repeatability of image acquisition and robot pose",
+    "description": "Research topic: Repeatability of image acquisition and robot pose. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P06": {
-    "title": "Akwizycja obrazu z zamkniętą pętlą kontroli jakości",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Closed-loop quality-controlled image acquisition",
+    "description": "Research topic: Closed-loop quality-controlled image acquisition. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P07": {
-    "title": "Ocena transferu strategii inspekcji z symulacji do świata fizycznego",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Evaluation of inspection strategy transfer from simulation to reality",
+    "description": "Research topic: Evaluation of inspection strategy transfer from simulation to reality. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RVI-P08": {
-    "title": "Walidacja terenowa autonomicznej inspekcji względem inspekcji manualnej",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "PLANNED",
+    "title": "Field validation of autonomous versus manual inspection",
+    "description": "Research topic: Field validation of autonomous versus manual inspection. Stage: planned.",
+    "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-S4D-P01": {
-    "title": "Semantyczne tokeny 4D dla nawigacji UAV w środowisku o osłabionym GNSS",
-    "description": "Stage according to the ARC Robo registry.",
-    "status": "DRAFT",
+    "title": "4D semantic tokens for UAV navigation in GNSS-degraded environments",
+    "description": "Research topic: 4D semantic tokens for UAV navigation in GNSS-degraded environments. Stage: manuscript draft.",
+    "status": "Manuscript draft",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-MUS-P01": {
-    "title": "Model teoretyczny AIM-ER",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "A theoretical model of AIM-ER",
+    "description": "Research topic: A theoretical model of AIM-ER. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P02": {
-    "title": "Wywiady i analiza tematyczna",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Interviews and thematic analysis",
+    "description": "Research topic: Interviews and thematic analysis. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P03": {
-    "title": "Ankieta epizodyczna",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Episode-based survey",
+    "description": "Research topic: Episode-based survey. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P04": {
-    "title": "Ekspresja i aleksytymia",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Emotional expression and alexithymia",
+    "description": "Research topic: Emotional expression and alexithymia. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P05": {
-    "title": "Walidacja AI-MRFS",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Validation of AI-MRFS",
+    "description": "Research topic: Validation of AI-MRFS. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P06": {
-    "title": "Dzienniczek unikania i interferencji",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Diary study of avoidance and interference",
+    "description": "Research topic: Diary study of avoidance and interference. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P07": {
-    "title": "Dynamika afektu (EMA)",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Affect dynamics using ecological momentary assessment",
+    "description": "Research topic: Affect dynamics using ecological momentary assessment. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P08": {
-    "title": "Sprawstwo i własność psychologiczna",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Agency and psychological ownership",
+    "description": "Research topic: Agency and psychological ownership. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
   },
   "MSC-MUS-P09": {
-    "title": "Rozumienie doświadczeń autobiograficznych",
-    "description": "Protocol preparation; recruitment approval not confirmed.",
+    "title": "Understanding autobiographical experiences",
+    "description": "Research topic: Understanding autobiographical experiences. Stage: protocol preparation.",
     "status": "Protocol preparation",
     "nextStep": "Verify the current stage and next milestone.",
     "journal": "To be determined"
