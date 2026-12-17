@@ -147,37 +147,37 @@
   },
   "MSC-AFFECT-P01": {
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
-    "description": "Research topic: Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift. Stage: planned.",
+    "description": "Planned evaluation of sparse-channel EEG affect recognition across datasets and montages.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P02": {
     "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
-    "description": "Research topic: Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors. Stage: planned.",
+    "description": "Planned evaluation of multimodal fusion under missing modalities and uncertain measurements, including calibration.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P03": {
     "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
-    "description": "Research topic: Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration. Stage: planned.",
+    "description": "Planned personalised workload modelling accounting for signal drift across sessions.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P04": {
     "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
-    "description": "Research topic: Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras. Stage: planned.",
+    "description": "Planned evaluation of on-device facial behaviour analysis without retaining raw recordings.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P06": {
     "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
-    "description": "Research topic: Uncertainty-Gated Affective Adaptation for Single-User Digital Games. Stage: planned.",
+    "description": "Planned comparison of game difficulty adaptation strategies governed by model uncertainty.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-AFFECT-P08": {
     "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
-    "description": "Research topic: Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes. Stage: planned.",
+    "description": "Planned evaluation of fault-tolerant multimodal CPU/GPU processing under real-time constraints.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
@@ -434,7 +434,7 @@
     "journal": "To be determined"
   },
   "arc-dera-hri-P01": {
-    "description": "Planned assessment of the factor structure, reliability and validity of a questionnaire administered after robot interaction. The intended output is a validated measurement instrument.",
+    "description": "Planned psychometric validation of an affective human–robot interaction questionnaire, covering factor structure, reliability and validity.",
     "nextStep": "Prepare the pilot study protocol and psychometric analysis plan before recruitment."
   }
 }
