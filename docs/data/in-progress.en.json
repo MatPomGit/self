@@ -279,38 +279,38 @@
     "journal": "To be determined"
   },
   "MSC-RGBT-P01": {
-    "title": "Native resolution and physical limits of RGB/LWIR detection",
-    "description": "Research topic: Native resolution and physical limits of RGB/LWIR detection. Stage: planned.",
+    "title": "Annotated object footprint in LWIR and detection recall",
+    "description": "Association between annotated vehicle footprint in LWIR imagery and detection recall at a locked false-alert operating point. Bounding-box size is not native optical resolution. No admitted empirical results.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P02": {
     "title": "Exposure registration and synchronisation for RGB/IR fusion",
-    "description": "Research topic: Exposure registration and synchronisation for RGB/IR fusion. Stage: planned.",
+    "description": "Evaluation of RGB/LWIR exposure-time alignment and spatial registration against unsynchronised and single-modality detection baselines. Prospective study.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P03": {
     "title": "On-device RGB/LWIR processing costs: memory, latency and energy",
-    "description": "Research topic: On-device RGB/LWIR processing costs: memory, latency and energy. Stage: planned.",
+    "description": "Measurement of end-to-end RGB/LWIR processing energy in joules per frame under fixed recall, false-alert and latency constraints, using target-device power instrumentation.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P04": {
     "title": "Detection robustness under degraded or missing modalities",
-    "description": "Research topic: Detection robustness under degraded or missing modalities. Stage: planned.",
+    "description": "Evaluation of failure-aware selective prediction under dropout, stale frames and image degradation. Primary endpoint: worst-stratum miss rate under false-alert and coverage constraints.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P05": {
     "title": "Detector transfer across sensors and domains",
-    "description": "Research topic: Detector transfer across sensors and domains. Stage: planned.",
+    "description": "Evaluation of RGB/LWIR detector adaptation to independent sensors and domains without held-out annotations. Primary endpoint: out-of-domain recall loss at a matched false-positive operating point.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
   "MSC-RGBT-P06": {
     "title": "Object identity tracking in RGB/LWIR imagery",
-    "description": "Research topic: Object identity tracking in RGB/LWIR imagery. Stage: planned.",
+    "description": "Evaluation of modality-aware temporal association during occlusion and intermittent sensing. Planned metrics include identity switches per trajectory, IDF1 and HOTA where annotations permit.",
     "status": "Planned",
     "nextStep": "Verify the current stage and next milestone."
   },
