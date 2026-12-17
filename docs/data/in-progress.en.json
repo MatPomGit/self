@@ -688,30 +688,30 @@
   },
   "MSC-PAIN-P04": {
     "title": "Correction of facts and moral norms: a conditional meta-analysis",
-    "status": "Conditional",
+    "status": "Qualitative synthesis protocol; conditional meta-analysis",
     "journal": "To be determined",
-    "description": "Research plan addressing: Correction of facts and moral norms: a conditional meta-analysis.",
-    "nextStep": "Verify study prerequisites and data availability."
+    "description": "Synthesis of research on factual updating, moral norms and behavioural change after information correction. Meta-analysis depends on effect comparability.",
+    "nextStep": "Conduct independent screening, risk-of-bias assessment and an audit of effect comparability."
   },
   "MSC-PAIN-P05": {
     "title": "Neuroscientific explanations of harm and limits of reverse inference",
-    "status": "Study plan",
+    "status": "Critical synthesis draft",
     "journal": "To be determined",
-    "description": "Research plan addressing: Neuroscientific explanations of harm and limits of reverse inference.",
-    "nextStep": "Refine the protocol, primary estimand and analysis plan."
+    "description": "Critical neuroscience synthesis distinguishing anticipatory fear, moral evaluation, punishment decisions and religious meaning, with a reverse-inference audit.",
+    "nextStep": "Populate the task–contrast–construct evidence matrix and audit reverse inference."
   },
   "MSC-HRI-P05": {
     "title": "Benchmark for multimodal HRI safety prediction",
-    "status": "Conditional",
+    "status": "Conditional pre-pilot project",
     "journal": "To be determined",
-    "description": "Research plan addressing: Benchmark for multimodal HRI safety prediction.",
-    "nextStep": "Verify study prerequisites and data availability."
+    "description": "Conditional benchmark of multimodal safety-related perception, prediction and decision-making in human–humanoid interaction under distribution shift.",
+    "nextStep": "After the pilot, assess data completeness, trial-disjoint splits, benchmark tasks, baselines and release criteria."
   },
   "MSC-HRI-P06": {
     "title": "Real-to-sim digital twin validation for humanoid safety",
-    "status": "Conditional",
+    "status": "Conditional pre-pilot project",
     "journal": "To be determined",
-    "description": "Research plan addressing: Real-to-sim digital twin validation for humanoid safety.",
-    "nextStep": "Verify study prerequisites and data availability."
+    "description": "Conditional evaluation of preservation of safety observables and comparative conclusions in matched physical and simulated Unitree G1 trials.",
+    "nextStep": "Prepare matched trials, define observable tolerances and assess GO/NO-GO criteria after the pilot."
   }
 }
