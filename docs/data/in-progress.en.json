@@ -713,5 +713,26 @@
     "journal": "To be determined",
     "description": "Conditional evaluation of preservation of safety observables and comparative conclusions in matched physical and simulated Unitree G1 trials.",
     "nextStep": "Prepare matched trials, define observable tolerances and assess GO/NO-GO criteria after the pilot."
+  },
+  "MSC-ADHD-P07": {
+    "title": "Individualized selection of regulation strategies and contextual effectiveness",
+    "description": "Synthetic analysis of heterogeneity in regulation strategy effectiveness; 700 primary replications. Individual intervals require further calibration.",
+    "nextStep": "Qualify the new composite outcome and reassess calibration in simulation.",
+    "status": "Synthetic analyses; deferred concept",
+    "journal": "To be determined"
+  },
+  "MSC-ADHD-P10": {
+    "title": "Inference on recovery time under censoring and incomplete observation",
+    "description": "Comparison of cumulative incidence estimators for recovery under competing events, censoring and observation gaps.",
+    "nextStep": "Complete synthetic validation of bias and interval coverage (T04).",
+    "status": "Estimator implementation; synthetic validation",
+    "journal": "To be determined"
+  },
+  "MSC-NDD-P05": {
+    "title": "Mouse movement dynamics as candidate digital behavioural biomarkers of neurodevelopmental disorders",
+    "description": "Study design assessing incremental validity of cursor trajectory features beyond conventional neuropsychological measures in distinguishing ADHD, ASD and DCD.",
+    "nextStep": "Prepare metrological qualification and a test–retest pilot of the task battery.",
+    "status": "Methodological design; no empirical data",
+    "journal": "To be determined"
   }
 }
