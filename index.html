@@ -817,7 +817,7 @@
           const projectLink=makeElement(projectUrl?'a':'span','',entry.project.toUpperCase());
           if(projectUrl){projectLink.href=projectUrl;projectLink.target='_blank';projectLink.rel='noopener noreferrer';}
           const next=makeElement('span','manuscript-next',tr('Następny krok: ')+entry.nextStep);
-          project.append(projectLink);if(entry.nextStep)project.append(document.createTextNode(', '),next);
+          if(entry.nextStep){project.append(projectLink,document.createTextNode(', '),next);}else{project.append(projectLink);}
           const meta=makeElement('div','manuscript-meta');
           const description=makeElement('p','manuscript-description',entry.description);
           const journal=makeElement('div','manuscript-journal',tr('Docelowe czasopismo: '));
