@@ -1,0 +1,415 @@
+% Wersja 1.1.0 | 2026-11-15 | Redakcja naukowa i przegląd wizualny
+% Kompilacja: lualatex -interaction=nonstopmode prezentacja_ulepszona.tex (2 przebiegi)
+\documentclass[12pt,aspectratio=169]{beamer}
+\usepackage{fontspec}
+\setsansfont{Inter}[Ligatures=TeX]
+\setmainfont{Inter}[Ligatures=TeX]
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,shapes.geometric,backgrounds}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs,tabularx,array}
+\usepackage[table]{xcolor}
+\usepackage{microtype}
+\usepackage{hyperref}
+\geometry{paperwidth=19.2cm,paperheight=10.8cm}
+
+\definecolor{ink}{HTML}{243449}
+\definecolor{navy}{HTML}{153B59}
+\definecolor{muted}{HTML}{60748A}
+\definecolor{linec}{HTML}{DDE6EE}
+\definecolor{blue}{HTML}{267CA2}
+\definecolor{bluep}{HTML}{E9F3F8}
+\definecolor{purple}{HTML}{6C5CA4}
+\definecolor{purplep}{HTML}{F0ECF8}
+\definecolor{green}{HTML}{327E67}
+\definecolor{greenp}{HTML}{E9F5EF}
+\definecolor{coral}{HTML}{A85D6D}
+\definecolor{coralp}{HTML}{FAEDF0}
+\definecolor{gold}{HTML}{A37A33}
+\definecolor{goldp}{HTML}{FFF5DE}
+
+\setbeamersize{text margin left=11mm,text margin right=11mm}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamercolor{itemize item}{fg=blue}
+\setbeamerfont{normal text}{size=\normalsize}
+\setbeamertemplate{background}{\begin{tikzpicture}[remember picture,overlay]
+  \fill[navy] (current page.north west) rectangle ([yshift=-1.6mm]current page.north east);
+\end{tikzpicture}}
+\setbeamertemplate{frametitle}{\vspace{3mm}
+  {\color{muted}\fontsize{9.5}{12}\selectfont\MakeUppercase{\insertframesubtitle}}\par\vspace{0.6mm}
+  {\color{navy}\bfseries\fontsize{20}{23}\selectfont\insertframetitle}\par\vspace{0.5mm}
+}
+\setbeamertemplate{footline}{\hfill{\color{muted}\fontsize{9}{11}\selectfont\insertframenumber\,/\,\inserttotalframenumber}\hspace{10mm}\vspace{3mm}}
+\newcommand{\source}[1]{\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=south west,font=\fontsize{8.5}{10}\selectfont,text=muted,inner sep=0] at ([xshift=11mm,yshift=4mm]current page.south west) {#1};\end{tikzpicture}}
+\newcommand{\eyebrow}[1]{{\color{muted}\fontsize{10}{12}\selectfont\MakeUppercase{#1}}}
+\newcommand{\key}[1]{{\color{navy}\bfseries #1}}
+\newcommand{\smallnote}[1]{{\color{muted}\fontsize{11}{14}\selectfont #1}}
+
+\tcbset{base/.style={enhanced,boxrule=0pt,arc=1.6mm,top=2mm,bottom=2mm,left=3.5mm,right=3mm,
+ before skip=0mm,after skip=0mm,fontupper=\raggedright\fontsize{13}{16.5}\selectfont,boxsep=0pt}}
+\newtcolorbox{bluebox}[2][]{base,colback=bluep,borderline west={2.5pt}{0pt}{blue},before upper={{\bfseries\color{blue}#2}\par\vspace{1mm}},#1}
+\newtcolorbox{purplebox}[2][]{base,colback=purplep,borderline west={2.5pt}{0pt}{purple},before upper={{\bfseries\color{purple}#2}\par\vspace{1mm}},#1}
+\newtcolorbox{greenbox}[2][]{base,colback=greenp,borderline west={2.5pt}{0pt}{green},before upper={{\bfseries\color{green}#2}\par\vspace{1mm}},#1}
+\newtcolorbox{coralbox}[2][]{base,colback=coralp,borderline west={2.5pt}{0pt}{coral},before upper={{\bfseries\color{coral}#2}\par\vspace{1mm}},#1}
+\newtcolorbox{goldbox}[2][]{base,colback=goldp,borderline west={2.5pt}{0pt}{gold},before upper={{\bfseries\color{gold}#2}\par\vspace{1mm}},#1}
+
+\tikzset{
+ diag/.style={rounded corners=2mm,minimum height=12mm,align=center,text=ink,
+  font=\fontsize{13}{16}\selectfont,inner sep=3mm,line width=.9pt},
+ db/.style={diag,fill=bluep,draw=blue!60},
+ dp/.style={diag,fill=purplep,draw=purple!60},
+ dg/.style={diag,fill=greenp,draw=green!60},
+ dc/.style={diag,fill=coralp,draw=coral!60},
+ dgld/.style={diag,fill=goldp,draw=gold!60},
+ ar/.style={-{Stealth[length=2.6mm]},draw=muted,line width=1.25pt},
+ ar2/.style={{Stealth[length=2.5mm]}-{Stealth[length=2.5mm]},draw=muted,line width=1.15pt},
+ arhint/.style={-{Stealth[length=2.2mm]},draw=coral,dashed,line width=1.05pt}}
+
+\title{Jak mózg konstruuje doświadczenie Ja?}
+\subtitle{Neurofenomenologia, interocepcja i modele obliczeniowe}
+\date{15 listopada 2026}
+\begin{document}
+
+% ---------- 01 ----------
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+ \fill[bluep] ([xshift=-3.15cm,yshift=-0.15cm]current page.east) circle (2.65cm);
+ \fill[purplep] ([xshift=-3.15cm,yshift=-0.15cm]current page.east) circle (2.00cm);
+ \fill[greenp] ([xshift=-3.15cm,yshift=-0.15cm]current page.east) circle (1.30cm);
+ \fill[coralp] ([xshift=-3.15cm,yshift=-0.15cm]current page.east) circle (.68cm);
+ \foreach \r/\c in {2.65/blue,2/purple,1.3/green,.68/coral}{\draw[\c!55,line width=.8pt] ([xshift=-3.15cm,yshift=-0.15cm]current page.east) circle (\r cm);}
+ \node[anchor=north west,text width=10.5cm,align=left,inner sep=0] at ([xshift=12mm,yshift=-21mm]current page.north west) {
+ {\color{blue}\bfseries\fontsize{12}{15}\selectfont NEURONAUKA ŚWIADOMOŚCI}\par\vspace{5mm}
+ {\color{navy}\bfseries\fontsize{29}{34}\selectfont Jak mózg konstruuje\\doświadczenie Ja?}\par\vspace{5mm}
+ {\color{muted}\fontsize{15.5}{20}\selectfont Neurofenomenologia, interocepcja,\\modele predykcyjne i dynamika sieci}
+ };
+ \node[anchor=south west,text=muted,font=\fontsize{10}{12}\selectfont] at ([xshift=12mm,yshift=8mm]current page.south west){Prezentacja naukowa \textperiodcentered\ wersja 1.1.0};
+\end{tikzpicture}
+\end{frame}
+
+% ---------- 02 ----------
+\begin{frame}{Jedno pytanie, sześć perspektyw}\framesubtitle{Mapa prezentacji}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\begin{bluebox}{01. Neurofenomenologia}Jak opisać doświadczenie pierwszoosobowe?\end{bluebox}\vspace{2.5mm}
+\begin{greenbox}{03. Interocepcja}Jak sygnały z ciała współtworzą Ja?\end{greenbox}\vspace{2.5mm}
+\begin{purplebox}{05. Sieci mózgowe}Jak współdziałają DMN, SN i CEN?\end{purplebox}
+\column{.48\textwidth}
+\begin{purplebox}{02. Predykcyjne przetwarzanie}Jak model mózgu ogranicza niepewność?\end{purplebox}\vspace{2.5mm}
+\begin{coralbox}{04. Metapoznanie}Skąd wiemy, że możemy sobie ufać?\end{coralbox}\vspace{2.5mm}
+\begin{bluebox}{06. Psychopatologia}Co zmienia się w zaburzeniach Ja?\end{bluebox}
+\end{columns}
+\end{frame}
+
+% ---------- 03 ----------
+\begin{frame}{Ja wymaga wyjaśnienia na trzech poziomach}\framesubtitle{Pytanie przewodnie}
+\vspace{1mm}
+\begin{columns}[T,onlytextwidth]
+\column{.31\textwidth}\begin{purplebox}{Fenomenologia}Jak odczuwam ciągłość, perspektywę i sprawczość?\end{purplebox}
+\column{.31\textwidth}\begin{bluebox}{Obliczenia}Jak mózg przewiduje sygnały i aktualizuje przekonania?\end{bluebox}
+\column{.31\textwidth}\begin{greenbox}{Neurobiologia}Jakie obwody i sieci wspierają te procesy?\end{greenbox}
+\end{columns}\vspace{3mm}
+\begin{goldbox}{Teza robocza}Emergencja sieciowa i konstrukcja predykcyjna mogą stanowić \textbf{uzupełniające się poziomy opisu}, a nie konkurencyjne odpowiedzi.\end{goldbox}
+\end{frame}
+
+% ---------- 04 ----------
+\begin{frame}{Dane pierwszoosobowe i neuronalne}\framesubtitle{01. Neurofenomenologia}
+\begin{center}
+\begin{tikzpicture}[node distance=13mm]
+\node[dp,text width=4.2cm,minimum height=2.05cm] (exp) at (0,0) {\textbf{Doświadczenie}\par\vspace{1mm}Wywiad, raport, opis przeżycia};
+\node[db,text width=4.2cm,minimum height=2.05cm] (meas) at (7.0,0) {\textbf{Pomiar}\par\vspace{1mm}Zachowanie, EEG, fMRI, fizjologia};
+\draw[ar2] (exp.east) -- (meas.west);
+\node[dg,text width=9.9cm,minimum height=1.1cm] (joint) at (3.5,-2.45) {\textbf{Interpretacja łączna}: zgodność, rozbieżności i hipotezy do testowania};
+\draw[ar] ($(exp.south)!0.5!(meas.south)$) -- (joint.north);
+\end{tikzpicture}
+\end{center}\vspace{2mm}
+\smallnote{Neurofenomenologia proponuje metodę badania korelatów doświadczenia. Nie stanowi dowodu rozwiązania „trudnego problemu” świadomości.}
+\source{Varela (1996); Lutz i in. (2002)}
+\end{frame}
+
+% ---------- 05 ----------
+\begin{frame}{Poczucie Ja nie jest jednym konstruktem}\framesubtitle{01. Neurofenomenologia}
+\begin{columns}[T,onlytextwidth]
+\column{.31\textwidth}\begin{greenbox}{Ja minimalne}Przedrefleksyjne poczucie bycia podmiotem doświadczenia i ucieleśnienia.\end{greenbox}
+\column{.31\textwidth}\begin{bluebox}{Sprawczość}Poczucie inicjowania działań i wpływu na ich skutki.\end{bluebox}
+\column{.31\textwidth}\begin{purplebox}{Ja narracyjne}Autobiograficzna ciągłość i opowieść o własnej osobie.\end{purplebox}
+\end{columns}\vspace{3mm}
+\begin{goldbox}{Kluczowe rozróżnienie}Składniki Ja mogą się częściowo rozchodzić. Zmiana sprawczości nie musi oznaczać utraty pamięci autobiograficznej.\end{goldbox}
+\source{Gallagher (2000); Damasio (2010)}
+\end{frame}
+
+% ---------- 06 ----------
+\begin{frame}{Model generatywny przewiduje, a sygnał koryguje}\framesubtitle{02. Predykcyjne przetwarzanie}
+\begin{columns}[T,onlytextwidth]
+\column{.58\textwidth}
+\begin{tikzpicture}
+\node[dp,text width=4.15cm,minimum height=1.05cm] (s) at (0,0) {Hipotezy wyższego poziomu};
+\node[dc,text width=4.15cm,minimum height=1.05cm] (b) at (0,-1.95) {Przewidywane stany ciała};
+\node[db,text width=4.15cm,minimum height=1.05cm] (y) at (0,-3.90) {Sygnały\\sensoryczne};
+\draw[ar] ([xshift=-9mm]s.south) -- ([xshift=-9mm]b.north);
+\draw[ar] ([xshift=-9mm]b.south) -- ([xshift=-9mm]y.north);
+\draw[arhint] ([xshift=9mm]y.north) -- ([xshift=9mm]b.south);
+\draw[arhint] ([xshift=9mm]b.north) -- ([xshift=9mm]s.south);
+\end{tikzpicture}
+\column{.40\textwidth}
+\begin{bluebox}{Predykcja}Model tworzy oczekiwanie co do kolejnych danych.\end{bluebox}\vspace{3mm}
+\begin{coralbox}{Błąd predykcji}Rozbieżność może zmienić przekonanie lub kierować działaniem.\end{coralbox}
+\end{columns}\vspace{3mm}
+\smallnote{To rama obliczeniowa; jej szczegółowe zastosowanie do Ja wymaga niezależnej walidacji.}
+\source{Friston (2010); Clark (2013)}
+\end{frame}
+
+% ---------- 07 ----------
+\begin{frame}{Precyzja reguluje wagę błędu predykcji}\framesubtitle{02. Predykcyjne przetwarzanie}
+\begin{columns}[T,onlytextwidth]
+\column{.56\textwidth}
+\begin{tikzpicture}[x=.88cm,y=.88cm]
+ \draw[muted,line width=1pt] (0.7,.65)--(0.7,4.75);\draw[muted,line width=1pt] (0.7,.65)--(6.5,.65);
+ \fill[coralp] (1.15,.65) rectangle (2.25,1.57);
+ \fill[purplep] (2.98,.65) rectangle (4.08,2.55);
+ \fill[greenp] (4.81,.65) rectangle (5.91,4.15);
+ \draw[coral,line width=1pt] (1.15,.65) rectangle (2.25,1.57);
+ \draw[purple,line width=1pt] (2.98,.65) rectangle (4.08,2.55);
+ \draw[green,line width=1pt] (4.81,.65) rectangle (5.91,4.15);
+ \node[font=\fontsize{11}{13}\selectfont] at (1.7,.28){niska};
+ \node[font=\fontsize{11}{13}\selectfont] at (3.53,.28){średnia};
+ \node[font=\fontsize{11}{13}\selectfont] at (5.36,.28){wysoka};
+ \node[font=\fontsize{11}{13}\selectfont,text=muted,rotate=90] at (.20,2.75){waga błędu};
+ \node[font=\fontsize{11}{13}\selectfont,text=muted] at (3.53,-.17){precyzja};
+\end{tikzpicture}
+\column{.42\textwidth}
+\begin{greenbox}{Wyższa precyzja}Ten sam błąd silniej wpływa na aktualizację oszacowania.\end{greenbox}\vspace{3mm}
+\begin{coralbox}{Niższa precyzja}Ten sam błąd ma mniejszy wpływ na zmianę modelu.\end{coralbox}
+\end{columns}\vspace{2mm}
+\begin{center}{\color{navy}\bfseries\fontsize{15}{18}\selectfont $\Delta \mu \;\propto\; \Pi\,\varepsilon$}\hspace{5mm}\smallnote{$\Pi$: precyzja, $\varepsilon$: błąd; relacja schematyczna.}\end{center}
+\end{frame}
+
+% ---------- 08 ----------
+\begin{frame}{Predykcję można poprawić na dwa sposoby}\framesubtitle{02. Aktywne wnioskowanie}
+\begin{columns}[T,onlytextwidth]
+\column{.485\textwidth}
+\begin{purplebox}{Aktualizacja przekonania}Zmiana oszacowania stanu świata lub ciała na podstawie napływających danych.\end{purplebox}
+\column{.485\textwidth}
+\begin{greenbox}{Działanie}Zmiana próbkowania informacji lub stanu ciała i otoczenia za pomocą działania.\end{greenbox}
+\end{columns}\vspace{3mm}
+\begin{center}\begin{tikzpicture}
+\node[db,text width=3.2cm] (p) at (0,0) {Predykcja};
+\node[dc,text width=3.2cm] (e) at (5.0,0) {Rozbieżność};
+\node[dg,text width=3.2cm] (a) at (10,0) {Uczenie / działanie};
+\draw[ar] (p) -- (e);\draw[ar] (e) -- (a);
+\draw[arhint] (a.south)--++(0,-.78)-|(p.south);
+\end{tikzpicture}\end{center}
+\source{Friston (2010); Seth i Friston (2016)}
+\end{frame}
+
+% ---------- 09 ----------
+\begin{frame}{Interocepcja łączy sygnały ciała z regulacją}\framesubtitle{03. Interocepcja}
+\begin{center}\begin{tikzpicture}
+\node[dc,text width=2.65cm,minimum height=1.3cm] (body) at (0,0){Serce, oddech, trzewia};
+\node[db,text width=2.65cm,minimum height=1.3cm] (sense) at (4.05,0){Drogi aferentne i pień mózgu};
+\node[dp,text width=2.65cm,minimum height=1.3cm] (rep) at (8.1,0){Sieci korowe, m.in. wyspa};
+\draw[ar] (body)--(sense);\draw[ar] (sense)--(rep);
+\draw[arhint] (rep.south)--++(0,-1.25)-|(body.south);
+\node[font=\fontsize{11}{13}\selectfont,text=coral] at (4.05,-1.57){regulacja i przewidywania odgórne};
+\end{tikzpicture}\end{center}\vspace{2mm}
+\begin{columns}[T,onlytextwidth]
+\column{.485\textwidth}\begin{bluebox}{Percepcja}Co dzieje się wewnątrz organizmu?\end{bluebox}
+\column{.485\textwidth}\begin{greenbox}{Regulacja}Jak utrzymać lub przywrócić równowagę?\end{greenbox}
+\end{columns}
+\source{Craig (2002); Seth (2013)}
+\end{frame}
+
+% ---------- 10 ----------
+\begin{frame}{Wyspa jest częścią większego układu}\framesubtitle{03. Interocepcja}
+\begin{columns}[T,onlytextwidth]
+\column{.56\textwidth}
+\begin{tikzpicture}
+\node[dc,text width=3.0cm] (per) at (0,1.5) {Narządy i pień mózgu};
+\node[dp,text width=3.15cm] (post) at (0,-.2) {Wyspa tylna / środkowa};
+\node[db,text width=3.15cm] (ant) at (0,-1.9) {Wyspa przednia};
+\node[dg,text width=2.3cm] (acc) at (4.2,-.2) {ACC / sieci\\istotności};
+\draw[ar] (per)--(post);\draw[ar] (post)--(ant);\draw[ar2] (post)--(acc);\draw[ar2] (ant)--(acc);
+\end{tikzpicture}
+\column{.41\textwidth}
+\begin{purplebox}{Wyspa tylna}Przetwarzanie komponentów sygnałów cielesnych.\end{purplebox}\vspace{2.5mm}
+\begin{bluebox}{Wyspa przednia}Integracja z uwagą, afektem i istotnością.\end{bluebox}
+\end{columns}\vspace{4mm}
+\smallnote{Uproszczony schemat funkcjonalny, nie jednokierunkowa anatomia ani lokalizacja całego Ja.}
+\source{Craig (2009); Menon (2011)}
+\end{frame}
+
+% ---------- 11 ----------
+\begin{frame}{Trzy wymiary interocepcji nie są synonimami}\framesubtitle{03. Pomiar interocepcji}
+\begin{columns}[T,onlytextwidth]
+\column{.31\textwidth}\begin{bluebox}{Accuracy\par Trafność}Wynik zadania behawioralnego odnoszony do obiektywnego sygnału.\end{bluebox}
+\column{.31\textwidth}\begin{purplebox}{Sensibility\par Samoopis}Przekonania o odczuwaniu ciała, mierzone deklaratywnie.\end{purplebox}
+\column{.31\textwidth}\begin{greenbox}{Awareness\par Wgląd}Zgodność pewności oceny z rzeczywistą trafnością.\end{greenbox}
+\end{columns}\vspace{4mm}
+\smallnote{W terminologii Garfinkel i in. (2015). Inne współczesne taksonomie rozróżniają więcej wymiarów.}
+\source{Garfinkel i in. (2015); Khalsa i in. (2018)}
+\end{frame}
+
+% ---------- 12 ----------
+\begin{frame}{Metapoznanie ocenia jakość własnej decyzji}\framesubtitle{04. Metapoznanie}
+\begin{columns}[T,onlytextwidth]
+\column{.55\textwidth}
+\begin{tikzpicture}
+\node[db,text width=4.75cm,minimum height=1.25cm] (dec) at (0,-3.62) {Decyzja\\pierwszego rzędu\\„Wybieram odpowiedź A”};
+\node[dp,text width=4.75cm,minimum height=1.25cm] (conf) at (0,-.5) {Ocena drugiego rzędu\\„Jestem pewien na 80\%”};
+\draw[ar] ([xshift=-13mm]dec.north) -- ([xshift=-13mm]conf.south);
+\draw[arhint] ([xshift=13mm]conf.south) -- ([xshift=13mm]dec.north);
+\end{tikzpicture}
+\column{.42\textwidth}
+\begin{purplebox}{Czułość metapoznawcza}Czy pewność odróżnia odpowiedzi trafne od błędnych?\end{purplebox}\vspace{3mm}
+\begin{bluebox}{Kalibracja}Czy deklarowane 80\% oznacza około 80\% trafnych odpowiedzi?\end{bluebox}
+\end{columns}
+\source{Fleming i Dolan (2012)}
+\end{frame}
+
+% ---------- 13 ----------
+\begin{frame}{Pewność może być źle skalibrowana}\framesubtitle{04. Metapoznanie}
+\begin{columns}[T,onlytextwidth]
+\column{.57\textwidth}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[muted,line width=.9pt] (.9,.75)--(.9,5.0);\draw[muted,line width=.9pt] (.9,.75)--(6.65,.75);
+\foreach \x/\lab in {1/0,2.25/25,3.5/50,4.75/75,6/100}{\draw[muted] (\x,.75)--(\x,.68);\node[below,font=\fontsize{10}{12}\selectfont,text=muted] at (\x,.65){\lab};}
+\foreach \y/\lab in {.8/0,1.8/25,2.8/50,3.8/75,4.8/100}{\draw[muted] (.9,\y)--(.82,\y);\node[left,font=\fontsize{10}{12}\selectfont,text=muted] at (.8,\y){\lab};}
+\draw[green,line width=2.2pt] (1,.8)--(6,4.8);
+\draw[coral,line width=2.2pt,dashed] (1,.8) .. controls (3,1.08) and (4.6,2.28) .. (6,4.8);
+\node[font=\fontsize{10.5}{12}\selectfont,text=muted] at (3.8,-.1){deklarowana pewność (\%)};
+\node[font=\fontsize{10.5}{12}\selectfont,text=muted,rotate=90] at (-.1,2.82){obserwowana trafność (\%)};
+\end{tikzpicture}
+\column{.41\textwidth}
+\begin{greenbox}{Idealna kalibracja}Na przykład 70\% pewności odpowiada 70\% trafności.\end{greenbox}\vspace{3mm}
+\begin{coralbox}{Nadmierna pewność}Deklarowana pewność przekracza obserwowaną trafność.\end{coralbox}
+\end{columns}\vspace{3mm}
+\smallnote{Linie pokazują scenariusze ilustracyjne, a nie wyniki konkretnego badania.}
+\end{frame}
+
+% ---------- 14 ----------
+\begin{frame}{Trzy sieci: różne funkcje, wspólna dynamika}\framesubtitle{05. Sieci wielkoskalowe}
+\begin{columns}[T,onlytextwidth]
+\column{.54\textwidth}
+\begin{tikzpicture}
+\node[dc,circle,minimum size=2cm] (sn) at (2.7,3.75) {\textbf{SN}};
+\node[dp,circle,minimum size=2cm] (dmn) at (.15,.25) {\textbf{DMN}};
+\node[db,circle,minimum size=2cm] (cen) at (5.3,.25) {\textbf{CEN}};
+\draw[ar2] (sn)--(dmn);\draw[ar2] (sn)--(cen);\draw[ar2] (dmn)--(cen);
+\end{tikzpicture}
+\column{.44\textwidth}
+\begin{coralbox}{SN: istotność}Wyspa przednia, dACC; wykrywanie ważnych zdarzeń.\end{coralbox}\vspace{2mm}
+\begin{purplebox}{DMN: samoodniesienie}mPFC, PCC; pamięć autobiograficzna, myślenie o sobie.\end{purplebox}\vspace{2mm}
+\begin{bluebox}{CEN: kontrola}dlPFC, okolice ciemieniowe; zadania wykonawcze.\end{bluebox}
+\end{columns}
+\source{Menon (2011); Raichle (2015)}
+\end{frame}
+
+% ---------- 15 ----------
+\begin{frame}{Przełączanie sieci zależy od kontekstu}\framesubtitle{05. Dynamika DMN--SN--CEN}
+\begin{center}\begin{tikzpicture}
+\node[dp,text width=3.6cm,minimum height=2.0cm] (a) at (0,0) {\textbf{Autorefleksja}\par\vspace{1mm}Procesy związane z DMN};
+\node[dc,text width=3.4cm,minimum height=2.0cm] (b) at (5.0,0) {\textbf{Ważny bodziec}\par\vspace{1mm}Wykrywanie przez SN};
+\node[db,text width=3.6cm,minimum height=2.0cm] (c) at (10.0,0) {\textbf{Zadanie}\par\vspace{1mm}Większy udział CEN};
+\draw[ar] (a.east) -- (b.west);\draw[ar] (b.east) -- (c.west);
+\draw[arhint] (c.south)--++(0,-1.0)-|(a.south);
+\end{tikzpicture}\end{center}\vspace{3mm}
+\begin{goldbox}{Ważne zastrzeżenie}SN może uczestniczyć w zmianie konfiguracji sieci. \textbf{DMN i CEN nie oscylują zawsze w przeciwfazie}; ich współdziałanie zależy od zadania i analizy.\end{goldbox}
+\source{Sridharan, Levitin i Menon (2008)}
+\end{frame}
+
+% ---------- 16 ----------
+\begin{frame}{Spójność Ja: integracja bez utraty specjalizacji}\framesubtitle{05. Dynamika sieci}
+\begin{columns}[T,onlytextwidth]
+\column{.31\textwidth}\begin{purplebox}{Integracja}Informacje o ciele, pamięci i działaniu mogą wpływać na wspólną reprezentację.\end{purplebox}
+\column{.31\textwidth}\begin{bluebox}{Segregacja}Wyspecjalizowane obwody przetwarzają różne rodzaje informacji.\end{bluebox}
+\column{.31\textwidth}\begin{greenbox}{Elastyczność}Zależnie od zadania zmieniają się powiązania i dominujące procesy.\end{greenbox}
+\end{columns}\vspace{3mm}
+\begin{goldbox}{Hipoteza integracyjna}Względnie stabilne Ja może wymagać zarówno integracji, jak i zmienności dynamiki sieci. To interpretacja, nie pojedynczy ustalony biomarker.\end{goldbox}
+\end{frame}
+
+% ---------- 17 ----------
+\begin{frame}{Depersonalizacja: opis kliniczny a model}\framesubtitle{06. Psychopatologia}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\begin{bluebox}{Doświadczenie opisywane klinicznie}Poczucie oddzielenia od siebie, własnego ciała lub emocji. W zaburzeniu depersonalizacji / derealizacji zachowane jest zwykle rozpoznawanie subiektywnego charakteru przeżyć.\end{bluebox}
+\column{.48\textwidth}
+\begin{coralbox}{Hipotezy mechanistyczne}Możliwy udział przetwarzania interoceptywnego, regulacji emocji i sieci istotności. Modele predykcyjne \textbf{nie identyfikują jeszcze} uniwersalnego mechanizmu ani markera diagnostycznego.\end{coralbox}
+\end{columns}\vspace{4mm}
+\smallnote{Objaw, mechanizm obliczeniowy i korelat neuronalny to różne poziomy wnioskowania.}
+\source{Sierra i Berrios (1998); Seth, Suzuki i Critchley (2012)}
+\end{frame}
+
+% ---------- 18 ----------
+\begin{frame}{Objaw nie wskazuje jednej sieci neuronalnej}\framesubtitle{06. Ograniczenia interpretacji}
+\renewcommand{\arraystretch}{1.02}
+{\fontsize{11.5}{14.5}\selectfont
+\begin{tabularx}{\textwidth}{>{\bfseries\color{navy}\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.8cm}}
+\toprule
+\rowcolor{bluep}\textbf{Zjawisko}&\textbf{Możliwa interpretacja modelowa}&\textbf{Ograniczenie}\tabularnewline\midrule
+Depersonalizacja&Zmieniona integracja afektu, sygnałów ciała i samoodniesienia&Brak swoistego wzorca neuronalnego\tabularnewline\midrule
+Derealizacja&Zmiana poczucia znajomości lub emocjonalnej realności otoczenia&Różne przyczyny i przebiegi\tabularnewline\midrule
+Dysocjacja&Zakłócenia integracji uwagi, pamięci, afektu lub doświadczenia&Termin obejmuje heterogeniczne procesy\tabularnewline\bottomrule
+\end{tabularx}}
+\vspace{3mm}
+\smallnote{\textbf{Zasada metodologiczna:} aktywność pojedynczego obszaru nie przesądza o rozpoznaniu; korelacja nie potwierdza przyczynowości.}
+\end{frame}
+
+% ---------- 19 ----------
+\begin{frame}{Trzy poziomy opisu mogą zostać połączone}\framesubtitle{Synteza}
+\begin{center}\begin{tikzpicture}
+\node[dp,text width=3.7cm,minimum height=2.1cm] (p) at (0,0) {\textbf{Fenomenologia}\par\vspace{1mm}Jakie jest doświadczenie Ja?};
+\node[db,text width=3.7cm,minimum height=2.1cm] (c) at (5.0,0) {\textbf{Obliczenia}\par\vspace{1mm}Jak model aktualizuje przewidywania?};
+\node[dg,text width=3.7cm,minimum height=2.1cm] (n) at (10.0,0) {\textbf{Neurobiologia}\par\vspace{1mm}Jakie sieci realizują proces?};
+\draw[ar2] (p)--(c);\draw[ar2] (c)--(n);
+\end{tikzpicture}\end{center}\vspace{3mm}
+\begin{goldbox}{Syntetyczny model roboczy}Doświadczenie Ja może powstawać dzięki ucieleśnionemu wnioskowaniu, realizowanemu przez zmienne konfiguracje sieci neuronalnych i opisywanemu z perspektywy pierwszej osoby.\end{goldbox}
+\end{frame}
+
+% ---------- 20 ----------
+\begin{frame}{Jak odróżnić atrakcyjny model od wyjaśnienia?}\framesubtitle{Testowalne przewidywania}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\begin{bluebox}{Manipulacja sygnałem}Czy kontrolowana zmiana informacji interoceptywnej wpływa na oceny ucieleśnienia i sprawczości?\end{bluebox}\vspace{3mm}
+\begin{purplebox}{Metapoznanie}Czy rozbieżność pewności i trafności wiąże się z określonymi wymiarami doświadczenia Ja?\end{purplebox}
+\column{.48\textwidth}
+\begin{greenbox}{Dynamika sieci}Czy zmiany łączności poprzedzają zmianę raportowanego doświadczenia?\end{greenbox}\vspace{3mm}
+\begin{coralbox}{Falsyfikalność}Jakie wyniki przeczyłyby modelowi po kontroli zmiennych zakłócających?\end{coralbox}
+\end{columns}
+\end{frame}
+
+% ---------- 21 ----------
+\begin{frame}{Najważniejsze wnioski}\framesubtitle{Podsumowanie}
+\vspace{1mm}
+\begin{greenbox}{1. Ja ma wiele wymiarów}Ucieleśnienie, sprawczość i narracja autobiograficzna są powiązane, ale nierównoważne.\end{greenbox}\vspace{3mm}
+\begin{bluebox}{2. Predykcja jest ramą wyjaśniającą}Precyzja, błędy i działanie stanowią hipotezy mechanistyczne wymagające testów.\end{bluebox}\vspace{3mm}
+\begin{purplebox}{3. Nie wystarczy jeden sygnał mózgowy}Najmocniejsze wnioski łączą raporty, zachowanie, fizjologię i pomiary neuronalne.\end{purplebox}\vspace{1mm}
+\begin{center}{\color{navy}\bfseries\fontsize{17}{21}\selectfont Jakie obserwacje mogłyby obalić nasz model Ja?}\end{center}
+\end{frame}
+
+% ---------- 22 ----------
+\begin{frame}{Literatura podstawowa: fundamenty}\framesubtitle{Wybór źródeł \textperiodcentered\ 1/2}
+{\fontsize{11.2}{15}\selectfont
+\textbf{Varela, F. J. (1996).} Neurophenomenology: A methodological remedy for the hard problem. \textit{Journal of Consciousness Studies, 3}, 330--349.\par\vspace{4mm}
+\textbf{Gallagher, S. (2000).} Philosophical conceptions of the self: Implications for cognitive science. \textit{Trends in Cognitive Sciences, 4}, 14--21.\par\vspace{4mm}
+\textbf{Friston, K. (2010).} The free-energy principle: A unified brain theory? \textit{Nature Reviews Neuroscience, 11}, 127--138.\par\vspace{4mm}
+\textbf{Garfinkel, S. N., i in. (2015).} Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness. \textit{Biological Psychology, 104}, 65--74.\par\vspace{4mm}
+\textbf{Fleming, S. M., i Dolan, R. J. (2012).} The neural basis of metacognitive ability. \textit{Philosophical Transactions B, 367}, 1338--1349.
+}
+\end{frame}
+
+% ---------- 23 ----------
+\begin{frame}{Literatura podstawowa: mechanizmy i sieci}\framesubtitle{Wybór źródeł \textperiodcentered\ 2/2}
+{\fontsize{11.2}{15}\selectfont
+\textbf{Sridharan, D., Levitin, D. J., i Menon, V. (2008).} A critical role for the right fronto-insular cortex in switching between central-executive and default-mode networks. \textit{PNAS, 105}, 12569--12574.\par\vspace{3.3mm}
+\textbf{Menon, V. (2011).} Large-scale brain networks and psychopathology: A unifying triple network model. \textit{Trends in Cognitive Sciences, 15}, 483--506.\par\vspace{3.3mm}
+\textbf{Seth, A. K. (2013).} Interoceptive inference, emotion, and the embodied self. \textit{Trends in Cognitive Sciences, 17}, 565--573.\par\vspace{3.3mm}
+\textbf{Craig, A. D. (2009).} How do you feel -- now? The anterior insula and human awareness. \textit{Nature Reviews Neuroscience, 10}, 59--70.\par\vspace{3.3mm}
+\textbf{Sierra, M., i Berrios, G. E. (1998).} Depersonalization: Neurobiological perspectives. \textit{Biological Psychiatry, 44}, 898--908.
+}
+\end{frame}
+\end{document}
