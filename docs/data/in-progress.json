@@ -8,8 +8,8 @@
     "description": "Eksperyment wewnątrzosobniczy 2 × 2 ma ocenić wpływ adaptacji interfejsu inteligentnego domu i złożoności zadania na wymagania umysłowe (NASA-TLX). Demonstrator przeszedł 29 testów automatycznych; wykonano wstępną symulację precyzji estymacji. Brak danych uczestników.",
     "journal": "International Journal of Human-Computer Studies",
     "journalConfirmed": false,
-    "status": "Planowany artykuł",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany artykuł · T04: oczekuje na spełnienie warunków",
+    "nextStep": "Po spełnieniu warunków: Pilotaż wykonalności i równoważności zadań, następnie badanie po zgodach.",
     "journalUrl": "https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/README.md; journal-targets.md (2026-11-22)",
@@ -19,7 +19,8 @@
     "researchStage": "SOURCE_PLANNED_ARTICLE",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P01",
@@ -30,8 +31,8 @@
     "description": "Ramy gry terapeutyczno-treningowej z zamkniętą pętlą adaptacji, ukierunkowanej na kontrolę wykonawczą i odzyskiwanie regulacji emocjonalnej u dzieci z ADHD. Manuskrypt przedstawia model mechanistyczny i etapowy plan ewaluacji.",
     "journal": "Journal of Attention Disorders",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T02: w opracowaniu",
+    "nextStep": "Zdefiniować kwalifikowane epizody wyzwania, okna referencyjne i recovery; zamrozić miarę i zasady cenzorowania.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/journal-targets.md",
@@ -41,7 +42,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P02",
@@ -52,8 +54,8 @@
     "description": "Ocena wartości inkrementalnej lokalnie przetwarzanych sygnałów zachowania twarzy względem telemetrii gry adaptacyjnej. Projekt obejmuje model multimodalny, plan walidacji oraz ochronę prywatności.",
     "journal": "Behavior Research Methods",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T2: do weryfikacji",
+    "nextStep": "Zaimplementować i testować odcięcie predyktorów przed prezentacją pytania; audyt czasu i dostępności kamery.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/journal-targets.md",
@@ -63,7 +65,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P03",
@@ -74,8 +77,8 @@
     "description": "Projekt eksperymentalny dotyczący naprzemiennej obustronnej stymulacji słuchowej podczas treningu regulacji u dzieci z ADHD, z naciskiem na mechanizmy działania, randomizację i bezpieczeństwo.",
     "journal": "Journal of Attention Disorders",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T03: oczekuje na spełnienie warunków",
+    "nextStep": "Po spełnieniu warunków: Zweryfikować fizyczne odtwarzanie, poziomy dźwięku i synchronizację zdarzeń niezależnie od efektu psychologicznego.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/journal-targets.md",
@@ -85,7 +88,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P05",
@@ -96,8 +100,8 @@
     "description": "Projekt pomiaru dynamiki wyzwania i odzyskiwania regulacji za pomocą mobilnego EEG Muse S Athena, zsynchronizowanego ze zdarzeniami gry. Uwzględnia synchronizację, artefakty i kontrolę jakości sygnału.",
     "journal": "Journal of Neuroscience Methods",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T1: do weryfikacji",
+    "nextStep": "E0 badania: potwierdzić dostęp do surowego EEG Muse S Athena, jednostki, utratę pakietów, synchronizację i jitter.",
     "journalUrl": "https://shop.elsevier.com/journals/journal-of-neuroscience-methods/0165-0270",
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/journal-targets.md",
@@ -107,7 +111,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-R01",
@@ -118,8 +123,8 @@
     "description": "Systematyczny przegląd zakresowy czasowych miar odzyskiwania regulacji w cyfrowym zdrowiu psychicznym i treningu poznawczym. Opracowanie obejmuje taksonomię wskaźników wykraczających poza poprawność zadaniową i nasilenie objawów.",
     "journal": "Journal of Attention Disorders",
     "journalConfirmed": false,
-    "status": "Przegląd literatury w toku",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Przegląd literatury w toku · T02: w opracowaniu",
+    "nextStep": "Odzyskać brakujące abstrakty i metadane; niezależnie ponownie ocenić kwalifikację badań przerwania i regulacji.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/journal-targets.md",
@@ -129,7 +134,8 @@
     "researchStage": "REVIEW_IN_PROGRESS",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-R02",
@@ -140,8 +146,8 @@
     "description": "Systematyczny przegląd zakresowy mobilnego i niskokanałowego EEG w badaniach ADHD i neurorozwoju dzieci, ze szczególnym uwzględnieniem synchronizacji zdarzeń zadaniowych i kontroli artefaktów.",
     "journal": "Neuroscience & Biobehavioral Reviews",
     "journalConfirmed": false,
-    "status": "Przegląd literatury w toku",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Przegląd literatury w toku · T03: oczekuje na spełnienie warunków",
+    "nextStep": "Po spełnieniu warunków: Przeprowadzić reprodukowalne wyszukiwanie i niezależną kwalifikację źródeł; ekstrakcja liczby kanałów, referencji i artefaktów.",
     "journalUrl": "https://shop.elsevier.com/journals/neuroscience-and-biobehavioral-reviews/0149-7634",
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/journal-targets.md",
@@ -151,7 +157,8 @@
     "researchStage": "REVIEW_IN_PROGRESS",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-S02",
@@ -162,8 +169,8 @@
     "description": "Opracowanie reprodukowalnego schematu zdarzeń wyzwania, regulacji i odzyskiwania kontroli w grach adaptacyjnych. Manuskrypt obejmuje model telemetrii, walidację odtwarzania zdarzeń oraz zasady ochrony prywatności.",
     "journal": "Behavior Research Methods",
     "journalConfirmed": false,
-    "status": "Opracowanie metodologii",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Opracowanie metodologii · T04: w opracowaniu",
+    "nextStep": "Testować duplikaty, zmianę kolejności, utratę zdarzeń i błędne timestampy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/journal-targets.md",
@@ -173,7 +180,8 @@
     "researchStage": "METHODS_DRAFT",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P05",
@@ -185,7 +193,7 @@
     "journal": "Behavior Research Methods",
     "journalConfirmed": false,
     "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Zweryfikować dostęp, wersję i prawa do sprzętu oraz oprogramowania Leap Motion; ocenić jakość śledzenia.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/journal-targets.md",
@@ -210,7 +218,8 @@
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/ROADMAP.md"
   },
   {
     "id": "MSC-ATTACH-P01",
@@ -221,8 +230,8 @@
     "description": "Model teoretyczny przywiązania romantycznego dorosłych jako dynamicznego układu regulacji ze sprzężeniem zwrotnym, wykraczający poza statyczne wymiary lęku i unikania. Obejmuje operacjonalizację pomiaru oraz warunki falsyfikacji.",
     "journal": "Journal of Social and Personal Relationships",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T01: w opracowaniu",
+    "nextStep": "Audyt teorii i źródeł, matryca twierdzeń, porównanie konkurencyjnych modeli regulacji przywiązania. Zachować zamrożoną wersję zgłoszeniową; potwierdzić stan redakcyjny.",
     "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/journal-targets.md",
@@ -232,7 +241,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/ROADMAP.md"
   },
   {
     "id": "MSC-ATTACH-P02",
@@ -243,8 +253,8 @@
     "description": "Analiza identyfikowalności modeli dynamicznej regulacji relacyjnej, ze szczególnym uwzględnieniem równoważności obserwacyjnej odmiennych mechanizmów sterowania. Projekt obejmuje symulacje, analizę odporności i kryteria falsyfikacji.",
     "journal": "Psychological Methods",
     "journalConfirmed": false,
-    "status": "Opracowanie metodologii",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Opracowanie metodologii · T02: w opracowaniu",
+    "nextStep": "Implementować odzyskiwanie parametrów, misspecification, braki i niezależne holdouty z jawnymi seedami.",
     "journalUrl": "https://www.apa.org/pubs/journals/met/about",
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/journal-targets.md",
@@ -254,7 +264,8 @@
     "researchStage": "METHODS_DRAFT",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/ROADMAP.md"
   },
   {
     "id": "MSC-ATTACH-P03",
@@ -265,8 +276,8 @@
     "description": "Opracowanie narzędzia psychometrycznego do pomiaru aktywnej regulacji relacyjnej oraz ocena odrębności tego konstruktu. Manuskrypt przedstawia program walidacji i plan analiz, bez potwierdzonych wyników walidacyjnych.",
     "journal": "Behavior Research Methods",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany · T02: w opracowaniu",
+    "nextStep": "Symulować precyzję, zaplanować wywiady poznawcze, ocenę ekspercką i osobną decyzję GO/DEFER/STOP; rekrutacja dopiero po zgodach.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/journal-targets.md",
@@ -276,7 +287,8 @@
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/ROADMAP.md"
   },
   {
     "id": "MSC-ATTACH-P04",
@@ -287,8 +299,8 @@
     "description": "Prospektywne badanie podłużne związku między dyspozycją do regulacji relacyjnej a codziennym zachowaniem. Projekt ma połączyć pomiar konstruktu z obserwacją jego przejawów w czasie.",
     "journal": "Journal of Social and Personal Relationships",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany · T02: w opracowaniu",
+    "nextStep": "Porównać legalne zbiory wtórne; symulować braki i wrażliwość. Nowe ESM tylko po decyzji naukowej i zgodach.",
     "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/journal-targets.md",
@@ -298,7 +310,8 @@
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P01",
@@ -309,8 +322,8 @@
     "description": "Badanie niezależnego wpływu jakości dowodów i perswazyjności retorycznej modeli językowych na trafność osądu. Proponowany wskaźnik ocenia zgodność oceny informacji z siłą dowodu przy kontrolowanej perswazyjności.",
     "journal": "Computers in Human Behavior",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T02: do weryfikacji",
+    "nextStep": "Manipulować jakością dowodów i retoryką niezależnie; przygotować odpowiedzi o kontrolowanej poprawności.",
     "journalUrl": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/journal-targets.md",
@@ -320,7 +333,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P01/ROADMAP.md"
   },
   {
     "id": "MSC-EYE-P01",
@@ -331,8 +345,8 @@
     "description": "Walidacja punktowego pomiaru spojrzenia na urządzeniu z Androidem po indywidualnej kalibracji. Protokół rozróżnia błąd względem celu, dyspersję fiksacji, dostępność oszacowań i powtarzalność międzysesyjną. Geometrię zweryfikowano syntetycznie; badanie uczestników pozostaje planowane.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "journalConfirmed": false,
-    "status": "Planowany",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Planowany · T01: do weryfikacji",
+    "nextStep": "Zdefiniować błąd punktowy w pikselach i stopniach kąta oraz powtarzalność między sesjami; rozdzielić od klasyfikacji ROI P03.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/journal-targets.md",
@@ -342,7 +356,8 @@
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/ROADMAP.md"
   },
   {
     "id": "MSC-NDD-P01",
@@ -353,8 +368,8 @@
     "description": "Architektura kontekstowej fuzji multimodalnej w badaniach zaburzeń neurorozwojowych. Planowana walidacja ocenia poprawę trafności predykcji niezależnie kodowanego powrotu do zadania.",
     "journal": "Behavior Research Methods",
     "journalConfirmed": false,
-    "status": "Redakcja",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Redakcja · T01: do weryfikacji",
+    "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-NDD-P01.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/journal-targets.md",
@@ -364,7 +379,8 @@
     "researchStage": "REVISION",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/ROADMAP.md"
   },
   {
     "id": "MSC-NDD-P02",
@@ -375,8 +391,8 @@
     "description": "Kontekstowe modelowanie zachowania dzieci w środowisku Montessori. Proponowany główny wskaźnik to częstość powrotów do celu na godzinę obserwowanej aktywności.",
     "journal": "Current Psychology",
     "journalConfirmed": false,
-    "status": "Przygotowanie analiz",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Przygotowanie analiz · T01: do weryfikacji",
+    "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-NDD-P02.",
     "journalUrl": "https://link.springer.com/journal/12144/aims-and-scope",
     "ministerialPoints": 70,
     "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/journal-targets.md",
@@ -386,7 +402,8 @@
     "researchStage": "PREANALYSIS",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P01",
@@ -397,8 +414,8 @@
     "description": "Artykuł koncepcyjny porównujący mechanizmy zasługiwania na cierpienie i narzucania kosztów innym. Taksonomia uwzględnia role społeczne, sprawiedliwość alternatyw i rozróżnienie osądu, intencji oraz wyboru. Nie przedstawia nowych danych uczestników ani dowodów przyczynowych.",
     "journal": "New Ideas in Psychology",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T01: w opracowaniu",
+    "nextStep": "Zdefiniować zasługiwanie na cierpienie, narzucanie wyrzeczeń i konkurencyjne mechanizmy; zbudować mapę twierdzeń teoretycznych.",
     "journalUrl": "https://shop.elsevier.com/journals/new-ideas-in-psychology/0732-118X",
     "ministerialPoints": 70,
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/journal-targets.md",
@@ -408,7 +425,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P02",
@@ -419,8 +437,8 @@
     "description": "Porównanie modeli możliwego do uniknięcia kosztu osobistego: przewidywanej straty, unikania niepewności, wartościowania wysiłku i moralizowanej samokary. Dostępne są towarzyszące symulacje eksploracyjne, lecz manuskrypt nie raportuje ich wyników liczbowych ani danych uczestników.",
     "journal": "Journal of Mathematical Psychology",
     "journalConfirmed": false,
-    "status": "Wyłącznie wyniki syntetyczne",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Wyłącznie wyniki syntetyczne · T01: w opracowaniu",
+    "nextStep": "Zdefiniować lęk przed szczęściem, przyszłością i unikanie kosztu; rozdzielić konstrukty i audytować odrębność od P07.",
     "journalUrl": "https://shop.elsevier.com/journals/journal-of-mathematical-psychology/0022-2496",
     "ministerialPoints": 100,
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/journal-targets.md",
@@ -430,7 +448,8 @@
     "researchStage": "SYNTHETIC_ONLY",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P03",
@@ -441,8 +460,8 @@
     "description": "Synteza koncepcyjna religijności, przekonań moralnych, współczucia i przypisywania odpowiedzialności za karanie. Opracowano protokół przeglądu zakresowego i wstępną taksonomię; selekcja publikacji i ekstrakcja danych pozostają do wykonania.",
     "journal": "Psychology of Religion and Spirituality",
     "journalConfirmed": false,
-    "status": "W realizacji",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "W realizacji · T01: w opracowaniu",
+    "nextStep": "Rozdzielić religijność, normy moralne, karanie i współczucie; ustalić konkurencyjne wyjaśnienia bez stereotypizacji.",
     "journalUrl": "https://www.apa.org/pubs/journals/rel",
     "ministerialPoints": 200,
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/journal-targets.md",
@@ -452,7 +471,8 @@
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P06",
@@ -463,8 +483,8 @@
     "description": "Modelowanie agentowe warunków powstawania karania, niesprawiedliwego przenoszenia kosztów, reparacji i pomocy. Istnieje eksploracyjny prototyp sieciowy; zaplanowano analizy wrażliwości i równoważności obserwacyjnej. Manuskrypt nie raportuje wyników liczbowych ani danych ludzkich.",
     "journal": "Journal of Artificial Societies and Social Simulation",
     "journalConfirmed": false,
-    "status": "Wyłącznie wyniki syntetyczne",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "status": "Wyłącznie wyniki syntetyczne · T01: w opracowaniu",
+    "nextStep": "Zdefiniować reguły agentów, topologię sieci i mechanizmy karania oraz współczucia.",
     "journalUrl": "https://www.jasss.org/",
     "ministerialPoints": 70,
     "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/journal-targets.md",
@@ -475,7 +495,8 @@
     "researchStage": "SYNTHETIC_ONLY",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P01",
@@ -487,7 +508,7 @@
     "journal": "Biomedical Signal Processing and Control",
     "journalConfirmed": false,
     "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
-    "nextStep": "Wybrać dwa kompatybilne publiczne zbiory EEG i ustalić protokół transferu między montażami.",
+    "nextStep": "Zweryfikować licencje i dostęp do danych EEG, montaż elektrod i definicje stanów afektywnych.",
     "journalUrl": "https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control",
     "ministerialPoints": 140,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
@@ -509,7 +530,8 @@
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P01/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P02",
@@ -521,7 +543,7 @@
     "journal": "Information Fusion",
     "journalConfirmed": false,
     "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
-    "nextStep": "Wybrać licencjonowany zbiór multimodalny i zaplanować scenariusze brakujących modalności.",
+    "nextStep": "Zweryfikować dostęp do sparowanych danych EEG i wideo oraz zasady ich użycia.",
     "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
     "ministerialPoints": 200,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
@@ -543,7 +565,8 @@
       "ministerialPoints": 200,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P02/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P03",
@@ -555,7 +578,7 @@
     "journal": "IEEE Transactions on Affective Computing",
     "journalConfirmed": false,
     "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
-    "nextStep": "Przygotować harmonogram powtarzanych sesji i procedurę oceny dryfu sygnału.",
+    "nextStep": "Doprecyzować protokół powtarzanych sesji n-back lub Stroopa i warunki jego zatwierdzenia.",
     "journalUrl": "https://www.computer.org/csdl/journal/ta",
     "ministerialPoints": 140,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
@@ -577,7 +600,8 @@
       "ministerialPoints": 140,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P03/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P04",
@@ -589,7 +613,7 @@
     "journal": "Pattern Recognition Letters",
     "journalConfirmed": false,
     "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
-    "nextStep": "Zamrozić scenariusz testowy przetwarzania na urządzeniu bez retencji nagrań.",
+    "nextStep": "Sprawdzić dostęp do danych wideo i wymagania prywatności dla lokalnego przetwarzania twarzy.",
     "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
     "ministerialPoints": 100,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
@@ -611,7 +635,8 @@
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P04/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P06",
@@ -623,7 +648,7 @@
     "journal": "Entertainment Computing",
     "journalConfirmed": false,
     "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
-    "nextStep": "Przygotować eksperyment N-of-1 z porównaniem zasad adaptacji trudności.",
+    "nextStep": "Przygotować bazowy wariant gry i zdefiniować metryki wykonania przed adaptacją.",
     "journalUrl": "https://www.sciencedirect.com/journal/entertainment-computing",
     "ministerialPoints": null,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
@@ -645,7 +670,8 @@
       "ministerialPoints": null,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P06/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P08",
@@ -657,7 +683,7 @@
     "journal": "IEEE Access",
     "journalConfirmed": false,
     "status": "Plan badań; walidacja i wyniki wymagają uzupełnienia",
-    "nextStep": "Ustalić identyczne obciążenia testowe CPU/GPU i metryki awarii.",
+    "nextStep": "Przygotować deterministyczny replay oraz pomiar czasu monotonicznego i wydajności.",
     "journalUrl": "https://ieeeaccess.ieee.org/",
     "ministerialPoints": 100,
     "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
@@ -679,7 +705,8 @@
       "ministerialPoints": 100,
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P08/ROADMAP.md"
   },
   {
     "id": "MSC-AFFECT-P07",
@@ -691,7 +718,7 @@
     "journal": "Robotics and Autonomous Systems",
     "journalConfirmed": false,
     "status": "Planowany artykuł",
-    "nextStep": "Zweryfikować aktualny etap i kolejny kamień milowy.",
+    "nextStep": "Zdefiniować scenę symulacyjną i niezależne warunki bezpieczeństwa dla teleoperacji.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": 140,
     "journalEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/journal-targets.md",
@@ -715,7 +742,8 @@
     "pointsStatus": "historical_2024",
     "researchStage": "PLANNED",
     "stageEvidence": "arc-robo/config/manuscript-owners.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/ROADMAP.md"
   },
   {
     "id": "MSC-HRI-P01",
@@ -1394,171 +1422,180 @@
     "project": "arc-music",
     "projectUrl": null,
     "title": "Model teoretyczny AIM-ER",
-    "progress": 20,
+    "progress": 85,
     "description": "Model psychologicznych funkcji tworzenia muzyki z generatywną AI, ze szczególnym uwzględnieniem regulacji emocji.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Manuskrypt teoretyczny; oczekuje niezależnego odbioru",
+    "nextStep": "Skompilować aktualną wersję, sprawdzić objętość i przeprowadzić niezależny odbiór naukowy.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P02",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Wywiady i analiza tematyczna",
-    "progress": 20,
+    "progress": 55,
     "description": "Badanie jakościowe doświadczeń osób tworzących muzykę z AI i ich osobistych interpretacji.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Uzgodnić metodologicznie scenariusz wywiadów, przygotować dokumentację do pilotażu i wymaganych zgód.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P03",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Ankieta epizodyczna",
-    "progress": 20,
+    "progress": 45,
     "description": "Badanie funkcji psychologicznych poszczególnych epizodów tworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Uzasadnić populację ankiety i porównywalność narzędzi; uwzględnić wnioski z P02.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P04",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Ekspresja i aleksytymia",
-    "progress": 20,
+    "progress": 40,
     "description": "Badanie związku ekspresji emocjonalnej i aleksytymii z tworzeniem muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Zweryfikować operacjonalizację aleksytymii, plan pilotażu, braki danych i prawa do narzędzia.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P05",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Walidacja AI-MRFS",
-    "progress": 20,
+    "progress": 35,
     "description": "Opracowanie i walidacja narzędzia pomiarowego AI-MRFS dotyczącego funkcji psychologicznych tworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Dopracować osobny protokół psychometryczny, hipotezy trafności i liczebność próby.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P06",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Dzienniczek unikania i interferencji",
-    "progress": 20,
+    "progress": 40,
     "description": "Badanie unikania i interferencji z codziennym funkcjonowaniem w kontekście tworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Zweryfikować konstrukty, okresy pomiaru i model wewnątrzosobniczy dzienniczka.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P07",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Dynamika afektu (EMA)",
-    "progress": 20,
+    "progress": 45,
     "description": "Badanie dynamiki stanów afektywnych związanych z tworzeniem muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Potwierdzić kalibrację modeli EMA i założenia liczebności oraz braków danych.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P08",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Sprawstwo i własność psychologiczna",
-    "progress": 20,
+    "progress": 35,
     "description": "Badanie poczucia sprawstwa i własności psychologicznej w procesie współtworzenia muzyki z AI.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Rozdzielić sprawstwo od manipulacji i przygotować pilotaż trafności pomiaru.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-MUS-P09",
     "project": "arc-music",
     "projectUrl": null,
     "title": "Rozumienie doświadczeń autobiograficznych",
-    "progress": 20,
+    "progress": 35,
     "description": "Badanie roli tworzenia muzyki z AI w rozumieniu osobistych doświadczeń autobiograficznych.",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
-    "status": "Przygotowanie protokołu",
-    "nextStep": "Dopracowanie planu badawczego.",
+    "status": "Protokół badawczy w przygotowaniu",
+    "nextStep": "Doprecyzować plan badania doświadczeń autobiograficznych po przeglądzie wniosków z wcześniejszych prac.",
     "journalUrl": null,
     "ministerialPoints": null,
     "publicListingReviewRequired": false,
     "pointsStatus": "venue_not_publicly_confirmed",
     "researchStage": "protocol_preparation",
     "stageEvidence": "Program-level status; individual stage not yet verified",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek zespołu z planu AIM-ER, 2026-12-05; wymaga aktualizacji",
+    "nextStepEvidence": "arc-music/issues/37 (stan 2026-12-05)"
   },
   {
     "id": "MSC-DERA-P01",
@@ -1569,8 +1606,8 @@
     "description": "Planowana walidacja psychometryczna kwestionariusza afektywnej interakcji człowiek–robot, obejmująca strukturę czynnikową, rzetelność i trafność.",
     "journal": "Behavior Research Methods",
     "journalConfirmed": false,
-    "status": "Koncepcja; wymagane dane walidacyjne",
-    "nextStep": "Przygotować protokół badania pilotażowego i plan analizy psychometrycznej przed rekrutacją.",
+    "status": "Koncepcja; wymagane dane walidacyjne · T01: do weryfikacji",
+    "nextStep": "Odczytać protocol.md, zweryfikować prawa i proweniencję roboczej v3.0-PL oraz odrębność od HRI-P08.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
@@ -1595,7 +1632,8 @@
     "researchStage": "CANDIDATE_VALIDATION_DATA_REQUIRED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-DERA-P01/ROADMAP.md"
   },
   {
     "id": "MSC-RGBT-P07",
@@ -1676,14 +1714,15 @@
     "title": "Paradoks nadmiarowej śrubki",
     "description": "Badanie obliczeniowe wartości niezależnej kontroli operacji montażowej przy niejednoznacznym bilansie części.",
     "progress": 65,
-    "status": "Manuskrypt roboczy; badanie obliczeniowe wykonane",
+    "status": "Manuskrypt roboczy; badanie obliczeniowe wykonane · T08: do weryfikacji",
     "researchStage": "DRAFT",
     "stageEvidence": "arc-robo/manuscripts/MSC-HUM-P01/README.md",
-    "nextStep": "Zweryfikować źródła, PDF v1.4.1 i przeprowadzić niezależny odbiór naukowy.",
+    "nextStep": "Manuskrypt z wynikami i kontrola PDF.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P01/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P02",
@@ -1691,7 +1730,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Podłużny transfer samodzielnego osądu u dorosłych po korzystaniu z AI",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P02/README.md",
@@ -1699,8 +1738,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie podłużne transferu samodzielnego osądu po korzystaniu z AI u dorosłych.",
-    "nextStep": "Doprecyzować pomiar transferu i protokół badania podłużnego.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Zdefiniować transfer samodzielnego osądu do zadań bez AI i horyzont odroczony.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P02/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P03",
@@ -1708,7 +1748,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Językowa dyfuzja norm w sieciach społecznych z AI",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P03/README.md",
@@ -1716,8 +1756,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Modelowanie językowej dyfuzji norm w sieciach społecznych z udziałem AI.",
-    "nextStep": "Zweryfikować model dyfuzji i zaplanować niezależną walidację zachowań ludzi.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Zbudować symulację sieci z kontrolowanym wpływem i wspólną ekspozycją; porównać modele zerowe.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P03/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P04",
@@ -1725,7 +1766,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Ramowanie porad LLM i brakujący kontekst a rozpoznanie nieuprawnionych założeń",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T03: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P04/README.md",
@@ -1733,8 +1774,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie wpływu ramowania porad LLM i brakującego kontekstu na wykrywanie nieuprawnionych założeń.",
-    "nextStep": "Przeprowadzić pilotaż i walidację manipulacji przed prerejestracją.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Przygotować sparowane porady, niezależny klucz założeń i ocenę zgodności koderów.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P04/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P05",
@@ -1742,7 +1784,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Rozwojowa mapa zaufania i samodzielnego myślenia wobec AI",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P05/README.md",
@@ -1750,8 +1792,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Projekt rozwojowego porównania zaufania do AI i samodzielnego myślenia.",
-    "nextStep": "Doprecyzować protokół porównań rozwojowych.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Zoperacjonalizować zaufanie i samodzielność poznawczą w grupach rozwojowych.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P05/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P06",
@@ -1759,7 +1802,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Krótka edukacja o AI a niezależność poznawcza",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P06/README.md",
@@ -1767,8 +1810,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie interwencyjne wpływu krótkiej edukacji o AI na niezależny osąd.",
-    "nextStep": "Przygotować interwencję i pomiar transferu samodzielnego osądu.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Zdefiniować krótką interwencję edukacyjną o AI, aktywną kontrolę i niezależny test.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P06/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P07",
@@ -1776,7 +1820,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Pewny ton pierwszej odpowiedzi LLM a bezkrytyczne przyjmowanie rekomendacji",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P07/README.md",
@@ -1784,8 +1828,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Eksperyment 2 × 2 rozdzielający ton pewności i poprawność porady LLM w ocenie polegania na AI.",
-    "nextStep": "Przeprowadzić pilotaż i prerejestrację projektu z estymandem różnicy ryzyka.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Przygotować sparowane odpowiedzi i niezależnie zweryfikować manipulację tonu oraz równoważność treści.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P07/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P08",
@@ -1793,7 +1838,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Naturalne prompty uczniów a ujawnianie założeń i jakość własnego uzasadnienia",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T02: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P08/README.md",
@@ -1801,8 +1846,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie naturalnych promptów uczniów, ujawniania założeń i jakości samodzielnych uzasadnień.",
-    "nextStep": "Przygotować niezależne kodowanie promptów i uzasadnień oraz kontrolę etyczną.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Opracować rubrykę kodowania naturalnych promptów i uzasadnień; niezależni koderzy, test zgodności i anonimizacja.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P08/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P09",
@@ -1810,7 +1856,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Porady AI, odpowiedzialność i relacje rówieśnicze",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T02: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P09/README.md",
@@ -1818,8 +1864,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie źródła porad AI, przypisywania odpowiedzialności i następstw dla relacji rówieśniczych.",
-    "nextStep": "Rozdzielić eksperymentalnie źródło rady i przypisanie odpowiedzialności.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Przygotować równoważne winiety, klucz kodowania i pilotaż zrozumiałości; zapewnić ochronę małoletnich.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P09/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P10",
@@ -1827,7 +1874,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Etap edukacji a odroczony transfer samodzielnego osądu u uczniów korzystających z AI",
     "progress": 20,
-    "status": "Projekt prospektywny",
+    "status": "Projekt prospektywny · T03: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P10/README.md",
@@ -1835,8 +1882,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie odroczonego transferu samodzielnego osądu bez AI w zależności od etapu edukacji.",
-    "nextStep": "Zweryfikować porównywalność skal i zaplanować odroczony pomiar oraz analizę hierarchiczną.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Opracować podłużny protokół z pomiarem wyjściowym, odroczonym i odrębnymi zgodami dla małoletnich.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P10/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P04",
@@ -1844,7 +1892,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Korekta faktów a normy moralne: warunkowa metaanaliza",
     "progress": 20,
-    "status": "Protokół syntezy jakościowej; metaanaliza warunkowa",
+    "status": "Protokół syntezy jakościowej; metaanaliza warunkowa · T01: w opracowaniu",
     "researchStage": "CONDITIONAL",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P04/README.md",
@@ -1852,8 +1900,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Synteza badań nad różnicami między aktualizacją przekonań faktualnych, normami moralnymi i zmianą zachowania po korekcie informacji. Metaanaliza zależy od porównywalności efektów.",
-    "nextStep": "Przeprowadzić niezależną selekcję badań, ocenę ryzyka błędu i audyt porównywalności efektów.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Przeprowadzić scoping i ocenić odrębność od P08; zdefiniować aktualizację faktów i norm oraz porównywalny kontrast.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P04/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P05",
@@ -1861,7 +1910,7 @@
     "projectUrl": "https://github.com/MatPomGit/arc-neuro",
     "title": "Neuronaukowe wyjaśnianie krzywdy i granice wnioskowania odwrotnego",
     "progress": 20,
-    "status": "Szkic syntezy krytycznej",
+    "status": "Szkic syntezy krytycznej · T01: w opracowaniu",
     "researchStage": "PLAN",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P05/README.md",
@@ -1869,8 +1918,9 @@
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Krytyczna synteza neuronaukowa rozróżniająca lęk antycypacyjny, ocenę moralną, decyzje o karaniu i znaczenie religijne, z kontrolą wnioskowania odwrotnego.",
-    "nextStep": "Uzupełnić macierz dowodów zadanie–kontrast–konstrukt i przeprowadzić audyt wnioskowania odwrotnego.",
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "nextStep": "Zdefiniować zakres neuronaukowych twierdzeń o krzywdzie oraz warunki uzasadnionego wnioskowania odwrotnego.",
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P05/ROADMAP.md"
   },
   {
     "id": "MSC-HRI-P05",
@@ -1911,15 +1961,16 @@
     "title": "Indywidualny dobór strategii regulacji i skuteczność w kontekście",
     "progress": 10,
     "description": "Analiza syntetyczna heterogeniczności skuteczności strategii regulacji; 700 replikacji podstawowych. Przedziały indywidualne wymagają dalszej kalibracji.",
-    "nextStep": "Zakwalifikować nowy wynik złożony i ponownie ocenić kalibrację w symulacji.",
-    "status": "Analizy syntetyczne; koncepcja odroczona",
+    "nextStep": "Po spełnieniu warunków: Redakcja i audyt manuskryptu.",
+    "status": "Analizy syntetyczne; koncepcja odroczona · T06: oczekuje na spełnienie warunków",
     "researchStage": "DEFER",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/MSC-ADHD-P07/results/T05_REVIEW.md",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P07/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P10",
@@ -1928,15 +1979,16 @@
     "title": "Wnioskowanie o czasie recovery przy cenzorowaniu i niepełnej obserwacji",
     "progress": 10,
     "description": "Porównanie estymatorów skumulowanej częstości powrotu do celu przy zdarzeniach konkurencyjnych, cenzorowaniu i lukach obserwacji.",
-    "nextStep": "Dokończyć walidację syntetyczną obciążenia i pokrycia przedziałów (T04).",
-    "status": "Implementacja estymatorów; walidacja syntetyczna",
+    "nextStep": "Porównać obciążenie i pokrycie przedziałów względem znanej prawdy; ustalić scenariusze nieidentyfikowalne.",
+    "status": "Implementacja estymatorów; walidacja syntetyczna · T04: do weryfikacji",
     "researchStage": "DEFER",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/MSC-ADHD-P10/ROADMAP.md",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P10/ROADMAP.md"
   },
   {
     "id": "MSC-NDD-P05",
@@ -1962,15 +2014,16 @@
     "title": "Eksperymentalne odróżnianie motywów ponoszenia osobistego kosztu",
     "progress": 20,
     "description": "Prospektywny eksperyment różnicujący motywy ponoszenia osobistego kosztu. Opracowano projekt prerejestracji i symulację mocy obejmującą 9000 replikacji; bez danych uczestników.",
-    "nextStep": "Zweryfikować wykonalność, założenia modelu i uzyskać decyzję etyczną przed zamrożeniem protokołu.",
-    "status": "Projekt prospektywny; symulacja mocy wykonana",
+    "nextStep": "Zachować schemat 24 decyzji 2×2×2 i główną interakcję koszt × obserwowalność w warunkowych log-szansach uśrednioną po korzyści; sprawdzić odrębność od P02.",
+    "status": "Projekt prospektywny; symulacja mocy wykonana · T01: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P07/README.md",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18"
+    "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P07/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P06",
@@ -1980,14 +2033,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T2: do weryfikacji",
     "researchStage": "NEW_UNVERIFIED_IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Populacje, bank, niezależny klucz i trafność treściowa. Procedura; panel.py, testy; panel otwarty.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P06/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P08",
@@ -1997,14 +2051,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T04: oczekuje na spełnienie warunków",
     "researchStage": "NEW_CROSS_PROGRAM_IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Przeprowadzić pilotaż kontrbalansowania i weryfikację bezpieczeństwa po wymaganych zgodach.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P08/ROADMAP.md"
   },
   {
     "id": "MSC-AD-P01",
@@ -2018,10 +2073,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Czy spersonalizowane wskazówki kontekstowe poprawiają realizację odroczonych intencji względem neutralnych przypomnień i wspomagają odtwarzanie kontekstu zdarzeń? Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AD-P01/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P06",
@@ -2031,14 +2087,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T1: do weryfikacji",
     "researchStage": "DEFER",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać DEFER do oceny odrębności wobec P02/P05 oraz wykonalności synchronizacji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P06/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P08",
@@ -2048,14 +2105,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T03: w opracowaniu",
     "researchStage": "DEFER",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przygotować równoważne zadania i symulację retencji, utraty obserwacji oraz efektów praktyki.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P08/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P09",
@@ -2065,14 +2123,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T05: oczekuje na spełnienie warunków",
     "researchStage": "DEFER",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Ocenić zgodność i granice generalizacji, nie utożsamiać korelacji ze zgodnością.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P09/ROADMAP.md"
   },
   {
     "id": "MSC-ANX-P01",
@@ -2082,14 +2141,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: w opracowaniu",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować prawa do narzędzi, jakość zadań i symulację precyzji modelu ze współzmiennymi.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ANX-P01/ROADMAP.md"
   },
   {
     "id": "MSC-APH-P02",
@@ -2103,10 +2163,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Czy adaptacyjny dobór hierarchii wskazówek semantycznych i fonologicznych poprawia odroczone nazywanie względem stałej hierarchii wskazówek? Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-APH-P02/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P16",
@@ -2116,14 +2177,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T05: w opracowaniu",
     "researchStage": "IDEA_UNREVIEWED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozdzielić korzyść natychmiastową od kosztu późniejszego, z analizą niepewności.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AR-P16/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P24",
@@ -2133,14 +2195,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA_UNREVIEWED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zdefiniować korzystanie z agenta jako regulatora oraz niezależne strategie samoregulacji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AR-P24/ROADMAP.md"
   },
   {
     "id": "MSC-ATTACH-P05",
@@ -2150,14 +2213,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Zbudować symulator MCAR/MAR/MNAR oraz czasu ciągłego; porównać metody na znanej prawdzie.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P05/ROADMAP.md"
   },
   {
     "id": "MSC-ATTACH-P06",
@@ -2167,14 +2231,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać modele jednowymiarowy i dwuwymiarowy, symulować identyfikowalność i niezmienniczość.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P06/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P11",
@@ -2184,14 +2249,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: w opracowaniu",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zbudować wersjonowany zbiór z niezależnym kluczem dowodów, prawami do danych i rubryką oceny.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P11/ROADMAP.md"
   },
   {
     "id": "MSC-CR-P12",
@@ -2201,14 +2267,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Odczytać novelty.md i protocol.md; utrzymać IDEA_REVIEW, zweryfikować odrębność wobec P01/P06 i uzyskać GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P12/ROADMAP.md"
   },
   {
     "id": "MSC-EEG-P01",
@@ -2218,14 +2285,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "PROPOSED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość publikacji metod oprogramowania i istniejące dowody zgodności PSD/mocy alfa ze SciPy w 18 syntetycznych przypadkach.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EEG-P01/ROADMAP.md"
   },
   {
     "id": "MSC-EEG-P02",
@@ -2235,14 +2303,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "PROPOSED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zdefiniować pełną sesję techniczną, mianownik rozpoczętych prób, konfigurację i backend; odróżnić kwalifikację urządzenia od poprawności oprogramowania P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EEG-P02/ROADMAP.md"
   },
   {
     "id": "MSC-EYE-P02",
@@ -2252,14 +2321,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać HOLD do audytu odrębności od P01; zdefiniować jakość gaze, akceptowalny błąd i pokrycie.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P02/ROADMAP.md"
   },
   {
     "id": "MSC-EYE-P03",
@@ -2269,14 +2339,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA_DEFINED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zdefiniować ROI w mobilnej grze 2D i niezależną referencję zdarzeń; zachować F1/zgodność oraz błędne przełączenia jako wyniki funkcjonalne, odrębne od P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P03/ROADMAP.md"
   },
   {
     "id": "MSC-EYE-P04",
@@ -2286,14 +2357,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA_DEFINED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zdefiniować korzyść podpowiedzi i koszt błędnej interwencji; sprawdzić odrębność od EYE-P03 i AFFECT-P06.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P04/ROADMAP.md"
   },
   {
     "id": "MSC-FAT-P01",
@@ -2303,14 +2375,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować prospekt main.tex, operacjonalizację zmęczenia i czasową dynamikę uwagi oraz kontroli wykonawczej.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-FAT-P01/ROADMAP.md"
   },
   {
     "id": "MSC-INTERO-P01",
@@ -2320,14 +2393,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-INTERO-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-INTERO-P01/ROADMAP.md"
   },
   {
     "id": "MSC-IRT-P03",
@@ -2341,10 +2415,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać literaturę o estymacji cech latentnych z uwzględnieniem niepewności sensorów i ocenić wykonalność.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-IRT-P03/ROADMAP.md"
   },
   {
     "id": "MSC-IRT-P04",
@@ -2358,10 +2433,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać modele dynamiczne i modele odpowiedzi na pozycje oraz ocenić wykonalność.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-IRT-P04/ROADMAP.md"
   },
   {
     "id": "MSC-IRT-P06",
@@ -2375,10 +2451,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać literaturę o kalibracji pomiaru między interfejsami i ocenić wykonalność badania XR.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-IRT-P06/ROADMAP.md"
   },
   {
     "id": "MSC-IRT-P08",
@@ -2392,10 +2469,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać metody adaptacyjnego testowania uwzględniające niepewność i stan poznawczy oraz ocenić wykonalność.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-IRT-P08/ROADMAP.md"
   },
   {
     "id": "MSC-MGR-P01",
@@ -2405,14 +2483,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T01: do weryfikacji",
     "researchStage": "CANDIDATE_THESIS_DATA_REQUIRED",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-MGR-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-MGR-P01/ROADMAP.md"
   },
   {
     "id": "MSC-NDD-P03",
@@ -2422,14 +2501,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-NDD-P03.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P03/ROADMAP.md"
   },
   {
     "id": "MSC-NDD-P04",
@@ -2439,14 +2519,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-NDD-P04.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P04/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P08",
@@ -2456,14 +2537,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: w opracowaniu",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać IDEA_REVIEW, wykazać odrębność od syntezy P04 i zdefiniować osobne miary aktualizacji faktów i norm.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P08/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P09",
@@ -2473,14 +2555,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: w opracowaniu",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać IDEA_REVIEW, wykazać odrębność od P06; zdefiniować odpowiedzialność sprawcy, koszt i polityki decyzji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P09/ROADMAP.md"
   },
   {
     "id": "MSC-PAIN-P10",
@@ -2490,14 +2573,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: w opracowaniu",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać IDEA_REVIEW; rozdzielić otwarty benchmark audytu od syntezy P05 i ustalić kryteria błędów.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P10/ROADMAP.md"
   },
   {
     "id": "MSC-SAPIENS-P01",
@@ -2507,14 +2591,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 5,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "ARCHIVED_REPOSITORY",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować proweniencję i kompletność zachowanego manuskryptu, odróżnić archiwalny stan repozytorium od ukończenia badania.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P01/ROADMAP.md"
   },
   {
     "id": "MSC-SAPIENS-P02",
@@ -2524,14 +2609,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać HOLD, zdefiniować postrzeganą sprawczość i odrębność wobec antropomorfizacji, zaufania i DERA-HRI.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P02/ROADMAP.md"
   },
   {
     "id": "MSC-SAPIENS-P03",
@@ -2541,14 +2627,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać HOLD; zdefiniować odbiór nagrań humanoida, odrębność od bezpośredniej interakcji P01 i ewentualne prawa do bodźców.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P03/ROADMAP.md"
   },
   {
     "id": "MSC-STROKE-P02",
@@ -2562,10 +2649,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Czy wskazówki dostosowane do rozkładu spojrzenia poprawiają eksplorację przestrzeni względem wskazówek stałych u osób z zaniedbywaniem stronnym po udarze? Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-STROKE-P02/ROADMAP.md"
   },
   {
     "id": "MSC-SYNC-P04",
@@ -2575,14 +2663,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 5,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T02: oczekuje na spełnienie warunków",
     "researchStage": "STOP_STANDALONE",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Wyłącznie po odrębnej decyzji o wznowieniu zdefiniować niezależną referencję zegarową i testy dryfu, utraty pakietów oraz offsetu.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SYNC-P04/ROADMAP.md"
   },
   {
     "id": "MSC-TRUST-P01",
@@ -2592,14 +2681,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T02: do weryfikacji",
     "researchStage": "NEW_CROSS_DOMAIN_IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zaproponować niezależną miarę adekwatnego polegania na poprawnych i błędnych wskazówkach; wyrównać treść i zadanie 2D/XR/symulowany humanoid.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-TRUST-P01/ROADMAP.md"
   },
   {
     "id": "MSC-ZAH-P02",
@@ -2609,14 +2699,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać HOLD; zdefiniować siatkę realizmu wyglądu × płynność ruchu i powierzchnię niesamowitości jako wynik główny.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P02/ROADMAP.md"
   },
   {
     "id": "MSC-ZAH-P03",
@@ -2626,14 +2717,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać HOLD; zdefiniować manipulację oczekiwaniem przy identycznym bodźcu końcowym i kierunek niedopasowania wyglądu i ruchu.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P03/ROADMAP.md"
   },
   {
     "id": "MSC-ZAH-P04",
@@ -2643,14 +2735,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Utrzymać HOLD; ustalić prawa i zgody na retargeting rzeczywistych sekwencji, kontekst interakcji i zróżnicowanie indywidualne osób źródłowych.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P04/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P01",
@@ -2660,14 +2753,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 20,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P01/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać statyczny HUD z prostą jawną regułą zagęszczania; fuzja multimodalna jest odłożonym rozszerzeniem.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P01/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P02",
@@ -2677,14 +2771,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 20,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P02/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozdzielić frustrację od dekoncentracji; ustalić niezależne etykiety i porównać modele z telemetrią zadania.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P02/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P03",
@@ -2694,14 +2789,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 20,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P03/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać renderowanie referencyjne z jednym kontrolowanym poziomem opóźnienia; główny wynik: zmiana podskali okulomotorycznej SSQ. Pełny układ okluzja × opóźnienie pozostaje rozszerzeniem.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P03/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P04",
@@ -2711,14 +2807,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 20,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P04/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać ten sam VLM 2D z VLM wzbogaconym o jawną geometrię 3D; proponowany główny wynik: odsetek poprawnie wskazanych obiektów. Kotwiczenie i abstencja pozostają rozszerzeniem.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P04/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P05",
@@ -2728,14 +2825,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 20,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P05/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać wykrywanie kroków bez pamięci z prostą sekwencją stanów; główny wynik: czułość pominięć przy ustalonym limicie fałszywych alarmów.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P05/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P06",
@@ -2745,14 +2843,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 20,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T01: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P06/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P06, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P06/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P07",
@@ -2762,14 +2861,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AAL-P07/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AAL-P07, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AAL-P07/ROADMAP.md"
   },
   {
     "id": "MSC-ADHD-P04",
@@ -2779,14 +2879,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 30,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Planowany manuskrypt",
+    "status": "Planowany manuskrypt · T01: do weryfikacji",
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-xr/manuscripts/MSC-ADHD-P04/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-ADHD-P04, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-ADHD-P04/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P07",
@@ -2796,14 +2897,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P07/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać historię telemetrii z regułą reaktywną: horyzont 2 s, budżet 2 alarmów fałszywych/h na walidacji; użyteczne wyprzedzenie ze zerem dla niewykrytych.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P07/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P08",
@@ -2813,14 +2915,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P08/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać adaptację wyzwania z polityką stałą i ocenić transfer na odrębnych zadaniach bez adaptacji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P08/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P09",
@@ -2830,14 +2933,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P09/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P09, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P09/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P10",
@@ -2847,14 +2951,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P10/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać adaptacyjne i stałe uczenie przy równym czasie ekspozycji; ustalić odroczony test retencji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P10/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P11",
@@ -2864,14 +2969,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P11/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać informację zwrotną o obciążeniu z kontrolą; mierzyć kalibrację osądu i zachowanie zadaniowe.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P11/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P12",
@@ -2881,14 +2987,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P12/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Porównać jawnie niepewną informację zwrotną z neutralnym HUD; wynik główny: zgodność wcześniejszego i późniejszego samoopisu.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P12/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P13",
@@ -2898,14 +3005,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P13/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Porównać adaptacyjne i nieadaptacyjne doświadczenie artystyczne przy równoważnych bodźcach; określić bezpieczeństwo i zadaniową ocenę sprawczości.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P13/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P14",
@@ -2915,14 +3023,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P14/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać komunikację dostosowaną do pobudzenia z ustaloną; kontrolować treść i ocenić akceptację oraz błędy adaptacji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P14/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P15",
@@ -2932,14 +3041,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P15/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P15, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P15/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P17",
@@ -2949,14 +3059,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P17/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Porównać selekcję według rankingu niepewności z losową abstencją przy 80% pokrycia; kalibracja pomocniczo.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P17/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P18",
@@ -2966,14 +3077,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P18/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P18, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P18/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P21",
@@ -2983,14 +3095,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P21/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P21, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P21/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P22",
@@ -3000,14 +3113,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P22/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozdzielić personalizację uczestników od wspólnej polityki; analizować wyniki z uwzględnieniem zależności w parach.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P22/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P23",
@@ -3017,14 +3131,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P23/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Manipulować wyzwaniem przy kontrolowanym poziomie umiejętności; mierzyć dynamikę flow z powtarzanych pomiarów.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P23/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P25",
@@ -3034,14 +3149,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P25/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Porównać abstencję zależną od niepewności ze stałą regułą reaktywną przy identycznej dostępności pomocy; kontrola statyczna jedynie opisowa.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P25/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P26",
@@ -3051,14 +3167,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P26/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P26, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P26/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P27",
@@ -3068,14 +3185,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P27/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P27, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P27/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P28",
@@ -3085,14 +3203,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P28/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P28, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P28/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P29",
@@ -3102,14 +3221,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja badawcza",
+    "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AR-P29/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P29, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P29/ROADMAP.md"
   },
   {
     "id": "MSC-ZAH-P01",
@@ -3119,14 +3239,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-ZAH-P01/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość i wykonalność MSC-ZAH-P01, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-ZAH-P01/ROADMAP.md"
   },
   {
     "id": "MSC-AGN-P01",
@@ -3140,10 +3261,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-AGN-P01/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Czy zakotwiczone przestrzennie wskazówki AR wspomagają prawidłowy wybór przedmiotów względem równoważnych wskazówek ekranowych? Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AGN-P01/ROADMAP.md"
   },
   {
     "id": "MSC-STROKE-P01",
@@ -3157,10 +3279,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-xr/manuscripts/MSC-STROKE-P01/paper.json",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Czy trening VR łączący zadania poznawcze i motoryczne poprawia wykonanie niezależnego zadania podwójnego względem równoważnego treningu 2D? Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-STROKE-P01/ROADMAP.md"
   },
   {
     "id": "MSC-SYNC-P01",
@@ -3170,14 +3293,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P01/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Audyt nowości, wykonalności i pokrewnych prac dla MSC-SYNC-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P01/ROADMAP.md"
   },
   {
     "id": "MSC-SYNC-P02",
@@ -3187,14 +3311,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P02/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Audyt nowości, wykonalności i pokrewnych prac dla MSC-SYNC-P02.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P02/ROADMAP.md"
   },
   {
     "id": "MSC-SYNC-P03",
@@ -3204,14 +3329,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P03/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć odrębność od SYNC-P01/P02/P04 i AGENT-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P03/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P19",
@@ -3221,14 +3347,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AR-P19/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć równoważność konstruktu i dostęp do danych obu domen.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AR-P19/ROADMAP.md"
   },
   {
     "id": "MSC-AR-P20",
@@ -3238,14 +3365,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AR-P20/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć odrębność od POLICY-P02 i rozbieżność zakresu study.md/main.tex.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AR-P20/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P01",
@@ -3255,14 +3383,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T05: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P01/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Wykonać sparowane przebiegi awarii i zachować nieudane realizacje; manifest.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P01/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P03",
@@ -3272,14 +3401,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P03/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć odrębność od P05/P10 i dostępność wiarygodnych etykiet.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P03/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P04",
@@ -3289,14 +3419,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T04: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P04/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Sprawdzić zgodność etykiet niejednoznacznych poleceń; raport.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P04/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P05",
@@ -3306,14 +3437,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T02: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P05/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Uzgodnić rozdzielenie dryfu, awarii i zapominania; protokół.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P05/ROADMAP.md"
   },
   {
     "id": "MSC-POLICY-P01",
@@ -3323,14 +3455,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T02: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-POLICY-P01/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Uzgodnić porównywalność kosztów i kryterium transferu; protokół.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-POLICY-P01/ROADMAP.md"
   },
   {
     "id": "MSC-POLICY-P02",
@@ -3340,14 +3473,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-POLICY-P02/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć identyfikowalność MNAR i odrębność od AR-P20.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-POLICY-P02/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P09",
@@ -3357,14 +3491,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P09/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć odrębność od P01/P03 i wiarygodność modelu zagrożeń.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P09/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P10",
@@ -3374,14 +3509,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P10/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć odrębność od P03/P11 i zwykłego feature selection.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P10/ROADMAP.md"
   },
   {
     "id": "MSC-AGENT-P01",
@@ -3391,14 +3527,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T03: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AGENT-P01/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przygotować adapter replay współbieżności i testy restartów; bez fizycznego wdrożenia.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AGENT-P01/ROADMAP.md"
   },
   {
     "id": "MSC-AAL-P11",
@@ -3408,14 +3545,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P11/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Rozstrzygnąć odrębność od P10 i POLICY-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P11/ROADMAP.md"
   },
   {
     "id": "MSC-APH-P01",
@@ -3429,10 +3567,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-APH-P01/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Wspomaganie komunikacji osób z afazją przez multimodalną AI i LLM Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-APH-P01/ROADMAP.md"
   },
   {
     "id": "MSC-AGN-P02",
@@ -3446,10 +3585,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-AGN-P02/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Wspomaganie rozpoznawania twarzy u osób z prozopagnozją Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AGN-P02/ROADMAP.md"
   },
   {
     "id": "MSC-ZAH-P06",
@@ -3459,14 +3599,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-ai/manuscripts/MSC-ZAH-P06/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Wykonać audyt nowości i legalności danych.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-ZAH-P06/ROADMAP.md"
   },
   {
     "id": "MSC-AD-P02",
@@ -3480,10 +3621,11 @@
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-robo/manuscripts/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Przegląd literatury i wykonalności dla pytania: Czy robot korzystający z jawnej eskalacji i potwierdzania poleceń ogranicza niebezpieczne interwencje przy zachowaniu samodzielności użytkownika? Wskazać rzeczywiste źródła, wkład i odrębność oraz uzasadnić GO/NO-GO.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-AD-P02/ROADMAP.md"
   },
   {
     "id": "MSC-HRI-P09",
@@ -3527,14 +3669,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: oczekuje na spełnienie warunków",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-robo/manuscripts/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Audyt literatury: partial matching, assignment with rejection, record linkage, kitting i pair matching.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P02/ROADMAP.md"
   },
   {
     "id": "MSC-HUM-P03",
@@ -3544,14 +3687,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: oczekuje na spełnienie warunków",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-robo/manuscripts/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Audyt literatury: assembly instructions, decision costs, error recovery, value of information i task graphs.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P03/ROADMAP.md"
   },
   {
     "id": "MSC-HUM-P04",
@@ -3561,14 +3705,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: oczekuje na spełnienie warunków",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-robo/manuscripts/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Audyt literatury: assembly workstation design, slotting, tool retrieval, 5S i dynamic storage assignment.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P04/ROADMAP.md"
   },
   {
     "id": "MSC-HUM-P05",
@@ -3578,14 +3723,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: oczekuje na spełnienie warunków",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-robo/manuscripts/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Po spełnieniu warunków: Audyt literatury: strategic idling, non-work-conserving policies, batching, setup-dependent scheduling i robotic assembly.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P05/ROADMAP.md"
   },
   {
     "id": "MSC-RVI-P09",
@@ -3595,14 +3741,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "NEW_CROSS_PROGRAM_IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-robo/manuscripts/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Zweryfikować nowość, dostępność legalnych fixture RVI i odrębność wyniku operatora.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-RVI-P09/ROADMAP.md"
   },
   {
     "id": "MSC-S4D-P02",
@@ -3646,14 +3793,15 @@
     "description": "Temat opisany w rejestrze projektu; etap pracy podano na podstawie dostępnych metadanych.",
     "progress": 10,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "status": "Koncepcja lub praca wstrzymana",
+    "status": "Koncepcja lub praca wstrzymana · T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
     "stageEvidence": "arc-robo/manuscripts/README.md",
-    "nextStep": "Doprecyzować zakres, metodę i kolejny etap prac.",
+    "nextStep": "Ocenić nowość, prawa do filmów i dostępność aparatury; ustalić odrębność od ARC XR i Neuro.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
-    "journalConfirmed": false
+    "journalConfirmed": false,
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-ZAH-P05/ROADMAP.md"
   },
   {
     "id": "MSC-EDU-P01",
