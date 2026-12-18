@@ -817,7 +817,7 @@
           const track=makeElement('div','manuscript-track');
           const bar=document.createElement('progress');bar.max=100;bar.value=entry.progress;
           bar.setAttribute('aria-label',tr('Szacunkowy postęp: ')+entry.title);
-          if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{bar.removeAttribute('value');track.append(bar,makeElement('span','manuscript-percent',en?'Progress not estimated':'Postęp nieoszacowany'));}
+          if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{bar.removeAttribute('value');track.append(bar,makeElement('span','manuscript-percent',(entry.status?entry.status+' · ':'')+(en?'Progress not estimated':'Postęp nieoszacowany')));}
           const heading=makeElement('div','manuscript-heading');
           heading.append(title,track);
           meta.append(project);if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
