@@ -14,3 +14,5 @@ Wartości procentowe są przybliżonym osądem redakcyjnym, a nie zmierzonym udz
 - 65%: MSC-HUM-P01, dla którego wykaz opisuje wykonane badanie obliczeniowe i konieczność niezależnego odbioru.
 
 Wartość nie wyznacza kolejności ani dynamiki badań. Oznaczenie wstrzymania nie oznacza cofnięcia faktycznego postępu. To przybliżona skala dla porównywalnego widoku; należy ją aktualizować po sprawdzeniu dowodów, uwzględniając odmienny charakter przeglądów, badań empirycznych i symulacji. Historyczne procenty bez aktualnego potwierdzenia nie są automatycznie przywracane.
+
+Dla AIM-ER P01–P09 zachowano wcześniejsze szacunki z harmonogramu zespołu z 5.12.2026 (od 35% do 85%); ich aktualność wymaga ponownego potwierdzenia. Opisy następnych zadań są oparte na dostępnych planach źródłowych i nie potwierdzają wykonania prac ani zgód. Wersja angielska odsyła do numerów zadań w planach, a nie zawiera pełnych tłumaczeń tych opisów.
