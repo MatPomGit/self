@@ -251,7 +251,7 @@
     "title": "Scene-level multi-person risk fields for predictive humanoid safety",
     "description": "Scene-aware predictive risk architecture combining joint human-motion forecasts with independent physical protection. A reduced ROS 2 supervisor is available; physical validation remains pending.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
     "journal": "Robotics and Autonomous Systems",
     "ministerialPoints": 140,
     "pointsStatus": "historical_2024"
@@ -260,7 +260,7 @@
     "title": "Estimating awareness, intent and interaction addressees in human-humanoid interaction",
     "description": "Distinguishes robot awareness, interaction intention, communication addressee and future motion. Planned validation includes probabilistic calibration and independent annotations.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
     "journal": "International Journal of Social Robotics",
     "ministerialPoints": 140,
     "pointsStatus": "historical_2024"
@@ -269,7 +269,7 @@
     "title": "Payload dynamics and swept manipulator geometry in humanoid collision assessment",
     "description": "Payload-aware manipulation risk model incorporating swept geometry, mass and inertia. Planned experiments compare object-aware and reduced models; mechanical proxies are not injury probabilities.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
     "journal": "Robotics and Autonomous Systems",
     "ministerialPoints": 140,
     "pointsStatus": "historical_2024"
@@ -278,7 +278,7 @@
     "title": "Human reachability calibration under distribution shift and time constraints",
     "description": "Online calibration of probabilistic human-motion forecasts and adaptive computation. Planned evaluation covers coverage, predictive-set sharpness and latency under distribution shift.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
     "journal": "Reliability Engineering & System Safety",
     "ministerialPoints": 140,
     "pointsStatus": "historical_2024"
@@ -287,7 +287,7 @@
     "title": "Runtime assurance and fault-tolerant safety guarantees",
     "description": "Runtime assurance architecture with an independent safety envelope, validity monitors and fallback states. Validation plans include invariant checks and fault injection.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
     "journal": "Reliability Engineering & System Safety",
     "ministerialPoints": 140,
     "pointsStatus": "historical_2024"
@@ -296,7 +296,7 @@
     "title": "Perceived and objective safety of human-humanoid contact",
     "description": "Planned repeated-measures study linking perceived safety, trust and comfort to objective humanoid telemetry. Ethics approval and piloting are required.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
     "journal": "International Journal of Social Robotics",
     "ministerialPoints": 140,
     "pointsStatus": "historical_2024"
@@ -305,7 +305,7 @@
     "title": "Annotated object footprint in LWIR and detection recall",
     "description": "Association between annotated vehicle footprint in LWIR imagery and detection recall at a locked false-alert operating point. Bounding-box size is not native optical resolution. No admitted empirical results.",
     "status": "Planned article",
-    "nextStep": "Acquire independent labelled real data and estimate uncertainty.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Sensors",
     "legacyRecord": {
       "description": "Study of the effects of resolution and optical geometry on object detection. The planned outputs are observability limits and a set of experiments.",
@@ -318,7 +318,7 @@
     "title": "Exposure registration and synchronisation for RGB/IR fusion",
     "description": "Evaluation of RGB/LWIR exposure-time alignment and spatial registration against unsynchronised and single-modality detection baselines. Prospective study.",
     "status": "Planned article",
-    "nextStep": "Validate the non-oracle quality estimator, exposure timestamps and holdout.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "legacyRecord": {
       "description": "Comparison of RGB and thermal image fusion with synchronisation and scene changes. The planned output is an evaluated modality integration method.",
@@ -331,7 +331,7 @@
     "title": "On-device RGB/LWIR processing costs: memory, latency and energy",
     "description": "Measurement of end-to-end RGB/LWIR processing energy in joules per frame under fixed recall, false-alert and latency constraints, using target-device power instrumentation.",
     "status": "Planned article",
-    "nextStep": "Measure RAM, flash, latency and energy on a named device.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "legacyRecord": {
       "description": "Measurements of latency, memory and energy consumption on an edge device. The planned outputs are a performance profile and trade-off analysis.",
@@ -344,7 +344,7 @@
     "title": "Detection robustness under degraded or missing modalities",
     "description": "Evaluation of failure-aware selective prediction under dropout, stale frames and image degradation. Primary endpoint: worst-stratum miss rate under false-alert and coverage constraints.",
     "status": "Planned article",
-    "nextStep": "Validate independent fault strata and risk coverage.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Image and Vision Computing",
     "legacyRecord": {
       "description": "Tests of sensor degradation and failure with controlled detection error risk. The planned outputs are failure detection and selective prediction mechanisms.",
@@ -357,7 +357,7 @@
     "title": "Detector transfer across sensors and domains",
     "description": "Evaluation of RGB/LWIR detector adaptation to independent sensors and domains without held-out annotations. Primary endpoint: out-of-domain recall loss at a matched false-positive operating point.",
     "status": "Planned article",
-    "nextStep": "Verify two independent data domains.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Image and Vision Computing",
     "legacyRecord": {
       "description": "Assessment of model transfer between RGB and thermal cameras. The planned output is a cross-device validation protocol.",
@@ -370,7 +370,7 @@
     "title": "Object identity tracking in RGB/LWIR imagery",
     "description": "Evaluation of modality-aware temporal association during occlusion and intermittent sensing. Planned metrics include identity switches per trajectory, IDF1 and HOTA where annotations permit.",
     "status": "Planned article",
-    "nextStep": "Verify track IDs and temporal pairing.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Image and Vision Computing",
     "legacyRecord": {
       "description": "Study of tracking stability during occlusions and temporary modality loss. The planned output is a method for associating identities between frames.",
@@ -383,7 +383,7 @@
     "title": "Reproducible inspection benchmark from nominal to challenging scenes",
     "description": "Reproducible simulation benchmark for robotic inspection viewpoint planning. ICAISC manuscript v1.5.1 reports exploratory budget comparisons, coverage regret and sensitivity analysis; physical validation is not included.",
     "status": "Planned article",
-    "nextStep": "Evidence audit and submission decision.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "ICAISC 2027 (warunkowo)",
     "legacyRecord": {
       "description": "Comparison of robotic inspection methods in controlled simulation scenarios. The planned outputs are a reproducible benchmark and quality metrics.",
@@ -396,7 +396,7 @@
     "title": "Robust target instance localisation amid distractors",
     "description": "Planned study of robust instance-level object localisation in multi-object environments using a humanoid robot. A manuscript template is available.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Image and Vision Computing",
     "legacyRecord": {
       "description": "Tests of locating a specified object among similar items. The planned outputs are a localisation algorithm and a set of test scenes.",
@@ -409,7 +409,7 @@
     "title": "Whole-body humanoid kinematic constraints in viewpoint planning",
     "description": "Whole-body-aware viewpoint and path planning for humanoid inspection. A manuscript template is available without reported findings.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "IEEE Robotics and Automation Letters",
     "legacyRecord": {
       "description": "Camera pose and route planning that accounts for the humanoid's entire body. The planned output is a planner for safe observation poses.",
@@ -422,7 +422,7 @@
     "title": "Active visual coverage of partially unknown inspection scenes",
     "description": "Planned investigation of uncertainty-aware active visual coverage of partially unknown objects.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Robotics and Autonomous Systems",
     "legacyRecord": {
       "description": "Active selection of views with incomplete knowledge of object geometry. The planned output is a coverage and uncertainty assessment procedure.",
@@ -435,7 +435,7 @@
     "title": "Repeatability of image acquisition and robot pose",
     "description": "Planned evaluation of humanoid locomotion and camera pose effects on visual acquisition repeatability.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "legacyRecord": {
       "description": "Measurement of the effects of gait and camera pose on image repeatability. The planned outputs are acquisition recommendations and error metrics.",
@@ -448,7 +448,7 @@
     "title": "Closed-loop quality-controlled image acquisition",
     "description": "Planned investigation of closed-loop quality-aware image acquisition for autonomous robotic inspection.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "legacyRecord": {
       "description": "Selection and repetition of views based on sharpness, exposure and completeness. The planned output is a closed-loop image quality controller.",
@@ -461,7 +461,7 @@
     "title": "Evaluation of inspection strategy transfer from simulation to reality",
     "description": "Planned evaluation of simulation-to-real transfer in autonomous humanoid visual inspection.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "IEEE Transactions on Robot Learning",
     "legacyRecord": {
       "description": "Comparison of simulated and real scenarios, with analysis of domain differences. The planned outputs are a transfer procedure and a limitations report.",
@@ -474,7 +474,7 @@
     "title": "Field validation of autonomous versus manual inspection",
     "description": "Planned experimental evaluation of autonomous humanoids for standardised visual documentation. A manuscript template is available.",
     "status": "Planned article",
-    "nextStep": "Verify the current stage and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Robotics and Autonomous Systems",
     "legacyRecord": {
       "description": "Validation of humanoid object documentation in repeatable field tasks. The planned outputs are an experimental protocol and utility metrics.",
@@ -487,7 +487,7 @@
     "title": "4D semantic tokens for UAV navigation in GNSS-degraded environments",
     "description": "UAV navigation architecture for GNSS-degraded environments using persistent semantic 4D tokens, a hierarchical spatiotemporal transformer and risk-, energy- and information-aware planning. The manuscript formalises the model and comparative protocol; confirmatory validation remains pending.",
     "status": "Manuscript draft",
-    "nextStep": "Freeze benchmark and conduct field or field-analog validation.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "Journal of Field Robotics",
     "legacyRecord": {
       "description": "Comparison of autonomous navigation with SLAM methods on UAV datasets, including ablations and validation under near-field conditions. The planned outputs are a navigation model and a reproducible benchmark.",
@@ -592,7 +592,7 @@
   },
   "MSC-RGBT-P07": {
     "description": "Optional study of sensor and resolution selection under an energy budget. The intended output would be an energy-saving policy; work is on hold.",
-    "nextStep": "Confirm physical P03 baseline, adaptive power and novelty.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "status": "On hold (optional)",
     "legacyRecord": {
       "description": "Optional study of sensor and resolution selection under an energy budget. The intended output would be an energy-saving policy; work is on hold.",
@@ -605,7 +605,7 @@
   },
   "MSC-RGBT-P08": {
     "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
-    "nextStep": "Verify independent calibration, uncertainty coverage and novelty.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "status": "On hold (optional)",
     "legacyRecord": {
       "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
@@ -705,14 +705,14 @@
     "status": "Conditional pre-pilot project",
     "journal": "To be determined",
     "description": "Conditional benchmark of multimodal safety-related perception, prediction and decision-making in human–humanoid interaction under distribution shift.",
-    "nextStep": "After the pilot, assess data completeness, trial-disjoint splits, benchmark tasks, baselines and release criteria."
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan."
   },
   "MSC-HRI-P06": {
     "title": "Real-to-sim digital twin validation for humanoid safety",
     "status": "Conditional pre-pilot project",
     "journal": "To be determined",
     "description": "Conditional evaluation of preservation of safety observables and comparative conclusions in matched physical and simulated Unitree G1 trials.",
-    "nextStep": "Prepare matched trials, define observable tolerances and assess GO/NO-GO criteria after the pilot."
+    "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan."
   },
   "MSC-ADHD-P07": {
     "title": "Individualized selection of regulation strategies and contextual effectiveness",
@@ -731,7 +731,7 @@
   "MSC-NDD-P05": {
     "title": "Mouse movement dynamics as candidate digital behavioural biomarkers of neurodevelopmental disorders",
     "description": "Study design assessing incremental validity of cursor trajectory features beyond conventional neuropsychological measures in distinguishing ADHD, ASD and DCD.",
-    "nextStep": "Prepare metrological qualification and a test–retest pilot of the task battery.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "status": "Methodological design; no empirical data",
     "journal": "To be determined"
   },
@@ -1458,7 +1458,7 @@
     "title": "Adwersarialne falsyfikowanie reguł predykcyjnego bezpieczeństwa",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept",
-    "nextStep": "Refine the scope, methodology and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1466,7 +1466,7 @@
     "title": "Wpływ opóźnienia telemetrii na błędną pewność oceny ryzyka w HRI humanoida",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept",
-    "nextStep": "Refine the scope, methodology and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1514,7 +1514,7 @@
     "title": "Kalibracja niepewności lokalizacji drona przy degradacji GNSS i zmianie środowiska",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Concept or work on hold",
-    "nextStep": "Refine the scope, methodology and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1522,7 +1522,7 @@
     "title": "Trwałość tokenów semantycznych 4D UAV podczas równoczesnej degradacji sensorów",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Concept or work on hold",
-    "nextStep": "Refine the scope, methodology and next milestone.",
+    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
