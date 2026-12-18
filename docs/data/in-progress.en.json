@@ -741,5 +741,805 @@
     "nextStep": "Verify feasibility and model assumptions and obtain ethics approval before freezing the protocol.",
     "status": "Prospective study; power simulation completed",
     "journal": "To be determined"
+  },
+  "MSC-AAL-P06": {
+    "title": "Autonomia użytkownika, zaufanie i obciążenie opiekuna przy eskalacji alarmów AAL",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P08": {
+    "title": "Pamięć prospektywna po przerwaniu zadania: przypomnienia kontekstowe wobec czasowych",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AD-P01": {
+    "title": "Cyfrowe wspomaganie pamięci epizodycznej i prospektywnej osób z chorobą Alzheimera",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ADHD-P06": {
+    "title": "Synergia EEG, mimiki i zachowania w pomiarze recovery",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ADHD-P08": {
+    "title": "Podłużny transfer uczenia regulacji poza grę",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ADHD-P09": {
+    "title": "Odporność ekologiczna pomiaru recovery między urządzeniami i kontekstami",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ANX-P01": {
+    "title": "Nasilenie objawów lękowych a elastyczność poznawcza i strategie podejmowania decyzji w warunkach niepewności",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-APH-P02": {
+    "title": "Adaptacyjny trening nazywania obiektów u osób z afazją anomiczną",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P16": {
+    "title": "Paradoks emocjonalnej adaptacji: ochrona przed dyskomfortem a tolerancja frustracji",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P24": {
+    "title": "Długotrwałe używanie agenta jako regulatora emocji a własne strategie samoregulacji",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ATTACH-P05": {
+    "title": "Informacyjne braki danych i nieregularne interwały pomiaru przywiązania",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ATTACH-P06": {
+    "title": "Rozdzielność bliskości i autonomii w różnych kontekstach",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-CR-P11": {
+    "title": "Komputacyjny benchmark jakości argumentów i retoryki LLM",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-CR-P12": {
+    "title": "Transfer odporności poznawczej między dziedzinami",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-EEG-P01": {
+    "title": "Kandydat: publikacja metod oprogramowania EEG Neurolyze",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-EEG-P02": {
+    "title": "Kandydat: walidacja techniczna urządzeń EEG w EEG Neurolyze",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-EYE-P02": {
+    "title": "Selektor jakości gaze przy zmianie telefonu i warunków",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-EYE-P03": {
+    "title": "Zgodność klasyfikacji regionów spojrzenia w mobilnej grze 2D przy zmianie warunków",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-EYE-P04": {
+    "title": "Kiedy adaptacyjny interfejs powinien podpowiadać? Ostrożna adaptacja 2D oparta na jakości spojrzenia",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-FAT-P01": {
+    "title": "Dynamika zmęczenia poznawczego a efektywność uwagi podtrzymywanej i kontrola wykonawcza u młodych dorosłych",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-INTERO-P01": {
+    "title": "Świadomość interoceptywna i aleksytymia jako korelaty trudności w regulacji emocji u osób dorosłych",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-IRT-P03": {
+    "title": "Quality-Aware Multimodal Latent Trait Estimation under Sensor Uncertainty",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-IRT-P04": {
+    "title": "Dynamic State-Space Item Response Models for Cognitive State Estimation",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-IRT-P06": {
+    "title": "Cross-Interface Calibration and Adaptive Cognitive Assessment in Extended Reality",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-IRT-P08": {
+    "title": "Uncertainty- and Cognitive-State-Aware Sequential Optimization for Adaptive Testing",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-MGR-P01": {
+    "title": "Nasilenie objawów pourazowych a deklarowane korzystanie z generatywnej AI do wsparcia emocjonalnego: badanie przekrojowe",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-NDD-P03": {
+    "title": "Niezgodności między obserwatorami jako informacja zależna od kontekstu",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-NDD-P04": {
+    "title": "Triangulacja ocen rodziców i nauczycieli",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-PAIN-P08": {
+    "title": "Rozbieżność aktualizacji faktów i norm moralnych",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-PAIN-P09": {
+    "title": "Polityki decyzyjne zależne od odpowiedzialności sprawcy",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-PAIN-P10": {
+    "title": "Otwarty audyt błędów wnioskowania odwrotnego w neurokognicji",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-SAPIENS-P01": {
+    "title": "Reakcje psychologiczne na ucieleśnioną autonomię humanoida",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-SAPIENS-P02": {
+    "title": "Walidacja miary postrzeganej sprawczości humanoida",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-SAPIENS-P03": {
+    "title": "Odbiór zachowania humanoida na nagraniu wideo",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-STROKE-P02": {
+    "title": "Cyfrowe wspomaganie treningu zaniedbywania stronnego po udarze z wykorzystaniem eye trackingu",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-SYNC-P04": {
+    "title": "Przedziały niepewności synchronizacji smartfon–EEG przy dryfie i utracie pakietów",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-TRUST-P01": {
+    "title": "Kalibracja polegania na wskazówkach AI w ekranie 2D, XR i symulowanym humanoidzie",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ZAH-P02": {
+    "title": "Dwuwymiarowa mapa doliny niesamowitości: realizm wyglądu i naturalność zachowania",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ZAH-P03": {
+    "title": "Błędy predykcji społecznej i asymetria niedopasowania wyglądu i zachowania",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ZAH-P04": {
+    "title": "Odbiór rzeczywistych zachowań osób neuroróżnorodnych po przeniesieniu na syntetyczne awatary",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P01": {
+    "title": "Adaptacja zagęszczenia informacji HUD a błędy zadaniowe w AR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P02": {
+    "title": "Frustracja i dekoncentracja w procedurach manualnych AR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P03": {
+    "title": "Opóźnienie renderowania AR a dyskomfort okulomotoryczny",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P04": {
+    "title": "Grounding przestrzenny obiektów w instrukcjach AR na podstawie VLM",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P05": {
+    "title": "Weryfikacja poprawności sekwencji manualnej w AR na podstawie dowodów wizualnych",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P06": {
+    "title": "Współdzielenie uwagi i komunikacja człowiek-agent w AR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P07": {
+    "title": "Pomoc przestrzenna AR wobec interfejsu 2D w wykonywaniu bezpiecznych czynności domowych",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ADHD-P04": {
+    "title": "Transfer regulacji do ucieleśnionej interakcji i AR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Planned manuscript",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P07": {
+    "title": "Wyprzedzająca predykcja błędów zadaniowych w AR z historii telemetrii",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P08": {
+    "title": "Adaptacja poziomu wyzwania XR a transfer poprawnego wykonania zadań",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P09": {
+    "title": "Wykrywanie błądzenia myślami i odzyskiwanie uwagi z EEG i okulografii",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P10": {
+    "title": "Adaptacyjne uczenie w VR i odroczona retencja pamięciowa",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P11": {
+    "title": "Metapoznanie w XR: informacja zwrotna o szacowanym obciążeniu",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P12": {
+    "title": "Niepewna informacja zwrotna XR a zgodność samoopisów afektu",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P13": {
+    "title": "Generatywna sztuka interaktywna XR a zadaniowe poczucie sprawczości",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P14": {
+    "title": "Empatyczny awatar AI adaptujący komunikację do pobudzenia użytkownika",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P15": {
+    "title": "Adaptacyjna ekspozycja na stresory w XR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P17": {
+    "title": "Kalibracja niepewności rozpoznania stanu użytkownika a selektywna abstencja adaptatora XR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P18": {
+    "title": "Wyjaśnialna neuroadaptacja XR a zaufanie i immersja",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P21": {
+    "title": "Agent XR uczący się preferencji użytkownika w czasie",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P22": {
+    "title": "Neuroadaptive Social XR z odrębną personalizacją uczestników współpracy",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P23": {
+    "title": "Adaptacja poziomu wyzwania XR a dynamika subiektywnego doświadczenia flow",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P25": {
+    "title": "Behawioralny koszt wstrzymania adaptacji XR wobec adaptacji statycznej i reaktywnej",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P26": {
+    "title": "Faza ruchu dłoni a optymalny moment wyświetlania instrukcji w AR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P27": {
+    "title": "Odporność adaptacyjnego HUD na błędy estymacji obciążenia poznawczego",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P28": {
+    "title": "Wyprzedzające wykrywanie ryzyka błędu manipulacji z kinematyki dłoni i VLM",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P29": {
+    "title": "Predykcja subiektywnej niepewności decyzji z mikroruchów dłoni, spojrzenia i EEG",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ZAH-P01": {
+    "title": "Wierna rekonstrukcja naturalnych zachowań społecznych na awatarach o różnym stopniu realizmu",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AGN-P01": {
+    "title": "Kompensacja agnozji wzrokowej przez rozpoznawanie i oznaczanie obiektów w AR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-STROKE-P01": {
+    "title": "Neurorehabilitacja poznawczo-ruchowa po udarze z wykorzystaniem VR",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-SYNC-P01": {
+    "title": "Smartphone–EEG Clock Drift and Time-Dependent Self-Regulation Metrics",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-SYNC-P02": {
+    "title": "Uncertain Android Camera Latency in Mobile Gaze-to-Game Alignment",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-SYNC-P03": {
+    "title": "Telemetry Age and Stale-Information Risk in Simulated Humanoid Safety Decisions",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P19": {
+    "title": "Cross-Cultural Transfer of Affective Models Between Polish and Sri Lankan Contexts",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AR-P20": {
+    "title": "Counterfactual Evaluation of XR Intervention Policies With Incomplete Interaction Logs",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P01": {
+    "title": "Privacy-Aware Fault-Tolerant Edge AI Architecture for Assisted Living",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P03": {
+    "title": "Lightweight Temporal Anomaly Detection for Smart-Home Activities of Daily Living",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P04": {
+    "title": "Safety-Constrained Local Intent Grounding for Ambiguous Smart-Home Commands",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P05": {
+    "title": "Continual Routine Learning Under Drift and Missing Smart-Home Events",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-POLICY-P01": {
+    "title": "Cost-Calibrated Selective Abstention Across XR, Smart Homes and Simulated HRI",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-POLICY-P02": {
+    "title": "Intervention-Induced Missingness Bias in Closed-Loop Multimodal Systems",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P09": {
+    "title": "A Privacy–Utility Frontier for Temporal Coarsening of Smart-Home Events",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P10": {
+    "title": "Identifiability-Aware Minimal Sensor Sets for Reliable ADL Monitoring",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AGENT-P01": {
+    "title": "Causal Event Provenance and TOCTOU Failures in Asynchronous Assistive Agents",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AAL-P11": {
+    "title": "Selective Resident Attribution Under Unidentifiable Multi-Occupant ADL Signals",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-APH-P01": {
+    "title": "Uncertainty-Aware Multimodal AI for Communication Support in Aphasia",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AGN-P02": {
+    "title": "Selective Face Identity Assistance for People with Prosopagnosia",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ZAH-P06": {
+    "title": "Predicting Social Uncanniness from Appearance, Motion and Contextual Expectation",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-AD-P02": {
+    "title": "Robot asystujący osobom z otępieniem w czynnościach życia codziennego",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-HRI-P09": {
+    "title": "Adwersarialne falsyfikowanie reguł predykcyjnego bezpieczeństwa",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-HRI-P10": {
+    "title": "Wpływ opóźnienia telemetrii na błędną pewność oceny ryzyka w HRI humanoida",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-HUM-P02": {
+    "title": "Problem zaginionej skarpetki",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-HUM-P03": {
+    "title": "Czy instrukcja montażu jest stratą czasu?",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-HUM-P04": {
+    "title": "Nauka o produktywnym bałaganie",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-HUM-P05": {
+    "title": "Paradoks leniwego robota",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-RVI-P09": {
+    "title": "Czy operator rozpozna fałszywie zakończoną misję inspekcji robota dzięki ujawnieniu dowodów?",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-S4D-P02": {
+    "title": "Kalibracja niepewności lokalizacji drona przy degradacji GNSS i zmianie środowiska",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-S4D-P03": {
+    "title": "Trwałość tokenów semantycznych 4D UAV podczas równoczesnej degradacji sensorów",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-ZAH-P05": {
+    "title": "Czy ludzkie zachowanie mechanicznego robota zwiększa akceptację czy poczucie niesamowitości?",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Concept or work on hold",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
+  },
+  "MSC-EDU-P01": {
+    "title": "When a measure replaces the goal: a metrological model for evaluating higher education",
+    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
+    "status": "Research concept",
+    "nextStep": "Refine the scope, methodology and next milestone.",
+    "journal": "To be determined",
+    "ministerialPoints": null
   }
 }
