@@ -67,6 +67,7 @@ jobs:
           node --check tests/test_create_issues.js
           node tests/test_create_issues.js
           node tests/test_language.js
+          node tests/test_manuscript_list.js
           node tests/test_about.js
           node tests/test_publication_utils.js
           node tests/test_project_preview.js
