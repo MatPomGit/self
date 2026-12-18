@@ -129,6 +129,8 @@ const progress = JSON.parse(read('docs/data/in-progress.json'));
 const manuscriptTranslations = JSON.parse(read('docs/data/in-progress.en.json'));
 assert.equal(progress.length, Object.keys(manuscriptTranslations).length);
 assert.equal(new Set(progress.map(x => x.id)).size, progress.length);
+assert.ok(progress.every(paper => Number.isFinite(paper.progress) && paper.progress >= 0 && paper.progress <= 100), 'Every manuscript has an estimated percentage');
+for (const id of ['MSC-AR-P01', 'MSC-IRT-P03', 'MSC-SYNC-P01', 'MSC-AD-P02', 'MSC-EDU-P01']) assert.ok(progress.some(paper => paper.id === id), id);
 for (const paper of en.translateManuscripts(progress, manuscriptTranslations)) {
   assert.equal(paper.description, manuscriptTranslations[paper.id].description);
   assert.equal(paper.nextStep, manuscriptTranslations[paper.id].nextStep);
