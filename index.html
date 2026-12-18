@@ -794,7 +794,7 @@
           entries=i18n.translateManuscripts(entries,await translationResponse.json());
         }
         const en=i18n.language==='en';
-        const intro=makeElement('p','',en?'Research stages reflect source records; publication venues are optional.':'Etapy badań wynikają z rejestrów źródłowych; czasopisma są informacją opcjonalną.');
+        const intro=makeElement('p','',en?'Progress is an approximate editorial estimate based on available project stages, not a measured result.':'Postęp jest orientacyjnym szacunkiem redakcyjnym na podstawie dostępnych etapów prac, a nie wynikiem pomiaru.');
         const sections=document.createDocumentFragment();
         const list=document.createElement('ol');list.className='manuscript-list';
         const members=entries.slice();
@@ -820,7 +820,7 @@
           if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{bar.removeAttribute('value');track.append(bar,makeElement('span','manuscript-percent',(entry.status?entry.status+' · ':'')+(en?'Progress not estimated':'Postęp nieoszacowany')));}
           const heading=makeElement('div','manuscript-heading');
           heading.append(title,track);
-          meta.append(project);if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
+          meta.append(project);if(entry.status)meta.append(makeElement('div','manuscript-status',entry.status));if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
           if(!entry.description)description.hidden=true;
           item.append(heading,meta,description);list.append(item);
         });
