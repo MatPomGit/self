@@ -1,6 +1,6 @@
 {
   "MSC-AAL-P02": {
-    "title": "Reducing cognitive load through context-aware smart home interface adaptation",
+    "title": "Effect of context-aware smart home interface adaptation on users' subjective mental demand",
     "description": "A 2 × 2 within-subject experiment is proposed to assess smart-home interface adaptation and task complexity using NASA-TLX Mental Demand. The demonstrator passed 29 automated tests; preliminary estimation-precision simulations were conducted. No participant data are available.",
     "status": "Planned article · T04: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T04 in the project roadmap for the next task.",
@@ -9,7 +9,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P01": {
-    "title": "Closed-loop gaming: challenge, regulation and goal re-engagement in children with ADHD",
+    "title": "ARC-ADHD: A Closed-Loop Serious Game Framework for Training Executive Control and Emotion-Regulation Recovery in Children With ADHD",
     "description": "A closed-loop serious-game framework targeting executive control and emotion-regulation recovery in children with ADHD. The manuscript presents a mechanistic model and staged evaluation plan.",
     "status": "In progress · T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -18,7 +18,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P02": {
-    "title": "Incremental value of facial behaviour beyond task telemetry",
+    "title": "Does On-Device Facial Behavior Add Useful State Information to an Adaptive ADHD Serious Game? A Multimodal Incremental-Validity Framework",
     "description": "Assessment of the incremental validity of on-device facial behaviour signals beyond adaptive-game telemetry, including multimodal modelling, validation planning and privacy safeguards.",
     "status": "In progress · T2: to be verified",
     "nextStep": "See T2 in the project roadmap for the next task.",
@@ -27,7 +27,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P03": {
-    "title": "Effects of bilateral auditory stimulation on regulation",
+    "title": "Alternating Bilateral Auditory Stimulation During Regulation Training in Children With ADHD: A Mechanism-Focused Experimental Framework",
     "description": "A mechanism-focused experimental framework for alternating bilateral auditory stimulation during regulation training in children with ADHD, addressing randomisation and safety.",
     "status": "In progress · T03: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T03 in the project roadmap for the next task.",
@@ -36,7 +36,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P05": {
-    "title": "Event-synchronised Muse S Athena EEG during regulation",
+    "title": "Event-Locked Wearable EEG During ARC-ADHD Regulation Training: A Muse S Athena Study of Challenge and Recovery Dynamics",
     "description": "An event-locked wearable EEG study framework using Muse S Athena to investigate challenge and recovery dynamics, addressing synchronisation, artefacts and signal quality.",
     "status": "In progress · T1: to be verified",
     "nextStep": "See T1 in the project roadmap for the next task.",
@@ -45,7 +45,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-R01": {
-    "title": "Review of temporal measures of recovery to regulation",
+    "title": "Beyond Accuracy and Symptom Scores: A Systematic Scoping Review of Temporal Recovery Metrics in Digital Mental Health and Cognitive Training",
     "description": "A systematic scoping review of temporal recovery metrics in digital mental health and cognitive training, including a taxonomy of endpoints beyond task accuracy and symptom severity.",
     "status": "Literature review in progress · T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -54,7 +54,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-R02": {
-    "title": "Review of low-channel-count and mobile EEG in cognitive interventions",
+    "title": "Wearable and Low-Density EEG for Task-Locked Monitoring in ADHD and Pediatric Neurodevelopmental Research: A Systematic Scoping Review",
     "description": "A systematic scoping review of wearable and low-density EEG in ADHD and paediatric neurodevelopmental research, focusing on task-event synchronisation and artefact control.",
     "status": "Literature review in progress · T03: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T03 in the project roadmap for the next task.",
@@ -63,7 +63,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-S02": {
-    "title": "Reproducible recovery event schema and deterministic replay",
+    "title": "A Reproducible Challenge–Regulation–Recovery Event Schema for Adaptive Serious Games",
     "description": "Development of a reproducible challenge–regulation–recovery event schema for adaptive serious games, covering telemetry modelling, replay validation and privacy governance.",
     "status": "Methods draft · T04: in progress",
     "nextStep": "See T04 in the project roadmap for the next task.",
@@ -85,7 +85,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P01": {
-    "title": "A theory of dynamic attachment regulation in adults",
+    "title": "Beyond Anxiety and Avoidance: A Dynamic Feedback-Regulation Framework for Adult Romantic Attachment",
     "description": "A theoretical feedback-regulation framework for adult romantic attachment beyond static anxiety and avoidance dimensions, including measurement operationalisation and falsification criteria.",
     "status": "In progress · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -94,7 +94,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P02": {
-    "title": "Identifiability of relational regulation mechanisms",
+    "title": "When the True Controller Is Not Recoverable: Observational Equivalence in Models of Relational Regulation",
     "description": "Analysis of identifiability in dynamic relational regulation models, focusing on observational equivalence between distinct control mechanisms. The study framework includes simulations, robustness analysis and falsification criteria.",
     "status": "Methods draft · T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -103,7 +103,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P03": {
-    "title": "Development and validation of a relational regulation scale",
+    "title": "Is Relational Control a Distinct Construct? Development and Validation of a Measure of Active Relational Regulation",
     "description": "Development of a psychometric measure of active relational regulation and assessment of its construct distinctiveness. The manuscript outlines a validation programme and analysis plan; validation results are not confirmed.",
     "status": "Planned · T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -112,7 +112,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P04": {
-    "title": "Longitudinal prediction of relational behaviour",
+    "title": "From Relational-Regulation Propensity to Everyday Behavior: A Prospective Longitudinal Bridge Study",
     "description": "A prospective longitudinal study linking relational regulation propensity to everyday behaviour, designed to connect construct measurement with its behavioural manifestations over time.",
     "status": "Planned · T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -157,7 +157,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P01": {
-    "title": "From deserving suffering to imposing sacrifices on others: a theoretical account",
+    "title": "Deserved Suffering and Imposed Hardship: A Competing-Pathways Conceptual Framework",
     "description": "A conceptual article comparing mechanisms of deserved suffering and imposed hardship. Its taxonomy distinguishes social roles, fairness of alternatives, judgement, intention and choice. No new participant data or causal evidence are reported.",
     "status": "In progress · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -166,7 +166,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P02": {
-    "title": "Fear of happiness, fear of the future and avoidance of personal cost",
+    "title": "Fear of Happiness, Anticipatory Anxiety, and Deserved Suffering: Competing Models of Avoidable Self-Cost",
     "description": "Comparison of models of avoidable self-cost: anticipated loss, uncertainty avoidance, effort valuation and moralised self-punishment. Exploratory companion simulations exist, but the manuscript reports neither numerical simulation results nor participant data.",
     "status": "Synthetic results only · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -175,7 +175,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P03": {
-    "title": "Religiosity, moral norms, punishment and compassion",
+    "title": "Punitive Morality, Compassion, and Religious Agency: Why Deserved Suffering Does Not Imply Human Punishment",
     "description": "A conceptual synthesis of religiosity, moral beliefs, compassion and attribution of responsibility for punishment. A scoping review protocol and provisional taxonomy are presented; systematic screening and data extraction remain pending.",
     "status": "In progress · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -184,7 +184,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P06": {
-    "title": "Agent-based modelling of punishment and compassion in social networks",
+    "title": "From Punishment to Care: Agent-Based Dynamics of Suffering Norms, Justice, and Compassion",
     "description": "Agent-based modelling of punishment, unjust burden transfer, reparation and relief. An exploratory network prototype exists; sensitivity and observational-equivalence analyses are planned. The manuscript reports no numerical results or human data.",
     "status": "Synthetic results only · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -202,40 +202,40 @@
   "MSC-AFFECT-P02": {
     "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
     "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
-    "title": "Uncertainty- and Missing-Modality-Aware Multimodal Fusion",
+    "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
     "status": "Research plan",
     "journal": "Information Fusion"
   },
   "MSC-AFFECT-P03": {
     "description": "Analysis of signal and cognitive workload changes between sessions. The planned outputs are an adaptive individual model and a validation protocol.",
     "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
-    "title": "Personalised Drift-Aware Workload Estimation Over Sessions",
+    "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
     "status": "Research plan",
     "journal": "IEEE Transactions on Affective Computing"
   },
   "MSC-AFFECT-P04": {
     "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
     "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
-    "title": "Privacy-Preserving On-Device Facial-Behaviour Modelling",
+    "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
     "status": "Research plan",
     "journal": "Pattern Recognition Letters"
   },
   "MSC-AFFECT-P06": {
     "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
     "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
-    "title": "Uncertainty-Gated Adaptation of Game Difficulty",
+    "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
     "status": "Research plan",
     "journal": "Entertainment Computing"
   },
   "MSC-AFFECT-P08": {
     "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
     "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
-    "title": "Real-Time Fault-Tolerant Multimodal Edge Inference",
+    "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
     "status": "Research plan",
     "journal": "IEEE Access"
   },
   "MSC-AFFECT-P07": {
-    "title": "Hand and gaze intent for safe robot teleoperation",
+    "title": "Intent-Aware Hand and Gaze Interaction With an Independent Deterministic Robot Safety Governor",
     "description": "Planned evaluation of hand-gesture and screen-gaze teleoperation with an independent deterministic motion-safety governor. ROS 2/Gazebo experiments include conflicting commands, packet loss and missing observations; outcomes include task completion and P99 abort latency. No experimental estimates are reported.",
     "status": "Planned article",
     "nextStep": "Review the literature and feasibility of the proposed research.",
@@ -248,7 +248,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P01": {
-    "title": "Scene-level multi-person risk fields for predictive humanoid safety",
+    "title": "Scene-Aware Predictive Risk Fields for Physical Human–Humanoid Interaction",
     "description": "Scene-aware predictive risk architecture combining joint human-motion forecasts with independent physical protection. A reduced ROS 2 supervisor is available; physical validation remains pending.",
     "status": "Planned article",
     "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
@@ -257,7 +257,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P02": {
-    "title": "Estimating awareness, intent and interaction addressees in human-humanoid interaction",
+    "title": "Multimodal Estimation of Human Awareness, Intention, and Addressee for Safety-Critical Human-Humanoid Interaction",
     "description": "Distinguishes robot awareness, interaction intention, communication addressee and future motion. Planned validation includes probabilistic calibration and independent annotations.",
     "status": "Planned article",
     "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
@@ -266,7 +266,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P03": {
-    "title": "Payload dynamics and swept manipulator geometry in humanoid collision assessment",
+    "title": "Payload-Aware Dynamic Risk Fields for Safe Humanoid Manipulation in Shared Human Workspaces",
     "description": "Payload-aware manipulation risk model incorporating swept geometry, mass and inertia. Planned experiments compare object-aware and reduced models; mechanical proxies are not injury probabilities.",
     "status": "Planned article",
     "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
@@ -275,7 +275,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P04": {
-    "title": "Human reachability calibration under distribution shift and time constraints",
+    "title": "Online Calibration of Probabilistic Human Reachability under Distribution Shift for Real-Time HRI Safety",
     "description": "Online calibration of probabilistic human-motion forecasts and adaptive computation. Planned evaluation covers coverage, predictive-set sharpness and latency under distribution shift.",
     "status": "Planned article",
     "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
@@ -284,7 +284,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P07": {
-    "title": "Runtime assurance and fault-tolerant safety guarantees",
+    "title": "Runtime Assurance for Context-Adaptive Humanoid Safety with Independent Hard Safety Envelopes",
     "description": "Runtime assurance architecture with an independent safety envelope, validity monitors and fallback states. Validation plans include invariant checks and fault injection.",
     "status": "Planned article",
     "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
@@ -293,7 +293,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P08": {
-    "title": "Perceived and objective safety of human-humanoid contact",
+    "title": "Objective and Perceived Safety in Human-Humanoid Interaction: Linking Predictive Risk Fields with Human Factors",
     "description": "Planned repeated-measures study linking perceived safety, trust and comfort to objective humanoid telemetry. Ethics approval and piloting are required.",
     "status": "Planned article",
     "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan.",
@@ -302,7 +302,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P01": {
-    "title": "Annotated object footprint in LWIR and detection recall",
+    "title": "Source-Resolution and Physical Limits of RGB and Long-Wave Infrared Object Detection",
     "description": "Association between annotated vehicle footprint in LWIR imagery and detection recall at a locked false-alert operating point. Bounding-box size is not native optical resolution. No admitted empirical results.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -315,7 +315,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P02": {
-    "title": "Exposure registration and synchronisation for RGB/IR fusion",
+    "title": "Exposure-Time Registration and Geometric Synchronization for RGB and Infrared Sensor Fusion",
     "description": "Evaluation of RGB/LWIR exposure-time alignment and spatial registration against unsynchronised and single-modality detection baselines. Prospective study.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -328,7 +328,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P03": {
-    "title": "On-device RGB/LWIR processing costs: memory, latency and energy",
+    "title": "Energy, Latency, and Memory Cost of Continuous RGB and LWIR Perception on Embedded Devices",
     "description": "Measurement of end-to-end RGB/LWIR processing energy in joules per frame under fixed recall, false-alert and latency constraints, using target-device power instrumentation.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -341,7 +341,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P04": {
-    "title": "Detection robustness under degraded or missing modalities",
+    "title": "Failure-Aware RGB and LWIR Object Detection under Missing and Degraded Modalities",
     "description": "Evaluation of failure-aware selective prediction under dropout, stale frames and image degradation. Primary endpoint: worst-stratum miss rate under false-alert and coverage constraints.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -354,7 +354,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P05": {
-    "title": "Detector transfer across sensors and domains",
+    "title": "Cross-Sensor and Cross-Domain Transfer of RGB and Long-Wave Infrared Detectors",
     "description": "Evaluation of RGB/LWIR detector adaptation to independent sensors and domains without held-out annotations. Primary endpoint: out-of-domain recall loss at a matched false-positive operating point.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -367,7 +367,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P06": {
-    "title": "Object identity tracking in RGB/LWIR imagery",
+    "title": "Identity-Preserving Multi-Object Tracking in RGB and Long-Wave Infrared Video",
     "description": "Evaluation of modality-aware temporal association during occlusion and intermittent sensing. Planned metrics include identity switches per trajectory, IDF1 and HOTA where annotations permit.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -380,7 +380,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P01": {
-    "title": "Reproducible inspection benchmark from nominal to challenging scenes",
+    "title": "Reproducible Simulation Benchmark for Autonomous Robotic Visual Inspection",
     "description": "Reproducible simulation benchmark for robotic inspection viewpoint planning. ICAISC manuscript v1.5.1 reports exploratory budget comparisons, coverage regret and sensitivity analysis; physical validation is not included.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -393,7 +393,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P02": {
-    "title": "Robust target instance localisation amid distractors",
+    "title": "Robust Instance-Level Object Localization in Multi-Object Environments for Humanoid Robots",
     "description": "Planned study of robust instance-level object localisation in multi-object environments using a humanoid robot. A manuscript template is available.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -406,7 +406,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P03": {
-    "title": "Whole-body humanoid kinematic constraints in viewpoint planning",
+    "title": "Whole-Body-Aware Viewpoint and Path Planning for Humanoid Visual Inspection",
     "description": "Whole-body-aware viewpoint and path planning for humanoid inspection. A manuscript template is available without reported findings.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -419,7 +419,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P04": {
-    "title": "Active visual coverage of partially unknown inspection scenes",
+    "title": "Uncertainty-Aware Active Visual Coverage of Partially Unknown Objects",
     "description": "Planned investigation of uncertainty-aware active visual coverage of partially unknown objects.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -432,7 +432,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P05": {
-    "title": "Repeatability of image acquisition and robot pose",
+    "title": "Influence of Humanoid Locomotion and Camera Pose on Visual Acquisition Repeatability",
     "description": "Planned evaluation of humanoid locomotion and camera pose effects on visual acquisition repeatability.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -445,7 +445,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P06": {
-    "title": "Closed-loop quality-controlled image acquisition",
+    "title": "Closed-Loop Quality-Aware Image Acquisition for Autonomous Robotic Inspection",
     "description": "Planned investigation of closed-loop quality-aware image acquisition for autonomous robotic inspection.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -458,7 +458,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P07": {
-    "title": "Evaluation of inspection strategy transfer from simulation to reality",
+    "title": "Closing the Sim-to-Real Gap in Autonomous Humanoid Visual Inspection",
     "description": "Planned evaluation of simulation-to-real transfer in autonomous humanoid visual inspection.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -471,7 +471,7 @@
     "pointsStatus": "not_listed_2024"
   },
   "MSC-RVI-P08": {
-    "title": "Field validation of autonomous versus manual inspection",
+    "title": "Experimental Evaluation of Autonomous Humanoid Robots for Standardized Visual Documentation",
     "description": "Planned experimental evaluation of autonomous humanoids for standardised visual documentation. A manuscript template is available.",
     "status": "Planned article",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -484,7 +484,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-S4D-P01": {
-    "title": "4D semantic tokens for UAV navigation in GNSS-degraded environments",
+    "title": "Semantic 4D Token Attention Maps for Autonomous Navigation of Unmanned Aerial Vehicles in Global Navigation Satellite System-Degraded Environments",
     "description": "UAV navigation architecture for GNSS-degraded environments using persistent semantic 4D tokens, a hierarchical spatiotemporal transformer and risk-, energy- and information-aware planning. The manuscript formalises the model and comparative protocol; confirmatory validation remains pending.",
     "status": "Manuscript draft",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -497,7 +497,7 @@
     "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P01": {
-    "title": "A theoretical model of AIM-ER",
+    "title": "AI-Assisted Music Creation and Emotion Regulation: The AIM-ER Theoretical Framework",
     "description": "Model of the psychological functions of generative AI music creation, focusing on emotion regulation.",
     "status": "Theoretical manuscript; independent review pending",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -506,7 +506,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P02": {
-    "title": "Interviews and thematic analysis",
+    "title": "From Personal Experience to AI-Generated Music: A Qualitative Study Protocol for Emotional Expression and Meaning-Making",
     "description": "Qualitative study of experiences and personal interpretations of AI-assisted music creation.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -515,7 +515,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P03": {
-    "title": "Episode-based survey",
+    "title": "Motivations and Psychological Functions of AI-Assisted Music Creation: An Episode-Anchored Survey Protocol",
     "description": "Study of psychological functions of individual AI-assisted music creation episodes.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -524,7 +524,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P04": {
-    "title": "Emotional expression and alexithymia",
+    "title": "Alexithymia and Emotional Expression in AI-Assisted Music Creation: Expressive Scaffolding and Emotional Clarity",
     "description": "Study of emotional expression and alexithymia in relation to AI-assisted music creation.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -533,7 +533,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P05": {
-    "title": "Validation of AI-MRFS",
+    "title": "Development and Validation of the AI-Music Regulation Functions Scale: A Prospective Psychometric Protocol",
     "description": "Development and validation of AI-MRFS, a measure of psychological functions of AI-assisted music creation.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -542,7 +542,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P06": {
-    "title": "Diary study of avoidance and interference",
+    "title": "Session-Specific Avoidance, Brooding and Subsequent Activity Interference in AI-Assisted Music Creation",
     "description": "Study of avoidance and interference with daily functioning in AI-assisted music creation.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -551,7 +551,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P07": {
-    "title": "Affect dynamics using ecological momentary assessment",
+    "title": "Emotional Dynamics of AI-Assisted Music Creation in Everyday Life: A Prospective Ecological Momentary Assessment Protocol",
     "description": "Study of affective dynamics associated with AI-assisted music creation.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -560,7 +560,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P08": {
-    "title": "Agency and psychological ownership",
+    "title": "Creative Agency and Psychological Ownership in Human–AI Music Co-Creation: Separating Decision Authority from Execution",
     "description": "Study of agency and psychological ownership in AI-assisted music co-creation.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -569,7 +569,7 @@
     "pointsStatus": "venue_not_publicly_confirmed"
   },
   "MSC-MUS-P09": {
-    "title": "Understanding autobiographical experiences",
+    "title": "Musical versus Visual Externalization: A Prospective Randomized Study of Perceived Event-Specific Self-Understanding",
     "description": "Study of the role of AI-assisted music creation in understanding personal autobiographical experiences.",
     "status": "Research protocol in preparation",
     "nextStep": "Review the next protocol and validation milestone in the project plan.",
@@ -601,7 +601,7 @@
     "journal": "IEEE Access",
     "ministerialPoints": 100,
     "pointsStatus": "historical_2024",
-    "title": "Energy-aware adaptive multimodal inference"
+    "title": "Energy-Constrained Adaptive Sensor Selection for RGB and Thermal Perception"
   },
   "MSC-RGBT-P08": {
     "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
@@ -614,7 +614,7 @@
     "journal": "Information Fusion",
     "ministerialPoints": 200,
     "pointsStatus": "historical_2024",
-    "title": "Uncertainty-aware RGB–thermal registration"
+    "title": "Propagating Spatiotemporal Calibration Uncertainty into RGB and LWIR Detection Risk"
   },
   "MSC-HUM-P01": {
     "title": "The Leftover Screw Paradox: When Does an Operation-Specific Check Pay for Itself?",
@@ -687,28 +687,28 @@
     "nextStep": "See T03 in the project roadmap for the next task."
   },
   "MSC-PAIN-P04": {
-    "title": "Correction of facts and moral norms: a conditional meta-analysis",
+    "title": "Factual Correction, Moral Reactance, and Behavioral Consequences: A Secondary-Evidence Meta-Analytic Programme",
     "status": "Qualitative synthesis protocol; conditional meta-analysis · T01: in progress",
     "journal": "To be determined",
     "description": "Synthesis of research on factual updating, moral norms and behavioural change after information correction. Meta-analysis depends on effect comparability.",
     "nextStep": "See T01 in the project roadmap for the next task."
   },
   "MSC-PAIN-P05": {
-    "title": "Neuroscientific explanations of harm and limits of reverse inference",
+    "title": "Threat, Morality, and Religious Cognition: Neurobiological Convergence Without Reverse Inference",
     "status": "Critical synthesis draft · T01: in progress",
     "journal": "To be determined",
     "description": "Critical neuroscience synthesis distinguishing anticipatory fear, moral evaluation, punishment decisions and religious meaning, with a reverse-inference audit.",
     "nextStep": "See T01 in the project roadmap for the next task."
   },
   "MSC-HRI-P05": {
-    "title": "Benchmark for multimodal HRI safety prediction",
+    "title": "ARC-HRI Benchmark: A Multimodal Predictive Safety Dataset and Evaluation Protocol for Human-Humanoid Interaction",
     "status": "Conditional pre-pilot project",
     "journal": "To be determined",
     "description": "Conditional benchmark of multimodal safety-related perception, prediction and decision-making in human–humanoid interaction under distribution shift.",
     "nextStep": "Review the existing evidence and protocol, then prepare task T02 in the project plan."
   },
   "MSC-HRI-P06": {
-    "title": "Real-to-sim digital twin validation for humanoid safety",
+    "title": "Real-to-Sim Digital Twin Validation for Reproducible Humanoid Safety Evaluation",
     "status": "Conditional pre-pilot project",
     "journal": "To be determined",
     "description": "Conditional evaluation of preservation of safety observables and comparative conclusions in matched physical and simulated Unitree G1 trials.",
@@ -729,7 +729,7 @@
     "journal": "To be determined"
   },
   "MSC-NDD-P05": {
-    "title": "Mouse movement dynamics as candidate digital behavioural biomarkers of neurodevelopmental disorders",
+    "title": "Mouse Movement Dynamics as Candidate Digital Behavioral Biomarkers of Neurodevelopmental Disorders",
     "description": "Study design assessing incremental validity of cursor trajectory features beyond conventional neuropsychological measures in distinguishing ADHD, ASD and DCD.",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "status": "Methodological design; no empirical data",
@@ -743,7 +743,7 @@
     "journal": "To be determined"
   },
   "MSC-AAL-P06": {
-    "title": "Autonomia użytkownika, zaufanie i obciążenie opiekuna przy eskalacji alarmów AAL",
+    "title": "User autonomy, trust and caregiver burden in AAL alarm escalation",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T2: to be verified",
     "nextStep": "See T2 in the project roadmap for the next task.",
@@ -751,47 +751,47 @@
     "ministerialPoints": null
   },
   "MSC-AAL-P08": {
-    "title": "Pamięć prospektywna po przerwaniu zadania: przypomnienia kontekstowe wobec czasowych",
+    "title": "Prospective memory after task interruption: contextual versus time-based reminders",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T04: awaiting prerequisites",
+    "status": "T04: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T04 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AD-P01": {
-    "title": "Cyfrowe wspomaganie pamięci epizodycznej i prospektywnej osób z chorobą Alzheimera",
+    "title": "Digital support for episodic and prospective memory in people with Alzheimer's disease",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ADHD-P06": {
-    "title": "Synergia EEG, mimiki i zachowania w pomiarze recovery",
+    "title": "Synergy of EEG, facial behaviour and task behaviour in measuring recovery to regulation",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T1: to be verified",
+    "status": "T1: to be verified",
     "nextStep": "See T1 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ADHD-P08": {
-    "title": "Podłużny transfer uczenia regulacji poza grę",
+    "title": "Longitudinal transfer of learned regulation beyond the game",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T03: in progress",
+    "status": "T03: in progress",
     "nextStep": "See T03 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ADHD-P09": {
-    "title": "Odporność ekologiczna pomiaru recovery między urządzeniami i kontekstami",
+    "title": "Ecological robustness of recovery measurements across devices and contexts",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T05: awaiting prerequisites",
+    "status": "T05: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T05 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ANX-P01": {
-    "title": "Nasilenie objawów lękowych a elastyczność poznawcza i strategie podejmowania decyzji w warunkach niepewności",
+    "title": "Anxiety symptom severity, cognitive flexibility and decision-making strategies under uncertainty",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -799,15 +799,15 @@
     "ministerialPoints": null
   },
   "MSC-APH-P02": {
-    "title": "Adaptacyjny trening nazywania obiektów u osób z afazją anomiczną",
+    "title": "Adaptive object-naming training for people with anomic aphasia",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AR-P16": {
-    "title": "Paradoks emocjonalnej adaptacji: ochrona przed dyskomfortem a tolerancja frustracji",
+    "title": "The paradox of emotional adaptation: protection from discomfort versus frustration tolerance",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T05: in progress",
     "nextStep": "See T05 in the project roadmap for the next task.",
@@ -815,7 +815,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P24": {
-    "title": "Długotrwałe używanie agenta jako regulatora emocji a własne strategie samoregulacji",
+    "title": "Long-term use of an agent as an emotion regulator and individual self-regulation strategies",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -823,7 +823,7 @@
     "ministerialPoints": null
   },
   "MSC-ATTACH-P05": {
-    "title": "Informacyjne braki danych i nieregularne interwały pomiaru przywiązania",
+    "title": "Informative missingness and irregular measurement intervals in attachment assessment",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T02 in the project roadmap for the next task.",
@@ -831,7 +831,7 @@
     "ministerialPoints": null
   },
   "MSC-ATTACH-P06": {
-    "title": "Rozdzielność bliskości i autonomii w różnych kontekstach",
+    "title": "Distinctness of closeness and autonomy across contexts",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -839,7 +839,7 @@
     "ministerialPoints": null
   },
   "MSC-CR-P11": {
-    "title": "Komputacyjny benchmark jakości argumentów i retoryki LLM",
+    "title": "A computational benchmark of LLM argument quality and rhetoric",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -847,7 +847,7 @@
     "ministerialPoints": null
   },
   "MSC-CR-P12": {
-    "title": "Transfer odporności poznawczej między dziedzinami",
+    "title": "Cross-domain transfer of cognitive resilience",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -855,7 +855,7 @@
     "ministerialPoints": null
   },
   "MSC-EEG-P01": {
-    "title": "Kandydat: publikacja metod oprogramowania EEG Neurolyze",
+    "title": "Candidate methods paper on EEG Neurolyze software",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -863,7 +863,7 @@
     "ministerialPoints": null
   },
   "MSC-EEG-P02": {
-    "title": "Kandydat: walidacja techniczna urządzeń EEG w EEG Neurolyze",
+    "title": "Candidate technical validation paper on EEG devices in EEG Neurolyze",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -871,15 +871,15 @@
     "ministerialPoints": null
   },
   "MSC-EYE-P02": {
-    "title": "Selektor jakości gaze przy zmianie telefonu i warunków",
+    "title": "Gaze quality selection across smartphones and conditions",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-EYE-P03": {
-    "title": "Zgodność klasyfikacji regionów spojrzenia w mobilnej grze 2D przy zmianie warunków",
+    "title": "Agreement in gaze-region classification in a 2D mobile game across conditions",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -887,7 +887,7 @@
     "ministerialPoints": null
   },
   "MSC-EYE-P04": {
-    "title": "Kiedy adaptacyjny interfejs powinien podpowiadać? Ostrożna adaptacja 2D oparta na jakości spojrzenia",
+    "title": "When should an adaptive interface provide hints? Cautious gaze-quality-based adaptation in 2D",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -895,7 +895,7 @@
     "ministerialPoints": null
   },
   "MSC-FAT-P01": {
-    "title": "Dynamika zmęczenia poznawczego a efektywność uwagi podtrzymywanej i kontrola wykonawcza u młodych dorosłych",
+    "title": "Cognitive fatigue dynamics, sustained attention performance and executive control in young adults",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -903,7 +903,7 @@
     "ministerialPoints": null
   },
   "MSC-INTERO-P01": {
-    "title": "Świadomość interoceptywna i aleksytymia jako korelaty trudności w regulacji emocji u osób dorosłych",
+    "title": "Interoceptive awareness and alexithymia as correlates of emotion regulation difficulties in adults",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -913,7 +913,7 @@
   "MSC-IRT-P03": {
     "title": "Quality-Aware Multimodal Latent Trait Estimation under Sensor Uncertainty",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -921,7 +921,7 @@
   "MSC-IRT-P04": {
     "title": "Dynamic State-Space Item Response Models for Cognitive State Estimation",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -929,7 +929,7 @@
   "MSC-IRT-P06": {
     "title": "Cross-Interface Calibration and Adaptive Cognitive Assessment in Extended Reality",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility of the proposed research.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -937,13 +937,13 @@
   "MSC-IRT-P08": {
     "title": "Uncertainty- and Cognitive-State-Aware Sequential Optimization for Adaptive Testing",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility of the proposed research.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-MGR-P01": {
-    "title": "Nasilenie objawów pourazowych a deklarowane korzystanie z generatywnej AI do wsparcia emocjonalnego: badanie przekrojowe",
+    "title": "Post-traumatic symptom severity and self-reported use of generative AI for emotional support: a cross-sectional study",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -951,23 +951,23 @@
     "ministerialPoints": null
   },
   "MSC-NDD-P03": {
-    "title": "Niezgodności między obserwatorami jako informacja zależna od kontekstu",
+    "title": "Inter-rater discrepancies as context-dependent information",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-NDD-P04": {
-    "title": "Triangulacja ocen rodziców i nauczycieli",
+    "title": "Triangulation of parent and teacher ratings",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-PAIN-P08": {
-    "title": "Rozbieżność aktualizacji faktów i norm moralnych",
+    "title": "Divergence between factual and moral-norm updating",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -975,7 +975,7 @@
     "ministerialPoints": null
   },
   "MSC-PAIN-P09": {
-    "title": "Polityki decyzyjne zależne od odpowiedzialności sprawcy",
+    "title": "Decision policies contingent on perpetrator responsibility",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -983,7 +983,7 @@
     "ministerialPoints": null
   },
   "MSC-PAIN-P10": {
-    "title": "Otwarty audyt błędów wnioskowania odwrotnego w neurokognicji",
+    "title": "An open audit of reverse inference errors in neurocognition",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -991,79 +991,79 @@
     "ministerialPoints": null
   },
   "MSC-SAPIENS-P01": {
-    "title": "Reakcje psychologiczne na ucieleśnioną autonomię humanoida",
+    "title": "Psychological responses to embodied humanoid autonomy",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-SAPIENS-P02": {
-    "title": "Walidacja miary postrzeganej sprawczości humanoida",
+    "title": "Validation of a measure of perceived humanoid agency",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-SAPIENS-P03": {
-    "title": "Odbiór zachowania humanoida na nagraniu wideo",
+    "title": "Perception of humanoid behaviour in video recordings",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-STROKE-P02": {
-    "title": "Cyfrowe wspomaganie treningu zaniedbywania stronnego po udarze z wykorzystaniem eye trackingu",
+    "title": "Digital support for post-stroke unilateral spatial neglect training using eye tracking",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-SYNC-P04": {
-    "title": "Przedziały niepewności synchronizacji smartfon–EEG przy dryfie i utracie pakietów",
+    "title": "Uncertainty intervals for smartphone–EEG synchronisation under clock drift and packet loss",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T02: awaiting prerequisites",
+    "status": "T02: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T02 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-TRUST-P01": {
-    "title": "Kalibracja polegania na wskazówkach AI w ekranie 2D, XR i symulowanym humanoidzie",
+    "title": "Calibration of reliance on AI guidance across 2D displays, XR and simulated humanoids",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T02: to be verified",
+    "status": "T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ZAH-P02": {
-    "title": "Dwuwymiarowa mapa doliny niesamowitości: realizm wyglądu i naturalność zachowania",
+    "title": "A two-dimensional map of the uncanny valley: appearance realism and behavioural naturalness",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ZAH-P03": {
-    "title": "Błędy predykcji społecznej i asymetria niedopasowania wyglądu i zachowania",
+    "title": "Social prediction errors and asymmetry of appearance–behaviour mismatch",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ZAH-P04": {
-    "title": "Odbiór rzeczywistych zachowań osób neuroróżnorodnych po przeniesieniu na syntetyczne awatary",
+    "title": "Perception of real neurodivergent behaviour transferred to synthetic avatars",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AR-P01": {
-    "title": "Adaptacja zagęszczenia informacji HUD a błędy zadaniowe w AR",
+    "title": "Adaptive HUD information density and task errors in AR",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1071,7 +1071,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P02": {
-    "title": "Frustracja i dekoncentracja w procedurach manualnych AR",
+    "title": "Frustration and distraction in AR-guided manual procedures",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1079,7 +1079,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P03": {
-    "title": "Opóźnienie renderowania AR a dyskomfort okulomotoryczny",
+    "title": "AR rendering latency and oculomotor discomfort",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1087,7 +1087,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P04": {
-    "title": "Grounding przestrzenny obiektów w instrukcjach AR na podstawie VLM",
+    "title": "Vision-language-model-based spatial grounding of objects in AR instructions",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1095,7 +1095,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P05": {
-    "title": "Weryfikacja poprawności sekwencji manualnej w AR na podstawie dowodów wizualnych",
+    "title": "Visual evidence-based verification of manual task sequences in AR",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1103,7 +1103,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P06": {
-    "title": "Współdzielenie uwagi i komunikacja człowiek-agent w AR",
+    "title": "Joint attention and human–agent communication in AR",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1111,15 +1111,15 @@
     "ministerialPoints": null
   },
   "MSC-AAL-P07": {
-    "title": "Pomoc przestrzenna AR wobec interfejsu 2D w wykonywaniu bezpiecznych czynności domowych",
+    "title": "Spatial AR assistance versus a 2D interface for safe household activities",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ADHD-P04": {
-    "title": "Transfer regulacji do ucieleśnionej interakcji i AR",
+    "title": "From Screen to Space: Testing Embodied and Augmented-Reality Context Transfer in ARC-ADHD",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Planned manuscript · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1127,7 +1127,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P07": {
-    "title": "Wyprzedzająca predykcja błędów zadaniowych w AR z historii telemetrii",
+    "title": "Anticipatory prediction of task errors in AR from telemetry history",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1135,7 +1135,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P08": {
-    "title": "Adaptacja poziomu wyzwania XR a transfer poprawnego wykonania zadań",
+    "title": "Adaptive XR challenge levels and transfer of successful task performance",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1143,7 +1143,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P09": {
-    "title": "Wykrywanie błądzenia myślami i odzyskiwanie uwagi z EEG i okulografii",
+    "title": "Detecting mind wandering and attention recovery from EEG and oculography",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1151,7 +1151,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P10": {
-    "title": "Adaptacyjne uczenie w VR i odroczona retencja pamięciowa",
+    "title": "Adaptive learning in VR and delayed memory retention",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1159,7 +1159,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P11": {
-    "title": "Metapoznanie w XR: informacja zwrotna o szacowanym obciążeniu",
+    "title": "Metacognition in XR: feedback on estimated workload",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1167,7 +1167,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P12": {
-    "title": "Niepewna informacja zwrotna XR a zgodność samoopisów afektu",
+    "title": "Uncertain XR feedback and agreement in affect self-reports",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T02 in the project roadmap for the next task.",
@@ -1175,7 +1175,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P13": {
-    "title": "Generatywna sztuka interaktywna XR a zadaniowe poczucie sprawczości",
+    "title": "Generative interactive XR art and task-specific sense of agency",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T02 in the project roadmap for the next task.",
@@ -1183,7 +1183,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P14": {
-    "title": "Empatyczny awatar AI adaptujący komunikację do pobudzenia użytkownika",
+    "title": "An empathic AI avatar adapting communication to user arousal",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1191,7 +1191,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P15": {
-    "title": "Adaptacyjna ekspozycja na stresory w XR",
+    "title": "Adaptive exposure to stressors in XR",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1199,7 +1199,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P17": {
-    "title": "Kalibracja niepewności rozpoznania stanu użytkownika a selektywna abstencja adaptatora XR",
+    "title": "Uncertainty calibration in user-state recognition and selective abstention in XR adaptation",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T02 in the project roadmap for the next task.",
@@ -1207,7 +1207,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P18": {
-    "title": "Wyjaśnialna neuroadaptacja XR a zaufanie i immersja",
+    "title": "Explainable XR neuroadaptation, trust and immersion",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1215,7 +1215,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P21": {
-    "title": "Agent XR uczący się preferencji użytkownika w czasie",
+    "title": "An XR agent learning user preferences over time",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1223,7 +1223,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P22": {
-    "title": "Neuroadaptive Social XR z odrębną personalizacją uczestników współpracy",
+    "title": "Neuroadaptive social XR with separate personalisation for collaborators",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1231,7 +1231,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P23": {
-    "title": "Adaptacja poziomu wyzwania XR a dynamika subiektywnego doświadczenia flow",
+    "title": "Adaptive XR challenge levels and the dynamics of subjective flow experience",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T02 in the project roadmap for the next task.",
@@ -1239,7 +1239,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P25": {
-    "title": "Behawioralny koszt wstrzymania adaptacji XR wobec adaptacji statycznej i reaktywnej",
+    "title": "Behavioural cost of withholding XR adaptation versus static and reactive adaptation",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
@@ -1247,15 +1247,15 @@
     "ministerialPoints": null
   },
   "MSC-AR-P26": {
-    "title": "Faza ruchu dłoni a optymalny moment wyświetlania instrukcji w AR",
+    "title": "Hand movement phase and optimal timing of AR instruction display",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AR-P27": {
-    "title": "Odporność adaptacyjnego HUD na błędy estymacji obciążenia poznawczego",
+    "title": "Robustness of adaptive HUDs to cognitive workload estimation errors",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1263,7 +1263,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P28": {
-    "title": "Wyprzedzające wykrywanie ryzyka błędu manipulacji z kinematyki dłoni i VLM",
+    "title": "Anticipatory detection of manipulation error risk from hand kinematics and vision-language models",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1271,7 +1271,7 @@
     "ministerialPoints": null
   },
   "MSC-AR-P29": {
-    "title": "Predykcja subiektywnej niepewności decyzji z mikroruchów dłoni, spojrzenia i EEG",
+    "title": "Predicting subjective decision uncertainty from hand micromovements, gaze and EEG",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept · T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
@@ -1279,33 +1279,33 @@
     "ministerialPoints": null
   },
   "MSC-ZAH-P01": {
-    "title": "Wierna rekonstrukcja naturalnych zachowań społecznych na awatarach o różnym stopniu realizmu",
+    "title": "Faithful reconstruction of natural social behaviour on avatars with varying realism",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AGN-P01": {
-    "title": "Kompensacja agnozji wzrokowej przez rozpoznawanie i oznaczanie obiektów w AR",
+    "title": "Compensating for visual agnosia through AR object recognition and labelling",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-STROKE-P01": {
-    "title": "Neurorehabilitacja poznawczo-ruchowa po udarze z wykorzystaniem VR",
+    "title": "Cognitive and motor neurorehabilitation after stroke using VR",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-SYNC-P01": {
-    "title": "Smartphone–EEG Clock Drift and Time-Dependent Self-Regulation Metrics",
+    "title": "Smartphone-EEG Clock Drift and Time-Dependent Self-Regulation Metrics",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1313,7 +1313,7 @@
   "MSC-SYNC-P02": {
     "title": "Uncertain Android Camera Latency in Mobile Gaze-to-Game Alignment",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1321,7 +1321,7 @@
   "MSC-SYNC-P03": {
     "title": "Telemetry Age and Stale-Information Risk in Simulated Humanoid Safety Decisions",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1329,7 +1329,7 @@
   "MSC-AR-P19": {
     "title": "Cross-Cultural Transfer of Affective Models Between Polish and Sri Lankan Contexts",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1337,7 +1337,7 @@
   "MSC-AR-P20": {
     "title": "Counterfactual Evaluation of XR Intervention Policies With Incomplete Interaction Logs",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1345,7 +1345,7 @@
   "MSC-AAL-P01": {
     "title": "Privacy-Aware Fault-Tolerant Edge AI Architecture for Assisted Living",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T05: in progress",
+    "status": "T05: in progress",
     "nextStep": "See T05 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1353,7 +1353,7 @@
   "MSC-AAL-P03": {
     "title": "Lightweight Temporal Anomaly Detection for Smart-Home Activities of Daily Living",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1361,7 +1361,7 @@
   "MSC-AAL-P04": {
     "title": "Safety-Constrained Local Intent Grounding for Ambiguous Smart-Home Commands",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T04: in progress",
+    "status": "T04: in progress",
     "nextStep": "See T04 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1369,7 +1369,7 @@
   "MSC-AAL-P05": {
     "title": "Continual Routine Learning Under Drift and Missing Smart-Home Events",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T02: to be verified",
+    "status": "T02: to be verified",
     "nextStep": "See T02 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1377,7 +1377,7 @@
   "MSC-POLICY-P01": {
     "title": "Cost-Calibrated Selective Abstention Across XR, Smart Homes and Simulated HRI",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T02: in progress",
+    "status": "T02: in progress",
     "nextStep": "See T02 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1385,15 +1385,15 @@
   "MSC-POLICY-P02": {
     "title": "Intervention-Induced Missingness Bias in Closed-Loop Multimodal Systems",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AAL-P09": {
-    "title": "A Privacy–Utility Frontier for Temporal Coarsening of Smart-Home Events",
+    "title": "A Privacy-Utility Frontier for Temporal Coarsening of Smart-Home Events",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1401,7 +1401,7 @@
   "MSC-AAL-P10": {
     "title": "Identifiability-Aware Minimal Sensor Sets for Reliable ADL Monitoring",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1409,7 +1409,7 @@
   "MSC-AGENT-P01": {
     "title": "Causal Event Provenance and TOCTOU Failures in Asynchronous Assistive Agents",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T03: to be verified",
+    "status": "T03: to be verified",
     "nextStep": "See T03 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1417,7 +1417,7 @@
   "MSC-AAL-P11": {
     "title": "Selective Resident Attribution Under Unidentifiable Multi-Occupant ADL Signals",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
@@ -1425,37 +1425,37 @@
   "MSC-APH-P01": {
     "title": "Uncertainty-Aware Multimodal AI for Communication Support in Aphasia",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AGN-P02": {
     "title": "Selective Face Identity Assistance for People with Prosopagnosia",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Selective face identity assistance for people with prosopagnosia. The draft specifies a hypothesis, a benchmark design with known and unknown identities, error measures, and a preliminary analysis and simulation plan. Dedicated benchmark results are unavailable.",
+    "status": "Protocol not frozen; dedicated validation pending",
+    "nextStep": "Verify literature, novelty and data availability; freeze the protocol and prepare a dedicated simulation for comparison at matched coverage.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ZAH-P06": {
     "title": "Predicting Social Uncanniness from Appearance, Motion and Contextual Expectation",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: in progress",
+    "status": "T01: in progress",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-AD-P02": {
-    "title": "Robot asystujący osobom z otępieniem w czynnościach życia codziennego",
+    "title": "An assistive robot for people with dementia in activities of daily living",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-HRI-P09": {
-    "title": "Adwersarialne falsyfikowanie reguł predykcyjnego bezpieczeństwa",
+    "title": "Adversarial Falsification of Predictive Safety Fields in Multi-Human Humanoid Interaction",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -1463,7 +1463,7 @@
     "ministerialPoints": null
   },
   "MSC-HRI-P10": {
-    "title": "Wpływ opóźnienia telemetrii na błędną pewność oceny ryzyka w HRI humanoida",
+    "title": "Telemetry Staleness and False Confidence in Predictive Humanoid Interaction Risk",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
     "status": "Research concept",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
@@ -1471,65 +1471,65 @@
     "ministerialPoints": null
   },
   "MSC-HUM-P02": {
-    "title": "Problem zaginionej skarpetki",
+    "title": "The Missing Sock Problem: Optimization of Pair Matching under Incomplete Information",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: awaiting prerequisites",
+    "status": "T01: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-HUM-P03": {
-    "title": "Czy instrukcja montażu jest stratą czasu?",
+    "title": "To Read or Not to Read: Optimization of Instruction Consultation in Assembly Processes",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: awaiting prerequisites",
+    "status": "T01: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-HUM-P04": {
-    "title": "Nauka o produktywnym bałaganie",
+    "title": "The Engineering of Disorder: Can a Messy Assembly Workstation Be More Efficient?",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: awaiting prerequisites",
+    "status": "T01: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-HUM-P05": {
-    "title": "Paradoks leniwego robota",
+    "title": "The Lazy Robot Paradox: Strategic Inactivity in Automated Assembly Systems",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: awaiting prerequisites",
+    "status": "T01: awaiting prerequisites",
     "nextStep": "After the prerequisites are met, see T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-RVI-P09": {
-    "title": "Czy operator rozpozna fałszywie zakończoną misję inspekcji robota dzięki ujawnieniu dowodów?",
+    "title": "Detecting False Mission Completion from Robot Inspection Evidence: An Operator-Centered Study",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-S4D-P02": {
-    "title": "Kalibracja niepewności lokalizacji drona przy degradacji GNSS i zmianie środowiska",
+    "title": "Calibration of UAV Localization Uncertainty under GNSS Degradation and Environmental Shift",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-S4D-P03": {
-    "title": "Trwałość tokenów semantycznych 4D UAV podczas równoczesnej degradacji sensorów",
+    "title": "Persistence of Semantic 4D Tokens under Joint Sensor and GNSS Degradation in UAV Navigation",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold",
+    "status": "",
     "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-ZAH-P05": {
-    "title": "Czy ludzkie zachowanie mechanicznego robota zwiększa akceptację czy poczucie niesamowitości?",
+    "title": "Human-Like Social Motion in Mechanically Embodied Robots: Benefit or Uncanny Mismatch?",
     "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "Concept or work on hold · T01: to be verified",
+    "status": "T01: to be verified",
     "nextStep": "See T01 in the project roadmap for the next task.",
     "journal": "To be determined",
     "ministerialPoints": null

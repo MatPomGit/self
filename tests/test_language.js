@@ -132,6 +132,12 @@ assert.equal(new Set(progress.map(x => x.id)).size, progress.length);
 assert.ok(progress.every(paper => Number.isFinite(paper.progress) && paper.progress >= 0 && paper.progress <= 100), 'Every manuscript has an estimated percentage');
 for (const id of ['MSC-AR-P01', 'MSC-IRT-P03', 'MSC-SYNC-P01', 'MSC-AD-P02', 'MSC-EDU-P01']) assert.ok(progress.some(paper => paper.id === id), id);
 for (const paper of en.translateManuscripts(progress, manuscriptTranslations)) {
+  const original = progress.find(entry => entry.id === paper.id);
+  assert.equal(paper.title, manuscriptTranslations[paper.id].title);
+  assert.ok(original.title.trim() && paper.title.trim());
+  assert.notEqual(paper.title, original.title, `Localised title required for ${paper.id}`);
+  assert.equal(paper.progress, original.progress);
+  assert.equal(paper.status, manuscriptTranslations[paper.id].status || original.status);
   assert.equal(paper.description, manuscriptTranslations[paper.id].description);
   assert.equal(paper.nextStep, manuscriptTranslations[paper.id].nextStep);
   assert.ok(paper.description.trim() && paper.nextStep.trim());
@@ -139,5 +145,8 @@ for (const paper of en.translateManuscripts(progress, manuscriptTranslations)) {
 const missing = { ...manuscriptTranslations };
 delete missing[progress[0].id];
 assert.throws(() => en.translateManuscripts(progress, missing), /mismatch|Missing/);
+
+const missingTitle = { ...manuscriptTranslations, [progress[0].id]: { ...manuscriptTranslations[progress[0].id], title: '' } };
+assert.throws(() => en.translateManuscripts(progress, missingTitle), /Missing translation/);
 
 console.log('[DONE] Bilingual wheel, translations, project identity and manuscript data: PASS');
