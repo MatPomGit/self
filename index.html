@@ -512,7 +512,7 @@
       </section>
     </main>
 
-    <footer><span>dr inż. Mateusz Pomianek · Politechnika Rzeszowska</span><span class="site-version" aria-label="Wersja strony 1.2.21">v1.2.21</span></footer>
+    <footer><span>dr inż. Mateusz Pomianek · Politechnika Rzeszowska</span><span class="site-version" aria-label="Wersja strony 1.2.22">v1.2.22</span></footer>
   </div>
 
   <script src="docs/assets/js/site-i18n.js"></script>
@@ -798,7 +798,10 @@
         const sections=document.createDocumentFragment();
         const list=document.createElement('ol');list.className='manuscript-list';
         const members=entries.slice();
-        members.sort((a,b)=>a.project.localeCompare(b.project)||a.id.localeCompare(b.id)).forEach(entry=>{
+        members.sort((a,b)=>{
+          const progress=entry=>Number.isFinite(entry.progress)?entry.progress:-1;
+          return progress(b)-progress(a)||a.project.localeCompare(b.project)||a.id.localeCompare(b.id);
+        }).forEach(entry=>{
           const item=document.createElement('li');
           const title=makeElement('strong','manuscript-title',entry.title);
           const project=makeElement('div','manuscript-project');
