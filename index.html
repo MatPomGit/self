@@ -797,12 +797,19 @@
         const intro=makeElement('p','',en?'Progress is an approximate editorial estimate based on available project stages, not a measured result.':'Postęp jest orientacyjnym szacunkiem redakcyjnym na podstawie dostępnych etapów prac, a nie wynikiem pomiaru.');
         const sections=document.createDocumentFragment();
         const list=document.createElement('ol');list.className='manuscript-list';
+        // Generic catalogue labels add no information to the work-in-progress list.
+        const genericStatuses=new Set(en
+          ? ['Planned article','Planned manuscript','Planned','In progress','Research concept','Prospective study']
+          : ['Planowany artykuł','Planowany manuskrypt','Planowany','W realizacji','Koncepcja badawcza','Projekt prospektywny']);
         const members=entries.slice();
         members.sort((a,b)=>{
           const progress=entry=>Number.isFinite(entry.progress)?entry.progress:-1;
           return progress(b)-progress(a)||a.project.localeCompare(b.project)||a.id.localeCompare(b.id);
         }).forEach(entry=>{
           const item=document.createElement('li');
+          const statusParts=(entry.status||'').split(' · ');
+          if(genericStatuses.has(statusParts[0]))statusParts.shift();
+          const status=statusParts.join(' · ');
           const title=makeElement('strong','manuscript-title',entry.title);
           const project=makeElement('div','manuscript-project');
           const projectUrl=safeHttpsUrl(entry.projectUrl);
@@ -820,10 +827,10 @@
           const track=makeElement('div','manuscript-track');
           const bar=document.createElement('progress');bar.max=100;bar.value=entry.progress;
           bar.setAttribute('aria-label',tr('Szacunkowy postęp: ')+entry.title);
-          if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{bar.removeAttribute('value');track.append(bar,makeElement('span','manuscript-percent',(entry.status?entry.status+' · ':'')+(en?'Progress not estimated':'Postęp nieoszacowany')));}
+          if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{bar.removeAttribute('value');track.append(bar,makeElement('span','manuscript-percent',en?'Progress not estimated':'Postęp nieoszacowany'));}
           const heading=makeElement('div','manuscript-heading');
           heading.append(title,track);
-          meta.append(project);if(entry.status)meta.append(makeElement('div','manuscript-status',entry.status));if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
+          meta.append(project);if(status)meta.append(makeElement('div','manuscript-status',status));if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
           if(!entry.description)description.hidden=true;
           item.append(heading,meta,description);list.append(item);
         });
