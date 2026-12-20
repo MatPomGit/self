@@ -268,7 +268,7 @@ class ThemeTests(unittest.TestCase):
         self.assertIn('.manuscript-next{font-size:inherit;line-height:inherit;', HTML)
 
     def test_version(self):
-        self.assertIn("v1.2.21", HTML)
+        self.assertIn('<span class="site-version" aria-label="Wersja strony 1.2.22">v1.2.22</span>', HTML)
 
 
 if __name__ == "__main__":
