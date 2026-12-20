@@ -19,10 +19,10 @@ async function check(language) {
   const target = new Element('div');
   const en = language === 'en';
   const rows = [
-    {id:'B',project:'aaa',title:'Unknown',progress:null,status:en?'Planned article':'Planowany artykuł',description:'D',nextStep:'N'},
+    {id:'B',project:'aaa',title:'Unknown',progress:null,status:'',description:'D',nextStep:'N'},
     {id:'A',project:'aaa',title:'Known',progress:40,status:en?'Planned manuscript · T01: awaiting prerequisites':'Planowany manuskrypt · T01: oczekuje na spełnienie warunków',description:'D',nextStep:'N'},
     {id:'C',project:'zzz',title:'High',progress:85,status:en?'Manuscript draft':'Manuskrypt roboczy',description:'D',nextStep:'N'},
-    {id:'D',project:'zzz',title:'Tie',progress:40,status:en?'Research concept · T02: to be verified':'Koncepcja badawcza · T02: do weryfikacji',description:'D',nextStep:'N'},
+    {id:'D',project:'zzz',title:'Tie',progress:40,status:en?'T02: to be verified':'T02: do weryfikacji',description:'D',nextStep:'N'},
     {id:'E',project:'aaa',title:'Zero',progress:0,status:en?'On hold (optional)':'Wstrzymany (opcjonalny)',description:'D',nextStep:'N'}
   ];
   const document = {
