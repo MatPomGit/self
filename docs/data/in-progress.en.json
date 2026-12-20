@@ -760,9 +760,9 @@
   },
   "MSC-AD-P01": {
     "title": "Digital support for episodic and prospective memory in people with Alzheimer's disease",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Comparison of personalized cues and neutral reminders for prospective memory. The procedure, SAP, reported GLMM calibration (89.17% power at N=60) and sensitivity analysis are drafted. No clinical data have been collected.",
+    "status": "GLMM calibration; protocol not frozen",
+    "nextStep": "Obtain the T01 decision, verify caregiver and missingness assumptions, complete the protocol and clinical eligibility criteria.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -800,9 +800,9 @@
   },
   "MSC-APH-P02": {
     "title": "Adaptive object-naming training for people with anomic aphasia",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Adaptive semantic and phonological cue selection for naming training. The hypothesis, SAP and literature review are drafted; reported GLMM power at N=60 is 90.11%. The available E1.21 screening lacks final validation.",
+    "status": "GLMM calibration and sensitivity; E1.21 screening incomplete",
+    "nextStep": "Complete E1.21 scenario validation, agree on delayed assessment, speech-language assessment and the protocol.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -912,33 +912,33 @@
   },
   "MSC-IRT-P03": {
     "title": "Quality-Aware Multimodal Latent Trait Estimation under Sensor Uncertainty",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
+    "description": "Mixture likelihood for gaze measurements incorporating sensor quality and missing observations in latent trait estimation. RMSE and comparison models at matched item budgets are defined. No benchmark has been run.",
+    "status": "Fusion model specified; benchmark not run",
+    "nextStep": "Verify literature and mixture identifiability; prepare the corruption generator and comparison models.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-IRT-P04": {
     "title": "Dynamic State-Space Item Response Models for Cognitive State Estimation",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the first feasibility and methodology milestone in the project roadmap.",
+    "description": "Dynamic IRT model separating stable ability from a transient AR(1) state. Anchored parameters, online filtering, state RMSE and EAP comparators are defined. Trait-state separability still requires simulation.",
+    "status": "AR(1) model; identifiability unverified",
+    "nextStep": "Build a simulator and compare state recovery across session lengths, persistence and item information.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-IRT-P06": {
     "title": "Cross-Interface Calibration and Adaptive Cognitive Assessment in Extended Reality",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility of the proposed research.",
+    "description": "Partial pooling of item difficulty shifts for calibration transfer between 2D and XR with limited observations. DIF comparators, held-out log loss and a counterbalanced design are specified. Interface equivalence remains unverified.",
+    "status": "2D/XR calibration method; no benchmark",
+    "nextStep": "Design a simulation across DIF types and compare pooled, separate and partially pooled calibration.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-IRT-P08": {
     "title": "Uncertainty- and Cognitive-State-Aware Sequential Optimization for Adaptive Testing",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility of the proposed research.",
+    "description": "CAT item selection maximizing expected posterior variance reduction under time and workload constraints. Comparators, pause actions and evaluation of all initiated tests are specified. No validated implementation for this study was found.",
+    "status": "Item selection policy; benchmark not run",
+    "nextStep": "Implement the policy and shared test banks; compare Fisher, information-per-time and engagement-aware selection.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1016,9 +1016,9 @@
   },
   "MSC-STROKE-P02": {
     "title": "Digital support for post-stroke unilateral spatial neglect training using eye tracking",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Gaze-adaptive cues for spatial neglect training. The draft specifies an independent uncued task, analysis plan and GLMM calibration (reported power 88.13% at N=120). The generator does not model a separate transfer stage.",
+    "status": "GLMM calibration; transfer and protocol require refinement",
+    "nextStep": "Agree on clinical eligibility, eye-tracking qualification and the transfer model; verify sensitivity scenarios before freezing the protocol.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1288,17 +1288,17 @@
   },
   "MSC-AGN-P01": {
     "title": "Compensating for visual agnosia through AR object recognition and labelling",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Comparison of spatial AR and 2D screen cues for object selection. The draft includes a hypothesis, SAP, GLMM calibration (reported power 87.64% at N=60) and failure scenarios. Detector qualification and the clinical protocol remain pending.",
+    "status": "GLMM calibration; detector qualification pending",
+    "nextStep": "Verify references, detector and AR registration qualification; agree on failure analysis and clinical eligibility criteria.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-STROKE-P01": {
     "title": "Cognitive and motor neurorehabilitation after stroke using VR",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Dual-task VR training compared with equivalent 2D training. The draft includes a randomized design, cognitive cost operationalization and an ANCOVA plan with reference simulation. The motor non-inferiority margin has not been established.",
+    "status": "ANCOVA plan; joint-outcome validation pending",
+    "nextStep": "Justify the motor non-inferiority margin and build a bivariate simulation of the joint criterion.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1424,9 +1424,9 @@
   },
   "MSC-APH-P01": {
     "title": "Uncertainty-Aware Multimodal AI for Communication Support in Aphasia",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Multimodal communication assistance with intent confirmation. The draft defines interpretation error at matched coverage, a text-only comparator and a scenario-family bootstrap. The reference simulation does not reproduce the target benchmark.",
+    "status": "Protocol not frozen; dedicated benchmark pending",
+    "nextStep": "Verify the intent rubric, references and data rights, freeze coverage and run the dedicated simulation.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1448,9 +1448,9 @@
   },
   "MSC-AD-P02": {
     "title": "An assistive robot for people with dementia in activities of daily living",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Review the literature and feasibility for this research question; assess the distinct contribution and next decision.",
+    "description": "Simulation comparison of three assistance policies for household activities. The draft defines inappropriate intervention risk, missed assistance and a paired contrast. The reference cluster simulation does not model the full policies.",
+    "status": "HRI policy model; dedicated simulation pending",
+    "nextStep": "Verify the needs and safety rubric, then implement a shared scenario generator and the three policies.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
@@ -1512,17 +1512,17 @@
   },
   "MSC-S4D-P02": {
     "title": "Calibration of UAV Localization Uncertainty under GNSS Degradation and Environmental Shift",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
+    "description": "Methodology for assessing UAV localization error-bound coverage under GNSS degradation and environmental shift. Hypotheses, calibration comparators, sequence splits and worst-stratum coverage deficit are specified. No results available.",
+    "status": "Calibration methodology; reference data unverified",
+    "nextStep": "Audit sequence rights, independent reference trajectories and time synchronization; obtain the T01 decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
   "MSC-S4D-P03": {
     "title": "Persistence of Semantic 4D Tokens under Joint Sensor and GNSS Degradation in UAV Navigation",
-    "description": "Research topic listed in the project registry; the stage follows the available metadata.",
-    "status": "",
-    "nextStep": "Verify the protocol and the next research milestone in the source roadmap.",
+    "description": "Study of 4D token lifecycle under joint sensor and GNSS degradation. Four degradation regimes, paired sequence-level contrasts, recovery and stale-token errors are specified. No completed comparisons were found.",
+    "status": "Factorial experiment plan; no results",
+    "nextStep": "Verify novelty against S4D-P01 and access to independent occupancy reference data; obtain the T01 decision.",
     "journal": "To be determined",
     "ministerialPoints": null
   },
