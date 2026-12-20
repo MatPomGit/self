@@ -216,9 +216,8 @@ class ThemeTests(unittest.TestCase):
         self.assertNotIn("tel. +48 17 865 14 81", contact.group(0))
         self.assertNotIn("E-mail i telefon", HTML)
         self.assertIn('>E-mail</text>', HTML)
-        archive = (ROOT / "docs/archive/index_previous_20261030.html").read_text(encoding="utf-8")
         translations = (ROOT / "docs/assets/js/site-i18n.js").read_text(encoding="utf-8")
-        for page in (HTML, archive, translations):
+        for page in (HTML, translations):
             self.assertNotIn("17 865 14 81", page)
 
     def test_contact_links_have_icons(self):

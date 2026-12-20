@@ -11,7 +11,6 @@ aktualnych plików dla studentów jest `files/`.
 | `docs/PROJECTS.md` | Instrukcja edycji kart i podglądów projektów |
 | `docs/data/about.json` | Pełny opis osoby i pracy badawczej, po polsku (`pl`) i angielsku (`en`) |
 | `docs/assets/`, `docs/data/`, `docs/images/` | Zasoby techniczne, dane i obrazy (w tym `docs/data/papers.md`) |
-| `docs/archive/` | Archiwalne warianty witryny |
 | `files/index.html` | Automatycznie uzupełniany przy budowaniu katalog; domyślnie aktualne PDF |
 | `files/psychoinformatyka/index.html` | Strona psychoinformatyki |
 | `files/informatyka-poznawcza/index.html` | Strona informatyki poznawczej |

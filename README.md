@@ -14,7 +14,6 @@ Osobista strona naukowa i dydaktyczna publikowana przez GitHub Pages.
 | `docs/assets/` | Style i skrypty strony |
 | `docs/data/` | Dane badań, projektów i publikacji oraz `papers.md` |
 | `docs/images/` | Grafiki i portret |
-| `docs/archive/` | Archiwalne wersje strony |
 | `scripts/` | Przygotowanie i kontrola materiałów |
 | `tests/` | Testy regresyjne Python/JavaScript |
 | `.github/workflows/restore-original-pages.yml` | Walidacja i publikacja GitHub Pages |
