@@ -2,6 +2,8 @@
 
 **Wersja:** 1.0.0 · **Data:** 2026-11-12 · **Zadanie:** [#138](https://github.com/MatPomGit/self/issues/138) · **Audyt:** [PR #139](https://github.com/MatPomGit/self/pull/139)
 
+> **Dokument historyczny.** Opisuje stan i rekomendacje z 12.11.2026, sprzed późniejszych porządków. Katalog `docs/consolidated/` został usunięty, a aktualne mapowanie archiwum i publikacji opisuje [FILES_ARCHIVE_POLICY.md](FILES_ARCHIVE_POLICY.md).
+
 ## Cel i podstawa dowodowa
 
 Zmniejszyć powtarzanie treści **bez utraty informacji, danych, tabel ani bibliografii**. Audyt objął 69 plików PDF/DOCX/ODT (40 dokumentów logicznych po wstępnej normalizacji formatów). Dane pochodzą z raportów `overlap.json`, `comparison.json`, `semantic_triage.json` i `claim_evidence.json` wygenerowanych w ramach Issue #138, w tym z przebiegów [43067247808](https://github.com/MatPomGit/self/actions/runs/43067247808) i [43076300091](https://github.com/MatPomGit/self/actions/runs/43076300091).
@@ -97,7 +99,7 @@ Tych trzech grup **nie rekomenduje się łączyć z powodu samej redundancji**. 
 **Na teraz dwa scalenia główne: A1 i A2.** Pozostałe raporty należy zachować osobno do czasu nowego, merytorycznego porównania. Docelowo wynik A1+A2 zmniejszyłby 40 dokumentów logicznych do **38**, bez liczenia późniejszych zmian wariantów formatowych. Liczba 38 jest **celem hipotetycznym po zatwierdzeniu**, nie wynikiem już wykonanej konsolidacji.
 ## Generator dowodowych szkiców dla raportów archiwalnych
 
-Narzędzie `scripts/prepare_consolidation_drafts.py` jest **tylko analizatorem kontrolnym**, nie nadpisuje opublikowanych dokumentów. Korzysta z oryginałów przeniesionych do `files/ignored/inne/analizy/`, zapisuje sekcje DOCX i potencjalnie dodatkowe fragmenty PDF w artefakcie poza `files/`. Opublikowane pliki kanoniczne pozostają w `files/robocze/analizy/`, a ich źródła w `docs/consolidated/`. Uruchomienie:
+Narzędzie `scripts/prepare_consolidation_drafts.py` jest **tylko analizatorem kontrolnym**, nie nadpisuje opublikowanych dokumentów. Korzysta z oryginałów przeniesionych do `files/ignored/inne/analizy/`, zapisuje sekcje DOCX i potencjalnie dodatkowe fragmenty PDF w artefakcie poza `files/`. Opublikowane pliki kanoniczne pozostają w `files/robocze/analizy/`; katalog `docs/consolidated/` został usunięty. Uruchomienie:
 
 ```bash
 python scripts/prepare_consolidation_drafts.py --scope files/ignored/inne/analizy --output-dir reports/content-audit/consolidation
