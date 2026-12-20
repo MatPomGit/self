@@ -137,6 +137,7 @@ for (const paper of en.translateManuscripts(progress, manuscriptTranslations)) {
   assert.ok(original.title.trim() && paper.title.trim());
   assert.notEqual(paper.title, original.title, `Localised title required for ${paper.id}`);
   assert.equal(paper.progress, original.progress);
+  assert.equal(paper.status, manuscriptTranslations[paper.id].status || original.status);
   assert.equal(paper.description, manuscriptTranslations[paper.id].description);
   assert.equal(paper.nextStep, manuscriptTranslations[paper.id].nextStep);
   assert.ok(paper.description.trim() && paper.nextStep.trim());
