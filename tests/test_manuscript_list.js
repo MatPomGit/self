@@ -18,8 +18,11 @@ async function check(language) {
   assert.ok(start >= 0 && end > start);
   const target = new Element('div');
   const rows = [
-    {id:'B',project:'test',title:'Unknown',progress:null,status:'Planned',description:'D',nextStep:'N'},
-    {id:'A',project:'test',title:'Known',progress:40,status:'Draft',description:'D',nextStep:'N'}
+    {id:'B',project:'aaa',title:'Unknown',progress:null,status:'Planned',description:'D',nextStep:'N'},
+    {id:'A',project:'aaa',title:'Known',progress:40,status:'Draft',description:'D',nextStep:'N'},
+    {id:'C',project:'zzz',title:'High',progress:85,status:'Draft',description:'D',nextStep:'N'},
+    {id:'D',project:'zzz',title:'Tie',progress:40,status:'Draft',description:'D',nextStep:'N'},
+    {id:'E',project:'aaa',title:'Zero',progress:0,status:'Draft',description:'D',nextStep:'N'}
   ];
   const document = {
     createElement: tag => new Element(tag),
@@ -40,9 +43,10 @@ async function check(language) {
   assert.equal(fragment.children.length, 1, 'one list without group headings');
   const list = fragment.children[0];
   assert.equal(list.tag, 'ol');
-  assert.equal(list.children.length, 2);
-  const known = list.children[0].children[0].children[1];
-  const unknown = list.children[1].children[0].children[1];
+  assert.equal(list.children.length, 5);
+  assert.deepEqual(list.children.map(row => row.children[0].children[0].textContent), ['High', 'Known', 'Tie', 'Zero', 'Unknown']);
+  const known = list.children[1].children[0].children[1];
+  const unknown = list.children[4].children[0].children[1];
   assert.equal(known.children[0].tag, 'progress');
   assert.equal(known.children[0].value, 40);
   assert.equal(known.children[1].textContent, '40%');
