@@ -303,7 +303,7 @@ class MaterialsTests(unittest.TestCase):
         robotics = (MATERIALS / "robotyka-afektywna" / "index.html")
         html = robotics.read_text(encoding="utf-8")
         for number in range(1, 8):
-            filename = "ra_w_01.pdf" if number == 1 else f"ra_w{number}.pdf"
+            filename = "ra_w_01.pdf" if number == 1 else f"ra_w_0{number}.pdf"
             self.assertIn(f'href="{filename}"', html)
 
     def test_expected_html_pages_exist(self):
