@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Dashboard artykułów i zadań · matpom.pl/a</title>
+  <title>Dashboard artykułów, blokad i zadań · matpom.pl/a</title>
   <script>
     (() => {
       let stored = null;
@@ -72,8 +72,8 @@
   <div class="page">
     <header>
       <div>
-        <h1>Dashboard artykułów i zadań</h1>
-        <div class="sub">Stan publicznego portfolio artykułów oraz Twoje najbliższe decyzje. Aktualizacja automatyczna: co tydzień w poniedziałek.</div>
+        <h1>Dashboard artykułów, blokad i zadań</h1>
+        <div class="sub">Stan publicznego portfolio artykułów, aktywnych blokad oraz Twoich najbliższych decyzji. Aktualizacja automatyczna: co tydzień w poniedziałek.</div>
         <div class="sub" id="updated-line">Ładowanie daty aktualizacji...</div>
       </div>
       <div class="actions">
@@ -86,11 +86,32 @@
       <div class="kpi"><div class="label">Artykuły w wykazie</div><div class="val" id="kpi-total">—</div></div>
       <div class="kpi"><div class="label">Średni szacowany postęp</div><div class="val" id="kpi-avg">—</div></div>
       <div class="kpi"><div class="label">Cele ≥ 100 pkt MNiSW</div><div class="val" id="kpi-pts">—</div></div>
+      <div class="kpi"><div class="label">Artykuły z blokadą / warunkiem</div><div class="val" id="kpi-blockers">—</div></div>
       <div class="kpi"><div class="label">Twoje otwarte zadania</div><div class="val" id="kpi-tasks">—</div></div>
     </section>
 
     <h2>Twoje zadania do wykonania</h2>
     <div class="cards" id="tasks-list"><div class="empty">Ładowanie zadań...</div></div>
+
+    <h2>Najważniejsze zweryfikowane blokady</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ID / zakres</th><th>Kategoria</th><th>Priorytet</th><th>Czego dotyczy blokada</th><th>Co ją odblokuje</th></tr></thead>
+        <tbody id="verified-blockers-body"><tr><td colspan="5" class="empty">Ładowanie blokad...</td></tr></tbody>
+      </table>
+    </div>
+
+    <h2>Wszystkie blokady i warunki wykryte w <code>docs/data/in-progress.json</code></h2>
+    <div class="filters">
+      <input type="search" id="b-search" placeholder="Szukaj w blokadach po ID, tytule, kategorii, opisie...">
+      <select id="b-cat"><option value="">Wszystkie kategorie blokad</option></select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ID</th><th>Program</th><th>Kategoria blokady</th><th>Czego dotyczy (status / bramka / następny krok)</th></tr></thead>
+        <tbody id="auto-blockers-body"><tr><td colspan="4" class="empty">Ładowanie blokad z wykazu...</td></tr></tbody>
+      </table>
+    </div>
 
     <h2>Ostatnie decyzje</h2>
     <div class="table-wrap">
@@ -125,12 +146,55 @@
   <script>
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     let allArticles = [];
+    let autoBlockers = [];
 
     document.getElementById('theme-btn').addEventListener('click', () => {
       const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
       document.documentElement.dataset.theme = next;
       try { localStorage.setItem('self-theme', next); } catch (e) {}
     });
+
+    function classifyBlocker(a) {
+      const blob = [a.status, a.nextGate, a.nextStep, a.stageEvidence, a.description].map((v) => String(v || '')).join(' | ');
+      const cats = [];
+      if (/etyk|zgod[ayę]|preregistr|irb|komisj/i.test(blob)) cats.push('Etyka / zgody');
+      if (/archiw|zarzuc|wycofan|zakończ|read-only|legacy/i.test(blob)) cats.push('Archiwalne / wycofane');
+      if (/wstrzym|odrocz|warunk|opcjonaln|hold|defer|stop/i.test(blob)) cats.push('Wstrzymane / warunkowe');
+      if (/brak danych|pilotaż|prób[ay]|uczestnik|zbierani|rekrut|syntetyczn/i.test(blob)) cats.push('Brak danych / pilotaż');
+      if (/walidacj|odbiór|weryfikacj|oczekuje|pending|niezależn/i.test(blob)) cats.push('Walidacja / odbiór');
+      if (/apa|anonim|format|redakcj|oświadczen/i.test(blob)) cats.push('Redakcja / format');
+      if (!cats.length && /blok|wymaga|nie uruchom|missing/i.test(blob)) cats.push('Inny warunek');
+      return cats;
+    }
+
+    function renderAutoBlockers() {
+      const q = document.getElementById('b-search').value.trim().toLowerCase();
+      const cat = document.getElementById('b-cat').value;
+      const rows = autoBlockers.filter((b) => {
+        if (cat && !b.categories.includes(cat)) return false;
+        if (!q) return true;
+        return [b.id, b.project, b.title, b.status, b.nextGate, b.nextStep, b.categories.join(' ')].some((v) => String(v || '').toLowerCase().includes(q));
+      });
+      const tbody = document.getElementById('auto-blockers-body');
+      if (!rows.length) {
+        tbody.innerHTML = '<tr><td colspan="4" class="empty">Brak blokad pasujących do filtrów.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = rows.map((b) => {
+        const badges = b.categories.map((c) => {
+          const cls = c === 'Etyka / zgody' ? 'p0' : (c === 'Wstrzymane / warunkowe' || c === 'Brak danych / pilotaż' ? 'p1' : '');
+          return `<span class="badge ${cls}">${esc(c)}</span>`;
+        }).join(' ');
+        const gate = b.nextGate ? `<div class="meta">Bramka: ${esc(b.nextGate)}</div>` : '';
+        const next = b.nextStep ? `<div class="meta">Do odblokowania: ${esc(b.nextStep)}</div>` : '';
+        return `<tr>
+          <td><strong>${esc(b.id)}</strong></td>
+          <td>${esc(b.project)}</td>
+          <td>${badges}</td>
+          <td><div><strong>${esc(b.status || '—')}</strong></div>${gate}${next}</td>
+        </tr>`;
+      }).join('');
+    }
 
     function renderArticles() {
       const q = document.getElementById('f-search').value.trim().toLowerCase();
@@ -189,6 +253,27 @@
           </article>`;
         }).join('') || '<div class="empty">Brak otwartych zadań.</div>';
 
+        const vBlockers = Array.isArray(status.blockers) ? status.blockers : [];
+        document.getElementById('verified-blockers-body').innerHTML = vBlockers.map((b) => {
+          const cls = b.severity === 'P0' ? 'p0' : (b.severity === 'P1' ? 'p1' : '');
+          return `<tr>
+            <td><strong>${esc(b.id)}</strong></td>
+            <td><span class="badge ${cls}">${esc(b.category)}</span></td>
+            <td><strong>${esc(b.severity)}</strong></td>
+            <td>${esc(b.what)}</td>
+            <td>${esc(b.unblock)}</td>
+          </tr>`;
+        }).join('') || '<tr><td colspan="5" class="empty">Brak zweryfikowanych blokad.</td></tr>';
+
+        autoBlockers = allArticles.map((a) => ({ ...a, categories: classifyBlocker(a) })).filter((a) => a.categories.length > 0);
+        document.getElementById('kpi-blockers').textContent = String(autoBlockers.length);
+        const catSel = document.getElementById('b-cat');
+        [...new Set(autoBlockers.flatMap((b) => b.categories))].sort().forEach((c) => {
+          const opt = document.createElement('option');
+          opt.value = c; opt.textContent = c; catSel.appendChild(opt);
+        });
+        renderAutoBlockers();
+
         const decs = Array.isArray(status.decisions) ? status.decisions : [];
         document.getElementById('decisions-body').innerHTML = decs.map((d) =>
           `<tr><td>${esc(d.date)}</td><td><strong>${esc(d.item)}</strong></td><td>${esc(d.decision)}</td><td>${esc(d.reason)}</td></tr>`
@@ -215,6 +300,10 @@
     ['f-search', 'f-project', 'f-sort'].forEach((id) => {
       document.getElementById(id).addEventListener('input', renderArticles);
       document.getElementById(id).addEventListener('change', renderArticles);
+    });
+    ['b-search', 'b-cat'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', renderAutoBlockers);
+      document.getElementById(id).addEventListener('change', renderAutoBlockers);
     });
     load();
   </script>
