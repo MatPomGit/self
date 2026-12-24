@@ -1,0 +1,56 @@
+{
+  "updatedAt": "2026-12-24T19:00:00+01:00",
+  "schedule": "Co tydzień w poniedziałek o 06:00 UTC (GitHub Actions)",
+  "sourceNote": "Dane artykułów ładowane dynamicznie z ../docs/data/in-progress.json; zadania publiczne bez danych osobowych.",
+  "summaryMetrics": {
+    "inProgressSourceCount": null,
+    "averageProgress": null,
+    "openOwnerActions": 3
+  },
+  "ownerTasks": [
+    {
+      "id": "MSC-EDU-P01",
+      "priority": "P0",
+      "status": "W trakcie",
+      "venue": "Edukacja (IBE PIB, 40 pkt, 0 zł OA CC BY 4.0)",
+      "title": "Przygotować końcową wysyłkę po polsku",
+      "action": "Przestawić bibliografię kopii zgłoszeniowej na APA 7, przygotować wersję zanonimizowaną (double-blind), podpisać oświadczenie o oryginalności i wysłać zgłoszenie."
+    },
+    {
+      "id": "MSC-CR-P01",
+      "priority": "P1",
+      "status": "Oczekuje na decyzję",
+      "venue": "CHB / IJHCS / BRM (140 pkt)",
+      "title": "Domknąć bramkę etyczną STIMULUS_VALIDATION",
+      "action": "Przenieść gotowy szkic wniosku do oficjalnego Załącznika nr 2 Komisji Etyki Uniwersytetu VIZJA, uzupełnić telefon/podpisy (w tym opiekuna naukowego) i złożyć wniosek przed rekrutacją."
+    },
+    {
+      "id": "ACM-ETRA-2027",
+      "priority": "P2",
+      "status": "Odroczone / warunkowe",
+      "venue": "ACM ETRA 2027 (CORE B, 70 pkt; abstrakt 04.02.2027)",
+      "title": "Decyzja o danych okulograficznych",
+      "action": "Potwierdzić, czy powstaną rzeczywiste dane z Tobii Eye Tracker 5 przed terminem abstraktu; w przeciwnym razie czekać na CFP late-breaking work."
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-24",
+      "item": "HHAI 2027",
+      "decision": "NO-GO (nie teraz)",
+      "reason": "Brak danych empirycznych/etyki, ~20 pkt i unranked CORE, obowiązkowy wyjazd do Oulu przy regule zero-spend."
+    },
+    {
+      "date": "2026-12-24",
+      "item": "MSC-EDU-P01",
+      "decision": "Szybkie zgłoszenie PL (Edukacja IBE PIB)",
+      "reason": "40 pkt MNiSW, 0 zł OA CC BY 4.0, kompletne dane empiryczne ELA (283 uczelnie) i symulacja."
+    },
+    {
+      "date": "2026-12-24",
+      "item": "Polityka repozytoriów",
+      "decision": "Tylko repozytoria msc-* przechowują listy czasopism docelowych",
+      "reason": "Oddzielenie oprogramowania (app-*) od artykułów (msc-*)."
+    }
+  ]
+}
