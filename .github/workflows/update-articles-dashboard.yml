@@ -1,0 +1,51 @@
+name: Weekly update articles dashboard (/a)
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Refresh summary metrics and timestamp in a/status.json
+        run: |
+          python3 - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          status_path = Path("a/status.json")
+          articles_path = Path("docs/data/in-progress.json")
+          status = json.loads(status_path.read_text(encoding="utf-8"))
+          articles = json.loads(articles_path.read_text(encoding="utf-8"))
+
+          total = len(articles)
+          avg = round(sum((a.get("progress") or 0) for a in articles) / total) if total else 0
+          status["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          status["summaryMetrics"] = {
+              "inProgressSourceCount": total,
+              "averageProgress": avg,
+              "openOwnerActions": len(status.get("ownerTasks") or []),
+          }
+          status_path.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "
+", encoding="utf-8")
+          print(f"Refreshed a/status.json: total={total}, avg={avg}%")
+          PY
+      - name: Commit updated status.json if changed
+        run: |
+          if git diff --quiet a/status.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add a/status.json
+          git commit -m "chore(dashboard): weekly refresh of /a/status.json"
+          git push
