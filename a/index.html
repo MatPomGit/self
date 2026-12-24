@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dashboard artykułów i zadań · matpom.pl/a</title>
+  <script>
+    (() => {
+      let stored = null;
+      try { stored = localStorage.getItem('self-theme'); } catch (e) {}
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = stored === 'dark' || (stored !== 'light' && prefersDark) ? 'dark' : 'light';
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff; --surface: #f7f9fc; --text: #1b2430; --muted: #5d6a78;
+      --line: #dde4ec; --accent: #1d4f7a; --accent-soft: #eef3f8;
+      --ok: #1f6f43; --ok-soft: #e9f6ee; --warn: #9a5b00; --warn-soft: #fff5e5;
+      --p0: #9f1d20; --p0-soft: #fdeeee;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    :root[data-theme="dark"] {
+      --bg: #0f141b; --surface: #161d27; --text: #e6edf5; --muted: #9aa8b8;
+      --line: #273241; --accent: #7ab3e6; --accent-soft: #1b2838;
+      --ok: #6ee7a8; --ok-soft: #132c1f; --warn: #f6c46b; --warn-soft: #312510;
+      --p0: #f28b8d; --p0-soft: #33191b;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.5; }
+    a { color: var(--accent); }
+    .page { width: min(1240px, calc(100% - 32px)); margin: 0 auto; padding: 24px 0 48px; }
+    header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 24px; flex-wrap: wrap; }
+    h1 { margin: 0; font-family: var(--serif); font-size: clamp(1.5rem, 2.5vw, 2.1rem); }
+    h2 { margin: 28px 0 12px; font-family: var(--serif); font-size: 1.25rem; }
+    .sub { color: var(--muted); font-size: .92rem; margin-top: 6px; }
+    .actions { display: flex; gap: 8px; align-items: center; }
+    .btn { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font: inherit; font-size: .88rem; cursor: pointer; text-decoration: none; }
+    .btn:hover { border-color: var(--accent); }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+    .kpi .label { font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .kpi .val { font-size: 1.65rem; font-weight: 700; margin-top: 4px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+    .card-top { display: flex; justify-content: space-between; gap: 8px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
+    .badge { display: inline-block; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+    .badge.p0 { background: var(--p0-soft); color: var(--p0); }
+    .badge.p1 { background: var(--warn-soft); color: var(--warn); }
+    .badge.ok { background: var(--ok-soft); color: var(--ok); }
+    .card h3 { margin: 4px 0 6px; font-size: 1rem; }
+    .card p { margin: 0; font-size: .9rem; color: var(--muted); }
+    .meta { font-size: .82rem; color: var(--muted); margin-top: 8px; }
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+    input, select { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: inherit; font-size: .9rem; }
+    input[type="search"] { flex: 1 1 260px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; font-size: .88rem; min-width: 820px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--accent-soft); position: sticky; top: 0; }
+    tr:last-child td { border-bottom: 0; }
+    .bar { width: 84px; height: 8px; background: var(--line); border-radius: 999px; overflow: hidden; margin-top: 4px; }
+    .bar > span { display: block; height: 100%; background: var(--accent); }
+    .muted { color: var(--muted); }
+    .empty { padding: 18px; text-align: center; color: var(--muted); }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>Dashboard artykułów i zadań</h1>
+        <div class="sub">Stan publicznego portfolio artykułów oraz Twoje najbliższe decyzje. Aktualizacja automatyczna: co tydzień w poniedziałek.</div>
+        <div class="sub" id="updated-line">Ładowanie daty aktualizacji...</div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="/">← matpom.pl</a>
+        <button class="btn" id="theme-btn" type="button">Motyw</button>
+      </div>
+    </header>
+
+    <section class="kpis" aria-label="Podsumowanie">
+      <div class="kpi"><div class="label">Artykuły w wykazie</div><div class="val" id="kpi-total">—</div></div>
+      <div class="kpi"><div class="label">Średni szacowany postęp</div><div class="val" id="kpi-avg">—</div></div>
+      <div class="kpi"><div class="label">Cele ≥ 100 pkt MNiSW</div><div class="val" id="kpi-pts">—</div></div>
+      <div class="kpi"><div class="label">Twoje otwarte zadania</div><div class="val" id="kpi-tasks">—</div></div>
+    </section>
+
+    <h2>Twoje zadania do wykonania</h2>
+    <div class="cards" id="tasks-list"><div class="empty">Ładowanie zadań...</div></div>
+
+    <h2>Ostatnie decyzje</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Data</th><th>Pozycja</th><th>Decyzja</th><th>Uzasadnienie</th></tr></thead>
+        <tbody id="decisions-body"><tr><td colspan="4" class="empty">Ładowanie decyzji...</td></tr></tbody>
+      </table>
+    </div>
+
+    <h2>Wszystkie artykuły (z <code>docs/data/in-progress.json</code>)</h2>
+    <div class="filters">
+      <input type="search" id="f-search" placeholder="Szukaj po ID, tytule, czasopiśmie, statusie...">
+      <select id="f-project"><option value="">Wszystkie programy</option></select>
+      <select id="f-sort">
+        <option value="progress_desc">Sortuj: postęp malejąco</option>
+        <option value="points_desc">Sortuj: punkty MNiSW malejąco</option>
+        <option value="id_asc">Sortuj: ID rosnąco</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ID</th><th>Program</th><th>Tytuł i następny krok</th><th>Czasopismo / pkt</th><th>Postęp</th><th>Status</th></tr></thead>
+        <tbody id="articles-body"><tr><td colspan="6" class="empty">Ładowanie artykułów...</td></tr></tbody>
+      </table>
+    </div>
+
+    <footer>
+      Widok informacyjny (<code>noindex, nofollow</code>). Wartości procentowe mają charakter orientacyjny zgodnie z <a href="../docs/MANUSCRIPT_PROGRESS.md">metodyką szacowania postępu</a>. Punkty ministerialne wymagają każdorazowego potwierdzenia w PBN/POL-on przed zgłoszeniem.
+    </footer>
+  </div>
+
+  <script>
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    let allArticles = [];
+
+    document.getElementById('theme-btn').addEventListener('click', () => {
+      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem('self-theme', next); } catch (e) {}
+    });
+
+    function renderArticles() {
+      const q = document.getElementById('f-search').value.trim().toLowerCase();
+      const proj = document.getElementById('f-project').value;
+      const sort = document.getElementById('f-sort').value;
+      let rows = allArticles.filter((a) => {
+        if (proj && (a.project || '') !== proj) return false;
+        if (!q) return true;
+        return [a.id, a.title, a.journal, a.status, a.nextStep, a.project].some((v) => String(v || '').toLowerCase().includes(q));
+      });
+      rows.sort((a, b) => {
+        if (sort === 'points_desc') return (Number(b.ministerialPoints) || 0) - (Number(a.ministerialPoints) || 0);
+        if (sort === 'id_asc') return String(a.id || '').localeCompare(String(b.id || ''));
+        return (Number(b.progress) || 0) - (Number(a.progress) || 0);
+      });
+      const tbody = document.getElementById('articles-body');
+      if (!rows.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="empty">Brak wyników dla wybranych filtrów.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = rows.map((a) => {
+        const pct = Math.max(0, Math.min(100, Number(a.progress) || 0));
+        const pts = a.ministerialPoints ? `<strong>${esc(a.ministerialPoints)} pkt</strong>` : '<span class="muted">do weryfikacji</span>';
+        const jName = a.journal ? esc(a.journal) : '<span class="muted">nieprzypisane</span>';
+        const next = a.nextStep ? `<div class="meta">Następny krok: ${esc(a.nextStep)}</div>` : '';
+        return `<tr>
+          <td><strong>${esc(a.id)}</strong></td>
+          <td>${esc(a.project)}</td>
+          <td><div>${esc(a.title)}</div>${next}</td>
+          <td><div>${jName}</div><div class="meta">${pts}</div></td>
+          <td><strong>${pct}%</strong><div class="bar"><span style="width:${pct}%"></span></div></td>
+          <td>${esc(a.status)}</td>
+        </tr>`;
+      }).join('');
+    }
+
+    async function load() {
+      try {
+        const [statusRes, articlesRes] = await Promise.all([
+          fetch('status.json', { cache: 'no-store' }),
+          fetch('../docs/data/in-progress.json', { cache: 'no-store' })
+        ]);
+        const status = await statusRes.json();
+        allArticles = await articlesRes.json();
+
+        document.getElementById('updated-line').textContent = `Ostatnia aktualizacja: ${status.updatedAt} · ${status.schedule}`;
+        const tasks = Array.isArray(status.ownerTasks) ? status.ownerTasks : [];
+        document.getElementById('kpi-tasks').textContent = String(tasks.length);
+        document.getElementById('tasks-list').innerHTML = tasks.map((t) => {
+          const cls = t.priority === 'P0' ? 'p0' : (t.priority === 'P1' ? 'p1' : '');
+          return `<article class="card">
+            <div class="card-top"><span class="badge ${cls}">${esc(t.priority)} · ${esc(t.id)}</span><span class="muted">${esc(t.status)}</span></div>
+            <h3>${esc(t.title)}</h3>
+            <p>${esc(t.action)}</p>
+            <div class="meta">${esc(t.venue)}</div>
+          </article>`;
+        }).join('') || '<div class="empty">Brak otwartych zadań.</div>';
+
+        const decs = Array.isArray(status.decisions) ? status.decisions : [];
+        document.getElementById('decisions-body').innerHTML = decs.map((d) =>
+          `<tr><td>${esc(d.date)}</td><td><strong>${esc(d.item)}</strong></td><td>${esc(d.decision)}</td><td>${esc(d.reason)}</td></tr>`
+        ).join('') || '<tr><td colspan="4" class="empty">Brak zapisanych decyzji.</td></tr>';
+
+        const total = allArticles.length;
+        const avg = total ? Math.round(allArticles.reduce((s, a) => s + (Number(a.progress) || 0), 0) / total) : 0;
+        const hi = allArticles.filter((a) => (Number(a.ministerialPoints) || 0) >= 100).length;
+        document.getElementById('kpi-total').textContent = String(total);
+        document.getElementById('kpi-avg').textContent = `${avg}%`;
+        document.getElementById('kpi-pts').textContent = String(hi);
+
+        const sel = document.getElementById('f-project');
+        [...new Set(allArticles.map((a) => a.project).filter(Boolean))].sort().forEach((p) => {
+          const opt = document.createElement('option');
+          opt.value = p; opt.textContent = p; sel.appendChild(opt);
+        });
+        renderArticles();
+      } catch (err) {
+        document.getElementById('updated-line').textContent = 'Błąd ładowania danych: ' + err.message;
+      }
+    }
+
+    ['f-search', 'f-project', 'f-sort'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', renderArticles);
+      document.getElementById(id).addEventListener('change', renderArticles);
+    });
+    load();
+  </script>
+</body>
+</html>
