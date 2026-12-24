@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2026-12-24T19:03:00+01:00",
+  "schedule": "Co tydzień w poniedziałek o 06:00 UTC (GitHub Actions)",
+  "sourceNote": "Dane artykułów i automatyczna klasyfikacja blokad ładowane dynamicznie z ../docs/data/in-progress.json; brak danych osobowych.",
+  "summaryMetrics": {
+    "inProgressSourceCount": null,
+    "averageProgress": null,
+    "openOwnerActions": 3,
+    "verifiedBlockers": 5
+  },
+  "ownerTasks": [
+    {
+      "id": "MSC-EDU-P01",
+      "priority": "P0",
+      "status": "W trakcie",
+      "venue": "Edukacja (IBE PIB, 40 pkt, 0 zł OA CC BY 4.0)",
+      "title": "Przygotować końcową wysyłkę po polsku",
+      "action": "Przestawić bibliografię kopii zgłoszeniowej na APA 7, przygotować wersję zanonimizowaną (double-blind), podpisać oświadczenie o oryginalności i wysłać zgłoszenie."
+    },
+    {
+      "id": "MSC-CR-P01",
+      "priority": "P1",
+      "status": "Oczekuje na decyzję",
+      "venue": "CHB / IJHCS / BRM (140 pkt)",
+      "title": "Domknąć bramkę etyczną STIMULUS_VALIDATION",
+      "action": "Przenieść gotowy szkic wniosku do oficjalnego Załącznika nr 2 Komisji Etyki Uniwersytetu VIZJA, uzupełnić wymagane podpisy (w tym opiekuna naukowego) i złożyć wniosek przed rekrutacją."
+    },
+    {
+      "id": "ACM-ETRA-2027",
+      "priority": "P2",
+      "status": "Odroczone / warunkowe",
+      "venue": "ACM ETRA 2027 (CORE B, 70 pkt; abstrakt 04.02.2027)",
+      "title": "Decyzja o danych okulograficznych",
+      "action": "Potwierdzić, czy powstaną rzeczywiste dane z Tobii Eye Tracker 5 przed terminem abstraktu; w przeciwnym razie czekać na CFP late-breaking work."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "MSC-EDU-P01",
+      "category": "Redakcja / format",
+      "severity": "P0",
+      "what": "Bibliografia w stylu plainnat zamiast APA 7, brak wersji zanonimizowanej (double-blind) oraz brak podpisanego oświadczenia o oryginalności tekstu.",
+      "unblock": "Eksport kopii zgłoszeniowej APA 7 + anonimizacja oraz podpis autora na formularzu IBE PIB."
+    },
+    {
+      "id": "MSC-CR-P01",
+      "category": "Etyka / zgody",
+      "severity": "P0",
+      "what": "Bramka ethics_route_for_validation ma status pending; brak zgody komisji etycznej przed walidacją 16 tematów / 64 wariantów na ok. 100-120 dorosłych.",
+      "unblock": "Pozytywna opinia Komisji Etyki Uniwersytetu VIZJA (szkic wniosku gotowy w repozytorium artykułu)."
+    },
+    {
+      "id": "MSC-EYE-P01 / ETRA",
+      "category": "Brak danych / sprzęt",
+      "severity": "P1",
+      "what": "Brak zaimplementowanego silnika estymacji spojrzenia i danych walidacyjnych w aplikacji mobilnej; dodatkowo brak danych ze stacjonarnego Tobii Eye Tracker 5 wymaganych w planie ETRA 2027.",
+      "unblock": "Implementacja pomiaru lub zebranie rzeczywistych danych z Tobii 5; do tego czasu NO-GO dla empirical short paper."
+    },
+    {
+      "id": "HHAI-2027",
+      "category": "Koszty / zero-spend",
+      "severity": "P2",
+      "what": "Zamknięte jako NO-GO: obowiązkowa osobista obecność i rejestracja w Oulu (Finlandia), nieznany cennik, ~20 pkt i brak rankingu CORE przy braku danych empirycznych.",
+      "unblock": "Ewentualny powrót dopiero przy potwierdzonym finansowaniu zewnętrznym i gotowych wynikach."
+    },
+    {
+      "id": "MSC-PAIN-*",
+      "category": "Archiwalne / read-only",
+      "severity": "INFO",
+      "what": "Repozytorium źródłowe zostało zarchiwizowane (tylko do odczytu); nie można aktualizować w nim plików celów czasopism bezpośrednio przez PR.",
+      "unblock": "Kontynuować wyłącznie wybrane wątki w aktywnym repozytorium docelowym lub pozostawić jako archiwum."
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-24",
+      "item": "HHAI 2027",
+      "decision": "NO-GO (nie teraz)",
+      "reason": "Brak danych empirycznych/etyki, ~20 pkt i unranked CORE, obowiązkowy wyjazd do Oulu przy regule zero-spend."
+    },
+    {
+      "date": "2026-12-24",
+      "item": "MSC-EDU-P01",
+      "decision": "Szybkie zgłoszenie PL (Edukacja IBE PIB)",
+      "reason": "40 pkt MNiSW, 0 zł OA CC BY 4.0, kompletne dane empiryczne ELA (283 uczelnie) i symulacja."
+    },
+    {
+      "date": "2026-12-24",
+      "item": "Komisja etyczna",
+      "decision": "Uniwersytet VIZJA dla wszystkich artykułów",
+      "reason": "Jednolita ścieżka opiniowania etycznego badań z udziałem ludzi."
+    },
+    {
+      "date": "2026-12-24",
+      "item": "Polityka repozytoriów",
+      "decision": "Tylko repozytoria msc-* przechowują listy czasopism docelowych",
+      "reason": "Oddzielenie oprogramowania (app-*) od artykułów (msc-*)."
+    }
+  ]
+}
