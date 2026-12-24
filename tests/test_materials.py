@@ -85,7 +85,7 @@ class MaterialsTests(unittest.TestCase):
         self.assertNotRegex(html, r'<a\b[^>]*>Laboratorium\s')
         self.assertIn("wirr_lab_08.pdf", html)
         self.assertIn("ndp__lab__09.pdf", html)
-        self.assertIn("ra_w7.pdf", html)
+        self.assertIn("ra_w_07.pdf", html)
         self.assertNotIn('href="library/', html)
 
         parser = Anchors()
@@ -303,7 +303,7 @@ class MaterialsTests(unittest.TestCase):
         robotics = (MATERIALS / "robotyka-afektywna" / "index.html")
         html = robotics.read_text(encoding="utf-8")
         for number in range(1, 8):
-            filename = "ra_w01.pdf" if number == 1 else f"ra_w{number}.pdf"
+            filename = "ra_w_01.pdf" if number == 1 else f"ra_w{number}.pdf"
             self.assertIn(f'href="{filename}"', html)
 
     def test_expected_html_pages_exist(self):
