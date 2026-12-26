@@ -90,11 +90,18 @@ class PagesRegressionGuards(unittest.TestCase):
             root = Path(tmp)
             (root / "files").mkdir()
             (root / "404.html").touch()
+            (root / "a").mkdir()
+            (root / "a" / "index.html").write_text('<a href="../files/dashboard.json">Dashboard</a>')
+            (root / "files" / "dashboard.json").touch()
             (root / "index.html").write_text('<a href="/files/missing.pdf">missing</a>')
             with self.assertRaisesRegex(ValueError, "invalid published reference"):
                 artifact(root)
             (root / "files" / "missing.pdf").touch()
             artifact(root)
+            (root / "files" / "dashboard.json").unlink()
+            with self.assertRaisesRegex(ValueError, "invalid published reference"):
+                artifact(root)
+            (root / "files" / "dashboard.json").touch()
             (root / "files" / "ignored").mkdir()
             with self.assertRaisesRegex(ValueError, "Archive"):
                 artifact(root)

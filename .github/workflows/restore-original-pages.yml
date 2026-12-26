@@ -54,6 +54,7 @@ jobs:
           node tests/test_create_issues.js
           node tests/test_language.js
           node tests/test_manuscript_list.js
+          node tests/test_article_decisions.js
           node tests/test_about.js
           node tests/test_publication_utils.js
           node tests/test_project_preview.js
@@ -79,7 +80,9 @@ jobs:
           python -m pip install "playwright==1.55.0"
           python -m playwright install --with-deps chromium firefox
       - name: Validate rendered materials in Chromium and Firefox
-        run: python tests/browser_materials.py --site _site
+        run: |
+          python tests/browser_materials.py --site _site
+          python tests/browser_articles.py --site _site
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
