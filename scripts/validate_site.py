@@ -45,7 +45,7 @@ class Page(HTMLParser):
 
 
 def pages(site: Path):
-    return [site / "index.html", site / "404.html",
+    return [site / "index.html", site / "404.html", site / "a" / "index.html",
             *(p for p in public_material_files(site / "files") if p.suffix.lower() == ".html")]
 
 

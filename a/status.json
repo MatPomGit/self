@@ -96,5 +96,227 @@
       "decision": "Tylko repozytoria msc-* przechowują listy czasopism docelowych",
       "reason": "Oddzielenie oprogramowania (app-*) od artykułów (msc-*)."
     }
+  ],
+  "ownerDecisions": [
+    {
+      "key": "MSC-EDU-P01-SUBMISSION-PREP:v1",
+      "articleId": "MSC-EDU-P01",
+      "title": "Przygotowanie zgłoszenia do Edukacji",
+      "context": "Do przygotowania pozostają kopia APA 7, anonimizacja i oświadczenie autora. Nie ma decyzji o wysłaniu dokładnej wersji.",
+      "source": "https://github.com/MatPomGit/self/blob/main/a/status.json",
+      "choices": [
+        {
+          "id": "PREPARE",
+          "label": "Przygotuj pakiet",
+          "meaning": "Kontynuować przygotowanie kopii zgłoszeniowej do odbioru autora; bez wysyłki do redakcji."
+        },
+        {
+          "id": "DEFER",
+          "label": "Odrocz",
+          "meaning": "Wstrzymać przygotowywanie zgłoszenia."
+        }
+      ],
+      "taskId": "MSC-EDU-P01"
+    },
+    {
+      "key": "MSC-CR-P01-ETHICS-PREP:v1",
+      "articleId": "MSC-CR-P01",
+      "title": "Wniosek do Komisji Etyki VIZJA",
+      "context": "Przygotować oficjalny formularz do podpisów i złożenia. Brak zgody komisji pozostaje blokadą badań z udziałem ludzi.",
+      "source": "https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-CR-P01/ROADMAP.md",
+      "choices": [
+        {
+          "id": "PREPARE",
+          "label": "Przygotuj do podpisu",
+          "meaning": "Przygotować pakiet wniosku do odbioru, podpisów i złożenia przez uprawnione osoby; bez rekrutacji."
+        },
+        {
+          "id": "DEFER",
+          "label": "Odrocz",
+          "meaning": "Wstrzymać finalizację wniosku, zachowując istniejące bramki."
+        }
+      ],
+      "taskId": "MSC-CR-P01"
+    },
+    {
+      "key": "MSC-EYE-P01-ETRA-2027:v1",
+      "articleId": "MSC-EYE-P01",
+      "title": "Kierunek ACM ETRA 2027",
+      "context": "Abstrakt planowany do 04.02.2027. Brak rzeczywistych danych stacjonarnego Tobii Eye Tracker 5 jest blokadą planu zgłoszenia.",
+      "source": "https://github.com/MatPomGit/self/blob/main/a/status.json",
+      "choices": [
+        {
+          "id": "PLAN",
+          "label": "Planuj zebranie danych",
+          "meaning": "Przygotować plan wykonalności pozyskania danych przed terminem; bez potwierdzania danych, kosztów, rekrutacji ani zgłoszenia."
+        },
+        {
+          "id": "DEFER",
+          "label": "Odrocz do LBW",
+          "meaning": "Odroczyć plan do weryfikacji CFP late-breaking work."
+        },
+        {
+          "id": "NO_GO",
+          "label": "Zrezygnuj z ETRA",
+          "meaning": "Zrezygnować z tego celu konferencyjnego, bez porzucania artykułu."
+        }
+      ],
+      "taskId": "ACM-ETRA-2027"
+    },
+    {
+      "key": "MSC-AD-P01-T02:v1",
+      "articleId": "MSC-AD-P01",
+      "title": "Dalsza kwalifikacja protokołu T02",
+      "context": "T01 ma dokumentacyjne GO, lecz T02 pozostaje BLOCKED. Efekt minimalny, obciążenie i kwalifikacja kliniczna wymagają uzgodnienia z zespołem.",
+      "source": "https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-AD-P01/ROADMAP.md",
+      "choices": [
+        {
+          "id": "CONTINUE",
+          "label": "Dopracuj T02",
+          "meaning": "Dopuścić przygotowanie wariantów parametrów i dowodów do odrębnego odbioru; nie zamrażać protokołu ani nie rozpoczynać pomiarów."
+        },
+        {
+          "id": "DEFER",
+          "label": "Utrzymaj HOLD",
+          "meaning": "Utrzymać HOLD dla T02."
+        }
+      ]
+    },
+    {
+      "key": "MSC-CR-P12-T01:v1",
+      "articleId": "MSC-CR-P12",
+      "title": "Decyzja o dalszym rozwijaniu koncepcji",
+      "context": "Roadmapa rekomenduje warunkowe GO dla koncepcji, lecz DEFER dla rozpoczęcia badania. Formalne GO właściciela nie zostało potwierdzone.",
+      "source": "https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-CR-P12/ROADMAP.md",
+      "choices": [
+        {
+          "id": "GO",
+          "label": "GO dla koncepcji",
+          "meaning": "Kontynuować wyłącznie przygotowanie koncepcji po weryfikacji dowodów T01; zachować DEFER dla badań z ludźmi."
+        },
+        {
+          "id": "DEFER",
+          "label": "Odrocz",
+          "meaning": "Utrzymać IDEA_REVIEW i wstrzymać dalszy rozwój do ponownego odbioru."
+        },
+        {
+          "id": "STOP",
+          "label": "Zakończ koncepcję",
+          "meaning": "Zakończyć rozwój jako samodzielny projekt, zachowując istniejący materiał."
+        }
+      ]
+    },
+    {
+      "key": "MSC-ATTACH-P03-T02-SCALE:v1",
+      "articleId": "MSC-ATTACH-P03",
+      "title": "Konieczność opracowania nowej skali",
+      "context": "Porównanie pełnych narzędzi, ocena ekspercka/poznawcza i zależności pozostają warunkami odrębnej decyzji o nowej skali.",
+      "source": "https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-ATTACH-P03/ROADMAP.md",
+      "choices": [
+        {
+          "id": "GO",
+          "label": "GO warunkowe",
+          "meaning": "Kontynuować przygotowanie oceny nowej skali, pod warunkiem rozliczenia konkurencyjnego RPI i zależności Issue #77; bez rekrutacji."
+        },
+        {
+          "id": "DEFER",
+          "label": "Odrocz",
+          "meaning": "Utrzymać DEFER dla nowej skali do uzyskania wymaganych dowodów."
+        },
+        {
+          "id": "STOP",
+          "label": "Zakończ nową skalę",
+          "meaning": "Nie rozwijać nowej skali jako odrębnego narzędzia; zachować dotychczasowe dowody."
+        }
+      ]
+    },
+    {
+      "key": "MSC-ATTACH-P04-ESM:v1",
+      "articleId": "MSC-ATTACH-P04",
+      "title": "Kierunek przyszłego badania ESM",
+      "context": "Pierwotne ESM pozostaje DEFER. Dostępność odpowiednich zbiorów wtórnych i kwalifikacja metody wymagają dalszego ustalenia.",
+      "source": "https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-ATTACH-P04/ROADMAP.md",
+      "choices": [
+        {
+          "id": "ASSESS",
+          "label": "Oceń wykonalność ESM",
+          "meaning": "Przygotować porównanie danych wtórnych i nowego ESM do decyzji naukowej; bez zbierania danych."
+        },
+        {
+          "id": "DEFER",
+          "label": "Utrzymaj DEFER",
+          "meaning": "Utrzymać odroczenie pierwotnego ESM."
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "MSC-SYNC-P04-RESUME:v1",
+      "articleId": "MSC-SYNC-P04",
+      "title": "Czy wznowić pracę jako osobny artykuł?",
+      "context": "T01 udokumentował STOP_STANDALONE. Wznowienie wymaga odrębnej decyzji właściciela.",
+      "source": "https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-SYNC-P04/ROADMAP.md",
+      "choices": [
+        {
+          "id": "REASSESS",
+          "label": "Oceń wznowienie",
+          "meaning": "Zlecić ponowną ocenę odrębności i wykonalności; nie reaktywować T02–T04 przed rozliczeniem bramek."
+        },
+        {
+          "id": "STOP",
+          "label": "Utrzymaj STOP",
+          "meaning": "Utrzymać STOP_STANDALONE bez ponownego uruchamiania odrębnych badań."
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "MSC-S4D-P02-T01:v1",
+      "articleId": "MSC-S4D-P02",
+      "title": "GO/NO-GO dla zakresu T01",
+      "context": "Warunki: prawa do sekwencji, niezależne trajektorie odniesienia, synchronizacja, domena zewnętrzna i warstwy GNSS. T01 niezweryfikowane.",
+      "source": "https://github.com/MatPomGit/msc-s4d-tam/blob/main/manuscripts/MSC-S4D-P02/ROADMAP.md",
+      "choices": [
+        {
+          "id": "GO",
+          "label": "GO warunkowe",
+          "meaning": "Dopuścić dalsze przygotowanie po zweryfikowaniu wszystkich kryteriów T01 i ich odrębnym odbiorze."
+        },
+        {
+          "id": "DEFER",
+          "label": "Odrocz",
+          "meaning": "Nie rozszerzać prac poza weryfikację T01 do ponownej decyzji."
+        },
+        {
+          "id": "NO_GO",
+          "label": "NO-GO",
+          "meaning": "Nie rozwijać tego projektu w tym zakresie."
+        }
+      ]
+    },
+    {
+      "key": "MSC-S4D-P03-T01:v1",
+      "articleId": "MSC-S4D-P03",
+      "title": "GO/NO-GO dla zakresu T01",
+      "context": "Warunki: odrębność od S4D-P01, legalne sekwencje i niezależna prawda odniesienia o przyszłej zajętości. T01 niezweryfikowane.",
+      "source": "https://github.com/MatPomGit/msc-s4d-tam/blob/main/manuscripts/MSC-S4D-P03/ROADMAP.md",
+      "choices": [
+        {
+          "id": "GO",
+          "label": "GO warunkowe",
+          "meaning": "Dopuścić dalsze przygotowanie po zweryfikowaniu wszystkich kryteriów T01 i ich odrębnym odbiorze."
+        },
+        {
+          "id": "DEFER",
+          "label": "Odrocz",
+          "meaning": "Nie rozszerzać prac poza weryfikację T01 do ponownej decyzji."
+        },
+        {
+          "id": "NO_GO",
+          "label": "NO-GO",
+          "meaning": "Nie rozwijać tego projektu w tym zakresie."
+        }
+      ]
+    }
   ]
 }
