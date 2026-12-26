@@ -89,13 +89,14 @@ Sekcja „Decyzje właściciela” oraz wiersze artykułów pokazują decyzje z 
 Każdy wybór otwiera formularz nowego Issue w tym repozytorium z dokładnym ID artykułu, wersją decyzji i jej zakresem.
 Zaloguj się jako `MatPomGit` i zatwierdź formularz. Po powrocie użyj przycisku „Odśwież zapisy”.
 Panel odczytuje publiczne Issues właściciela, także zamknięte. Najnowszy zgodny zapis danej wersji zastępuje wcześniejszy w widoku.
-Inne konta, PR-y, zmieniona treść zakresu i nieaktualne wersje nie są uznawane za zapisy.
+Inne konta, PR-y, zapisy rozpoznane jako utworzone przez aplikację GitHub, zmienione warunki lub zakres oraz nieaktualne wersje nie są uznawane za zapisy. Atrybucja do konta MatPomGit nie jest dowodem osobistego zatwierdzenia przez właściciela.
 Brak dostępu do GitHub API oznacza nieznany stan, a nie brak decyzji.
 
 - Rejestr jest publiczny. Umieszczaj w nim tylko publiczne metadane oraz uzasadnienia.
 - Dodawaj decyzje na podstawie zweryfikowanego wymagania właściciela, nie słów kluczowych o blokadach.
-- Używaj stabilnego klucza `MSC-...-ZAKRES:v1`. Zmień wersję przy każdej zmianie zakresu lub opcji.
-- Podaj źródło, warunki i co najmniej dwie odrębne opcje. Osobno weryfikuj każdą bramkę.
+- Używaj stabilnego klucza `MSC-...-ZAKRES:v1`. Zmień wersję przy każdej zmianie warunków, zakresu lub opcji.
+- Podaj źródło, warunki i co najmniej dwie odrębne opcje. Zapis obejmuje warunki decyzji. Osobno weryfikuj każdą bramkę.
+- CI wymaga poprawności wszystkich pozycji. Jeśli katalog artykułów i rejestr są niespójne w opublikowanych danych, panel pomija niepoprawne pozycje i wyświetla ostrzeżenie.
 - Zapis decyzji to deklaracja kierunku. Nie zmienia automatycznie manuskryptu, stanu T/E, zgody etycznej, PR ani kolejki Autopilota.
 - Agent rozliczający decyzję sprawdza aktualny stan, graf zależności i właściwe uprawnienia źródłowego projektu, a następnie odnotowuje Issue jako dowód.
 

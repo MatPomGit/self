@@ -14,6 +14,19 @@ assert.ok(decisions.length > 0);
 assert.throws(() => decisionsApi.validateDecisions([...decisions, decisions[0]], articles), /powtórzona/);
 assert.throws(() => decisionsApi.validateDecisions([{ ...decisions[0], source: 'https://other.example/MatPomGit/self' }], articles), /źródło/);
 assert.throws(() => decisionsApi.validateDecisions([{ ...decisions[0], articleId: 'MSC-NOT-FOUND' }], articles), /Niepoprawna/);
+const removedArticle = decisions[0].articleId;
+const remainingArticles = articles.filter(a => a.id !== removedArticle);
+const partial = decisionsApi.inspectDecisions(decisions, remainingArticles);
+assert.deepEqual(partial.decisions, decisions.filter(d => d.articleId !== removedArticle));
+assert.deepEqual(partial.errors.map(e => e.key), decisions.filter(d => d.articleId === removedArticle).map(d => d.key));
+const duplicate = decisionsApi.inspectDecisions([...decisions, decisions[0]], articles);
+assert.equal(duplicate.errors.length, 2, 'Reject both copies of an ambiguous key');
+assert.ok(!duplicate.decisions.some(d => d.key === decisions[0].key));
+assert.deepEqual(duplicate.decisions, decisions.slice(1));
+const invalid = decisionsApi.inspectDecisions([{ ...decisions[0], source: 'https://other.example/MatPomGit/self' }, ...decisions.slice(1)], articles);
+assert.equal(invalid.errors.length, 1);
+assert.deepEqual(invalid.decisions, decisions.slice(1));
+
 for (const d of decisions) {
   for (const c of d.choices) {
     const url = new URL(decisionsApi.decisionUrl(d, c));
@@ -22,6 +35,7 @@ for (const d of decisions) {
     assert.equal(url.searchParams.get('body'), decisionsApi.issueBody(d, c));
     assert.ok(url.searchParams.get('body').includes(d.articleId));
     assert.ok(url.searchParams.get('body').includes(c.meaning));
+    assert.ok(url.searchParams.get('body').includes(d.context));
   }
 }
 
@@ -31,7 +45,8 @@ const issue = (number, decision = d, choice = first, extra = {}) => ({
   number,
   title: decisionsApi.issueTitle(decision, choice),
   body: decisionsApi.issueBody(decision, choice),
-  user: { login: 'MatPomGit' },
+  user: { login: 'MatPomGit', id: 33669232 },
+  performed_via_github_app: null,
   author_association: 'OWNER',
   created_at: '2026-12-27T00:00:00Z',
   state: 'closed',
@@ -45,13 +60,23 @@ const receipts = decisionsApi.matchReceipts(decisions, [
   issue(7, { ...d, key: d.key.replace(':v1', ':v2') }),
   issue(8, d, first, { body: decisionsApi.issueBody(d, first).replace(d.articleId, other.articleId) }),
   issue(9, other, other.choices[0]),
-  issue(10, d, first, { body: 'DECISION-RECORD: ' + d.key + ' ' + first.id })
+  issue(10, d, first, { body: 'DECISION-RECORD: ' + d.key + ' ' + first.id }),
+  issue(11, d, first, { user: { login: 'MatPomGit', id: 12345 } }),
+  issue(12, d, first, { performed_via_github_app: { slug: 'chatgpt-codex-connector' } }),
+  issue(13, d, first, { user: { login: 'Other', id: 33669232 } }),
+  issue(14, d, first, { user: { login: 42, id: 33669232 } })
 ]);
 assert.equal(receipts.size, 2);
 assert.equal(receipts.get(d.key).number, 3);
 assert.equal(receipts.get(d.key).choice.id, second.id);
 assert.equal(receipts.get(other.key).number, 9);
 assert.equal(decisionsApi.receiptUrl(3), 'https://github.com/MatPomGit/self/issues/3');
+assert.equal(decisionsApi.matchReceipts([{ ...d, context: d.context + ' Zmienione warunki.' }], [issue(1)]).size, 0,
+  'A changed condition invalidates an otherwise identical receipt');
+assert.equal(decisionsApi.matchReceipts(decisions, [issue(1, d, first, {
+  performed_via_github_app: { slug: 'chatgpt-codex-connector' }
+})]).size, 0, 'An App-created issue from the owner account is not a recorded owner choice');
+
 
 (async () => {
   const calls = [];
@@ -88,14 +113,16 @@ assert.equal(decisionsApi.receiptUrl(3), 'https://github.com/MatPomGit/self/issu
     createElement() { return new Element(); }
   };
   let apiOk = true;
+  let activeArticles = articles;
   const response = async url => url === 'status.json'
     ? { ok: true, json: async () => status }
-    : { ok: true, json: async () => articles };
+    : { ok: true, json: async () => activeArticles };
   const ctx = vm.createContext({ document: doc, ArticleDecisions: {
     ...decisionsApi,
-    fetchReceipts: async () => {
+    fetchReceipts: async active => {
       if (!apiOk) throw new Error('offline');
-      return receipts;
+      const activeKeys = new Set(active.map(d => d.key));
+      return new Map([...receipts].filter(([key]) => activeKeys.has(key)));
     }
   }, fetch: response, localStorage: {}, console });
   const html = read('a/index.html');
@@ -121,5 +148,23 @@ assert.equal(decisionsApi.receiptUrl(3), 'https://github.com/MatPomGit/self/issu
   assert.equal(el('kpi-decisions').textContent, '—');
   assert.match(el('decision-readback').textContent, /Nie udało/);
   assert.ok(el('owner-decisions-list').innerHTML.includes('Nie można potwierdzić zapisu'));
+  assert.ok(html.includes('Z pozycją w rejestrze decyzji'));
+  assert.ok(html.includes('Zapis konta MatPomGit'));
+  assert.ok(!html.includes('Zapis autora · Issue'));
+
+  // A stale catalog entry must not disable decisions for unrelated articles.
+  activeArticles = remainingArticles;
+  apiOk = true;
+  await vm.runInContext('load()', ctx);
+  assert.equal(el('decision-data-warning').hidden, false);
+  assert.match(el('decision-data-warning').textContent, /Pominięto/);
+  assert.equal(el('refresh-decisions').disabled, false);
+  assert.ok(!el('owner-decisions-list').innerHTML.includes('decision-' + d.key));
+  for (const valid of partial.decisions) {
+    assert.ok(el('owner-decisions-list').innerHTML.includes('decision-' + valid.key));
+  }
+  const activeReceipts = [...receipts.keys()].filter(key => partial.decisions.some(d => d.key === key));
+  assert.equal(el('kpi-decisions').textContent, String(partial.decisions.length - activeReceipts.length));
+
   console.log('Article decision registry, GitHub receipts, dashboard interactions: PASS');
 })().catch(err => { console.error(err); process.exitCode = 1; });

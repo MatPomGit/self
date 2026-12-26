@@ -115,8 +115,10 @@
         <button class="btn" type="button" id="refresh-decisions">Odśwież zapisy</button>
       </div>
       <p class="sub">Wybierz decyzję przy artykule i zatwierdź gotowy formularz Issue na GitHub jako MatPomGit.
-        Zapisy są publiczne. Wybór nie potwierdza spełnienia bramek naukowych, technicznych ani etycznych.</p>
+        Zapisy są publiczne. Panel odczytuje zapisy konta MatPomGit, z pominięciem rozpoznanych aplikacji GitHub.
+        Zapis nie dowodzi osobistego zatwierdzenia ani spełnienia bramek naukowych, technicznych lub etycznych.</p>
       <div class="sub" id="decision-readback" role="status" aria-live="polite">Ładowanie decyzji...</div>
+      <div class="sub" id="decision-data-warning" role="status" hidden></div>
       <div class="decision-source"><a href="https://github.com/MatPomGit/self/issues?q=is%3Aissue+author%3AMatPomGit+%22Decyzja+%2Fa%22" target="_blank" rel="noopener noreferrer">Otwórz rejestr na GitHub</a></div>
       <div class="cards" id="owner-decisions-list"></div>
     </section>
@@ -158,7 +160,7 @@
       <select id="f-project"><option value="">Wszystkie programy</option></select>
       <select id="f-decision" aria-label="Filtr decyzji">
         <option value="">Wszystkie artykuły</option>
-        <option value="decision">Z decyzją właściciela</option>
+        <option value="decision">Z pozycją w rejestrze decyzji</option>
         <option value="pending">Bez potwierdzonego zapisu decyzji</option>
       </select>
       <select id="f-sort">
@@ -185,6 +187,7 @@
     let allArticles = [];
     let autoBlockers = [];
     let ownerDecisions = [];
+    let registryErrors = [];
     let recentDecisions = [];
     let decisionReceipts = new Map();
     let receiptsState = 'loading';
@@ -211,7 +214,7 @@
           <div class="decision-source"><a href="${esc(d.source)}" target="_blank" rel="noopener noreferrer">Źródło i warunki</a></div>
           ${decisionControls(d)}
         </article>`
-      ).join('') || '<div class="empty">Brak decyzji w rejestrze.</div>';
+      ).join('') || (registryErrors.length ? '<div class="empty">Brak poprawnych decyzji w rejestrze.</div>' : '<div class="empty">Brak decyzji w rejestrze.</div>');
       document.getElementById('kpi-decisions').textContent = receiptsState === 'ready'
         ? String(ownerDecisions.length - decisionReceipts.size) : '—';
     }
@@ -224,7 +227,7 @@
       });
       const decs = [...newRows, ...recentDecisions].sort((a, b) => String(b.date).localeCompare(String(a.date)));
       document.getElementById('decisions-body').innerHTML = decs.map(d =>
-        `<tr><td>${esc(d.date)}</td><td><strong>${esc(d.item)}</strong></td><td>${esc(d.decision)}</td><td>${esc(d.reason)}${d.number ? `<div class="meta"><a href="${esc(ArticleDecisions.receiptUrl(d.number))}">Zapis autora · Issue #${d.number}</a> · do rozliczenia w repozytorium</div>` : ''}</td></tr>`
+        `<tr><td>${esc(d.date)}</td><td><strong>${esc(d.item)}</strong></td><td>${esc(d.decision)}</td><td>${esc(d.reason)}${d.number ? `<div class="meta"><a href="${esc(ArticleDecisions.receiptUrl(d.number))}">Zapis konta MatPomGit · Issue #${d.number}</a> · do rozliczenia w repozytorium</div>` : ''}</td></tr>`
       ).join('') || '<tr><td colspan="4" class="empty">Brak zapisanych decyzji.</td></tr>';
     }
 
@@ -240,7 +243,7 @@
       renderArticles();
       renderRecentDecisions();
       try {
-        decisionReceipts = await ArticleDecisions.fetchReceipts(ownerDecisions);
+        decisionReceipts = ownerDecisions.length ? await ArticleDecisions.fetchReceipts(ownerDecisions) : new Map();
         receiptsState = 'ready';
         status.textContent = `${ownerDecisions.length - decisionReceipts.size} bez zapisu · ${decisionReceipts.size} zapisanych w GitHub. Kolejny wybór dla tej samej wersji decyzji zastępuje poprzedni w widoku.`;
       } catch (error) {
@@ -356,10 +359,18 @@
         const status = await statusRes.json();
         allArticles = await articlesRes.json();
         try {
-          ownerDecisions = ArticleDecisions.validateDecisions(status.ownerDecisions, allArticles);
+          const registry = ArticleDecisions.inspectDecisions(status.ownerDecisions, allArticles);
+          ownerDecisions = registry.decisions;
+          registryErrors = registry.errors;
           decisionsReady = true;
+          if (registryErrors.length) {
+            const warning = document.getElementById('decision-data-warning');
+            warning.textContent = `Pominięto ${registryErrors.length} niepoprawnych pozycji (${registryErrors.map(e => e.key + ': ' + e.message).join('; ')}). Licznik obejmuje wyłącznie poprawne decyzje.`;
+            warning.hidden = false;
+          }
         } catch (error) {
           ownerDecisions = [];
+          registryErrors = [{ message: error.message }];
           receiptsState = 'unavailable';
           document.getElementById('decision-readback').textContent = 'Rejestr decyzji jest niedostępny: ' + error.message;
           document.getElementById('refresh-decisions').disabled = true;
@@ -420,6 +431,7 @@
         });
         renderArticles();
         if (decisionsReady) await refreshDecisionReceipts();
+        else renderDecisionCards();
       } catch (err) {
         document.getElementById('updated-line').textContent = 'Błąd ładowania danych: ' + err.message;
       }
