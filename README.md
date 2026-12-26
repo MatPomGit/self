@@ -83,6 +83,24 @@ python scripts/sync_materials.py --write
 python scripts/classify_materials.py --write
 ```
 
+## Dashboard decyzji artykułów (/a)
+
+Sekcja „Decyzje właściciela” oraz wiersze artykułów pokazują decyzje z `a/status.json` (`ownerDecisions`).
+Każdy wybór otwiera formularz nowego Issue w tym repozytorium z dokładnym ID artykułu, wersją decyzji i jej zakresem.
+Zaloguj się jako `MatPomGit` i zatwierdź formularz. Po powrocie użyj przycisku „Odśwież zapisy”.
+Panel odczytuje publiczne Issues właściciela, także zamknięte. Najnowszy zgodny zapis danej wersji zastępuje wcześniejszy w widoku.
+Inne konta, PR-y, zmieniona treść zakresu i nieaktualne wersje nie są uznawane za zapisy.
+Brak dostępu do GitHub API oznacza nieznany stan, a nie brak decyzji.
+
+- Rejestr jest publiczny. Umieszczaj w nim tylko publiczne metadane oraz uzasadnienia.
+- Dodawaj decyzje na podstawie zweryfikowanego wymagania właściciela, nie słów kluczowych o blokadach.
+- Używaj stabilnego klucza `MSC-...-ZAKRES:v1`. Zmień wersję przy każdej zmianie zakresu lub opcji.
+- Podaj źródło, warunki i co najmniej dwie odrębne opcje. Osobno weryfikuj każdą bramkę.
+- Zapis decyzji to deklaracja kierunku. Nie zmienia automatycznie manuskryptu, stanu T/E, zgody etycznej, PR ani kolejki Autopilota.
+- Agent rozliczający decyzję sprawdza aktualny stan, graf zależności i właściwe uprawnienia źródłowego projektu, a następnie odnotowuje Issue jako dowód.
+
+Testy: `node tests/test_article_decisions.js`.
+
 ## Dane i uprawnienia
 
 **Uwaga:** `files/` jest katalogiem publicznym. Udostępnione w nim dokumenty, pliki CSV i XLSX są dostępne bez uwierzytelnienia. Zawiera także przykładowe nagrania EEG pochodzące z pomiarów autora. Przed dodaniem nowych plików należy sprawdzić ich zawartość, prywatność i prawa do rozpowszechniania.

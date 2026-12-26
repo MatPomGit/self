@@ -39,6 +39,24 @@
     .actions { display: flex; gap: 8px; align-items: center; }
     .btn { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font: inherit; font-size: .88rem; cursor: pointer; text-decoration: none; }
     .btn:hover { border-color: var(--accent); }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .decision-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .decision-actions .btn { display: inline-flex; align-items: center; min-height: 40px; }
+    .decision-actions .btn { color: var(--accent); }
+    .decision-card { border-left: 3px solid var(--accent); scroll-margin-top: 16px; }
+    .decision-state { margin: 8px 0 0; font-size: .83rem; color: var(--muted); }
+    .decision-state.recorded { color: var(--ok); }
+    .decision-context { margin-top: 8px; }
+    .decision-cell { min-width: 260px; }
+    .decision-cell .decision-actions .btn { font-size: .8rem; }
+    .decision-source { margin-top: 8px; font-size: .82rem; }
+    .decision-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+    .decision-header h2 { margin: 18px 0 0; }
+    .decision-header .btn { margin-top: 12px; }
+    @media (max-width: 400px) {
+      .cards { grid-template-columns: minmax(0, 1fr); }
+      .page { width: calc(100% - 24px); }
+    }
     .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 20px; }
     .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
     .kpi .label { font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
@@ -88,6 +106,19 @@
       <div class="kpi"><div class="label">Cele ≥ 100 pkt MNiSW</div><div class="val" id="kpi-pts">—</div></div>
       <div class="kpi"><div class="label">Artykuły z blokadą / warunkiem</div><div class="val" id="kpi-blockers">—</div></div>
       <div class="kpi"><div class="label">Twoje otwarte zadania</div><div class="val" id="kpi-tasks">—</div></div>
+      <div class="kpi"><div class="label">Decyzje bez zapisu</div><div class="val" id="kpi-decisions">—</div></div>
+    </section>
+
+    <section aria-labelledby="owner-decisions-title">
+      <div class="decision-header">
+        <h2 id="owner-decisions-title">Decyzje właściciela</h2>
+        <button class="btn" type="button" id="refresh-decisions">Odśwież zapisy</button>
+      </div>
+      <p class="sub">Wybierz decyzję przy artykule i zatwierdź gotowy formularz Issue na GitHub jako MatPomGit.
+        Zapisy są publiczne. Wybór nie potwierdza spełnienia bramek naukowych, technicznych ani etycznych.</p>
+      <div class="sub" id="decision-readback" role="status" aria-live="polite">Ładowanie decyzji...</div>
+      <div class="decision-source"><a href="https://github.com/MatPomGit/self/issues?q=is%3Aissue+author%3AMatPomGit+%22Decyzja+%2Fa%22" target="_blank" rel="noopener noreferrer">Otwórz rejestr na GitHub</a></div>
+      <div class="cards" id="owner-decisions-list"></div>
     </section>
 
     <h2>Twoje zadania do wykonania</h2>
@@ -125,6 +156,11 @@
     <div class="filters">
       <input type="search" id="f-search" placeholder="Szukaj po ID, tytule, czasopiśmie, statusie...">
       <select id="f-project"><option value="">Wszystkie programy</option></select>
+      <select id="f-decision" aria-label="Filtr decyzji">
+        <option value="">Wszystkie artykuły</option>
+        <option value="decision">Z decyzją właściciela</option>
+        <option value="pending">Bez potwierdzonego zapisu decyzji</option>
+      </select>
       <select id="f-sort">
         <option value="progress_desc">Sortuj: postęp malejąco</option>
         <option value="points_desc">Sortuj: punkty MNiSW malejąco</option>
@@ -139,14 +175,86 @@
     </div>
 
     <footer>
-      Widok informacyjny (<code>noindex, nofollow</code>). Wartości procentowe mają charakter orientacyjny zgodnie z <a href="../docs/MANUSCRIPT_PROGRESS.md">metodyką szacowania postępu</a>. Punkty ministerialne wymagają każdorazowego potwierdzenia w PBN/POL-on przed zgłoszeniem.
+      Dashboard z publicznym rejestrem decyzji (<code>noindex, nofollow</code>). Wartości procentowe mają charakter orientacyjny zgodnie z <a href="../docs/MANUSCRIPT_PROGRESS.md">metodyką szacowania postępu</a>. Punkty ministerialne wymagają każdorazowego potwierdzenia w PBN/POL-on przed zgłoszeniem.
     </footer>
   </div>
 
+  <script src="../docs/assets/js/article-decisions.js"></script>
   <script>
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     let allArticles = [];
     let autoBlockers = [];
+    let ownerDecisions = [];
+    let recentDecisions = [];
+    let decisionReceipts = new Map();
+    let receiptsState = 'loading';
+    let decisionsReady = false;
+
+    function decisionControls(d) {
+      const record = decisionReceipts.get(d.key);
+      const state = record
+        ? `<div class="decision-state recorded">Zapisano: <strong>${esc(record.choice.label)}</strong> · <a href="${esc(ArticleDecisions.receiptUrl(record.number))}">Issue #${record.number}</a></div>`
+        : `<div class="decision-state">${receiptsState === 'ready' ? 'Brak zapisu decyzji' : receiptsState === 'loading' ? 'Sprawdzanie zapisu...' : 'Nie można potwierdzić zapisu'}</div>`;
+      return state + `<div class="decision-actions" aria-label="Wybór dla ${esc(d.articleId)}">${d.choices.map(c =>
+        `<a class="btn" href="${esc(ArticleDecisions.decisionUrl(d, c))}" target="_blank" rel="noopener noreferrer" title="${esc(c.meaning)}" aria-label="${esc(d.articleId + ': ' + c.label + ' (otwórz GitHub)')}">${esc(c.label)}</a>`
+      ).join('')}</div>`;
+    }
+
+    function renderDecisionCards() {
+      const sorted = [...ownerDecisions].sort((a, b) =>
+        Number(decisionReceipts.has(a.key)) - Number(decisionReceipts.has(b.key)));
+      document.getElementById('owner-decisions-list').innerHTML = sorted.map(d =>
+        `<article class="card decision-card" id="decision-${esc(d.key)}">
+          <div class="card-top"><strong>${esc(d.articleId)}</strong>${d.optional ? '<span class="badge">Opcjonalne wznowienie</span>' : ''}</div>
+          <h3>${esc(d.title)}</h3>
+          <p>${esc(d.context)}</p>
+          <div class="decision-source"><a href="${esc(d.source)}" target="_blank" rel="noopener noreferrer">Źródło i warunki</a></div>
+          ${decisionControls(d)}
+        </article>`
+      ).join('') || '<div class="empty">Brak decyzji w rejestrze.</div>';
+      document.getElementById('kpi-decisions').textContent = receiptsState === 'ready'
+        ? String(ownerDecisions.length - decisionReceipts.size) : '—';
+    }
+
+    function renderRecentDecisions() {
+      const newRows = ownerDecisions.filter(d => decisionReceipts.has(d.key)).map(d => {
+        const record = decisionReceipts.get(d.key);
+        return { date: record.date.slice(0, 10), item: d.articleId, decision: record.choice.label,
+          reason: record.choice.meaning, number: record.number };
+      });
+      const decs = [...newRows, ...recentDecisions].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      document.getElementById('decisions-body').innerHTML = decs.map(d =>
+        `<tr><td>${esc(d.date)}</td><td><strong>${esc(d.item)}</strong></td><td>${esc(d.decision)}</td><td>${esc(d.reason)}${d.number ? `<div class="meta"><a href="${esc(ArticleDecisions.receiptUrl(d.number))}">Zapis autora · Issue #${d.number}</a> · do rozliczenia w repozytorium</div>` : ''}</td></tr>`
+      ).join('') || '<tr><td colspan="4" class="empty">Brak zapisanych decyzji.</td></tr>';
+    }
+
+    async function refreshDecisionReceipts() {
+      if (!decisionsReady) return;
+      const button = document.getElementById('refresh-decisions');
+      const status = document.getElementById('decision-readback');
+      button.disabled = true;
+      receiptsState = 'loading';
+      decisionReceipts = new Map();
+      status.textContent = 'Sprawdzanie zapisów w GitHub...';
+      renderDecisionCards();
+      renderArticles();
+      renderRecentDecisions();
+      try {
+        decisionReceipts = await ArticleDecisions.fetchReceipts(ownerDecisions);
+        receiptsState = 'ready';
+        status.textContent = `${ownerDecisions.length - decisionReceipts.size} bez zapisu · ${decisionReceipts.size} zapisanych w GitHub. Kolejny wybór dla tej samej wersji decyzji zastępuje poprzedni w widoku.`;
+      } catch (error) {
+        receiptsState = 'unavailable';
+        status.textContent = 'Nie udało się potwierdzić zapisów GitHub. Otwórz rejestr lub spróbuj ponownie.';
+      } finally {
+        renderDecisionCards();
+        renderArticles();
+        renderRecentDecisions();
+        button.disabled = false;
+      }
+    }
+
+    document.getElementById('refresh-decisions').addEventListener('click', refreshDecisionReceipts);
 
     document.getElementById('theme-btn').addEventListener('click', () => {
       const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -200,8 +308,12 @@
       const q = document.getElementById('f-search').value.trim().toLowerCase();
       const proj = document.getElementById('f-project').value;
       const sort = document.getElementById('f-sort').value;
+      const decisionFilter = document.getElementById('f-decision').value;
       let rows = allArticles.filter((a) => {
         if (proj && (a.project || '') !== proj) return false;
+        const applicable = ownerDecisions.filter(d => d.articleId === a.id);
+        if (decisionFilter === 'decision' && !applicable.length) return false;
+        if (decisionFilter === 'pending' && !applicable.some(d => !decisionReceipts.has(d.key))) return false;
         if (!q) return true;
         return [a.id, a.title, a.journal, a.status, a.nextStep, a.project].some((v) => String(v || '').toLowerCase().includes(q));
       });
@@ -220,13 +332,16 @@
         const pts = a.ministerialPoints ? `<strong>${esc(a.ministerialPoints)} pkt</strong>` : '<span class="muted">do weryfikacji</span>';
         const jName = a.journal ? esc(a.journal) : '<span class="muted">nieprzypisane</span>';
         const next = a.nextStep ? `<div class="meta">Następny krok: ${esc(a.nextStep)}</div>` : '';
+        const controls = ownerDecisions.filter(d => d.articleId === a.id).map(d =>
+          `<div class="decision-cell decision-context"><a href="#decision-${esc(d.key)}"><strong>${esc(d.title)}</strong></a>${decisionControls(d)}</div>`
+        ).join('');
         return `<tr>
           <td><strong>${esc(a.id)}</strong></td>
           <td>${esc(a.project)}</td>
           <td><div>${esc(a.title)}</div>${next}</td>
           <td><div>${jName}</div><div class="meta">${pts}</div></td>
           <td><strong>${pct}%</strong><div class="bar"><span style="width:${pct}%"></span></div></td>
-          <td>${esc(a.status)}</td>
+          <td>${esc(a.status)}${controls}</td>
         </tr>`;
       }).join('');
     }
@@ -237,19 +352,33 @@
           fetch('status.json', { cache: 'no-store' }),
           fetch('../docs/data/in-progress.json', { cache: 'no-store' })
         ]);
+        if (!statusRes.ok || !articlesRes.ok) throw new Error('Dane dashboardu są niedostępne');
         const status = await statusRes.json();
         allArticles = await articlesRes.json();
+        try {
+          ownerDecisions = ArticleDecisions.validateDecisions(status.ownerDecisions, allArticles);
+          decisionsReady = true;
+        } catch (error) {
+          ownerDecisions = [];
+          receiptsState = 'unavailable';
+          document.getElementById('decision-readback').textContent = 'Rejestr decyzji jest niedostępny: ' + error.message;
+          document.getElementById('refresh-decisions').disabled = true;
+        }
 
         document.getElementById('updated-line').textContent = `Ostatnia aktualizacja: ${status.updatedAt} · ${status.schedule}`;
         const tasks = Array.isArray(status.ownerTasks) ? status.ownerTasks : [];
         document.getElementById('kpi-tasks').textContent = String(tasks.length);
         document.getElementById('tasks-list').innerHTML = tasks.map((t) => {
           const cls = t.priority === 'P0' ? 'p0' : (t.priority === 'P1' ? 'p1' : '');
+          const links = ownerDecisions.filter(d => d.taskId === t.id).map(d =>
+            `<a class="btn" href="#decision-${esc(d.key)}">Podejmij decyzję · ${esc(d.articleId)}</a>`
+          ).join('');
           return `<article class="card">
             <div class="card-top"><span class="badge ${cls}">${esc(t.priority)} · ${esc(t.id)}</span><span class="muted">${esc(t.status)}</span></div>
             <h3>${esc(t.title)}</h3>
             <p>${esc(t.action)}</p>
             <div class="meta">${esc(t.venue)}</div>
+            ${links ? `<div class="decision-actions">${links}</div>` : ''}
           </article>`;
         }).join('') || '<div class="empty">Brak otwartych zadań.</div>';
 
@@ -274,10 +403,8 @@
         });
         renderAutoBlockers();
 
-        const decs = Array.isArray(status.decisions) ? status.decisions : [];
-        document.getElementById('decisions-body').innerHTML = decs.map((d) =>
-          `<tr><td>${esc(d.date)}</td><td><strong>${esc(d.item)}</strong></td><td>${esc(d.decision)}</td><td>${esc(d.reason)}</td></tr>`
-        ).join('') || '<tr><td colspan="4" class="empty">Brak zapisanych decyzji.</td></tr>';
+        recentDecisions = Array.isArray(status.decisions) ? status.decisions : [];
+        renderRecentDecisions();
 
         const total = allArticles.length;
         const avg = total ? Math.round(allArticles.reduce((s, a) => s + (Number(a.progress) || 0), 0) / total) : 0;
@@ -292,12 +419,13 @@
           opt.value = p; opt.textContent = p; sel.appendChild(opt);
         });
         renderArticles();
+        if (decisionsReady) await refreshDecisionReceipts();
       } catch (err) {
         document.getElementById('updated-line').textContent = 'Błąd ładowania danych: ' + err.message;
       }
     }
 
-    ['f-search', 'f-project', 'f-sort'].forEach((id) => {
+    ['f-search', 'f-project', 'f-sort', 'f-decision'].forEach((id) => {
       document.getElementById(id).addEventListener('input', renderArticles);
       document.getElementById(id).addEventListener('change', renderArticles);
     });
