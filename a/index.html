@@ -4,471 +4,66 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Dashboard artykułów, blokad i zadań · matpom.pl/a</title>
-  <script>
-    (() => {
-      let stored = null;
-      try { stored = localStorage.getItem('self-theme'); } catch (e) {}
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      document.documentElement.dataset.theme = stored === 'dark' || (stored !== 'light' && prefersDark) ? 'dark' : 'light';
-    })();
-  </script>
+  <title>Prywatny dashboard · matpom.pl/a</title>
   <style>
-    :root {
-      --bg: #ffffff; --surface: #f7f9fc; --text: #1b2430; --muted: #5d6a78;
-      --line: #dde4ec; --accent: #1d4f7a; --accent-soft: #eef3f8;
-      --ok: #1f6f43; --ok-soft: #e9f6ee; --warn: #9a5b00; --warn-soft: #fff5e5;
-      --p0: #9f1d20; --p0-soft: #fdeeee;
-      --serif: Georgia, "Times New Roman", serif;
-      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    }
-    :root[data-theme="dark"] {
-      --bg: #0f141b; --surface: #161d27; --text: #e6edf5; --muted: #9aa8b8;
-      --line: #273241; --accent: #7ab3e6; --accent-soft: #1b2838;
-      --ok: #6ee7a8; --ok-soft: #132c1f; --warn: #f6c46b; --warn-soft: #312510;
-      --p0: #f28b8d; --p0-soft: #33191b;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.5; }
-    a { color: var(--accent); }
-    .page { width: min(1240px, calc(100% - 32px)); margin: 0 auto; padding: 24px 0 48px; }
-    header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 24px; flex-wrap: wrap; }
-    h1 { margin: 0; font-family: var(--serif); font-size: clamp(1.5rem, 2.5vw, 2.1rem); }
-    h2 { margin: 28px 0 12px; font-family: var(--serif); font-size: 1.25rem; }
-    .sub { color: var(--muted); font-size: .92rem; margin-top: 6px; }
-    .actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-    .push-panel { margin-bottom: 20px; }
-    .push-panel summary { cursor: pointer; font-weight: 600; }
-    .push-panel p { margin: 8px 0; }
-    .push-panel .actions { margin-top: 12px; }
-    .btn { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font: inherit; font-size: .88rem; cursor: pointer; text-decoration: none; }
-    .btn:hover { border-color: var(--accent); }
-    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-    .decision-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .decision-actions .btn { display: inline-flex; align-items: center; min-height: 40px; }
-    .decision-actions .btn { color: var(--accent); }
-    .decision-card { border-left: 3px solid var(--accent); scroll-margin-top: 16px; }
-    .decision-state { margin: 8px 0 0; font-size: .83rem; color: var(--muted); }
-    .decision-state.recorded { color: var(--ok); }
-    .decision-context { margin-top: 8px; }
-    .decision-cell { min-width: 260px; }
-    .decision-cell .decision-actions .btn { font-size: .8rem; }
-    .decision-source { margin-top: 8px; font-size: .82rem; }
-    .decision-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
-    .decision-header h2 { margin: 18px 0 0; }
-    .decision-header .btn { margin-top: 12px; }
-    @media (max-width: 400px) {
-      .cards { grid-template-columns: minmax(0, 1fr); }
-      .page { width: calc(100% - 24px); }
-    }
-    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 20px; }
-    .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
-    .kpi .label { font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
-    .kpi .val { font-size: 1.65rem; font-weight: 700; margin-top: 4px; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
-    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
-    .card-top { display: flex; justify-content: space-between; gap: 8px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
-    .badge { display: inline-block; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
-    .badge.p0 { background: var(--p0-soft); color: var(--p0); }
-    .badge.p1 { background: var(--warn-soft); color: var(--warn); }
-    .badge.ok { background: var(--ok-soft); color: var(--ok); }
-    .card h3 { margin: 4px 0 6px; font-size: 1rem; }
-    .card p { margin: 0; font-size: .9rem; color: var(--muted); }
-    .meta { font-size: .82rem; color: var(--muted); margin-top: 8px; }
-    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
-    input, select { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: inherit; font-size: .9rem; }
-    input[type="search"] { flex: 1 1 260px; }
-    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-    table { width: 100%; border-collapse: collapse; font-size: .88rem; min-width: 820px; }
-    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-    th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--accent-soft); position: sticky; top: 0; }
-    tr:last-child td { border-bottom: 0; }
-    .bar { width: 84px; height: 8px; background: var(--line); border-radius: 999px; overflow: hidden; margin-top: 4px; }
-    .bar > span { display: block; height: 100%; background: var(--accent); }
-    .muted { color: var(--muted); }
-    .empty { padding: 18px; text-align: center; color: var(--muted); }
-    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted); }
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+    main { max-width: 34rem; padding: 2rem; }
+    a { color: inherit; }
+    .button { display: inline-block; padding: .8rem 1.2rem; border: 1px solid currentColor; border-radius: .65rem; }
+    [hidden] { display: none !important; }
+    input { font: inherit; max-width: 100%; width: 100%; padding: .6rem; box-sizing: border-box; }
   </style>
 </head>
 <body>
-  <div class="page">
-    <header>
-      <div>
-        <h1>Dashboard artykułów, blokad i zadań</h1>
-        <div class="sub">Stan publicznego portfolio artykułów, aktywnych blokad oraz Twoich najbliższych decyzji. Aktualizacja automatyczna: co tydzień w poniedziałek.</div>
-        <div class="sub" id="updated-line">Ładowanie daty aktualizacji...</div>
-      </div>
-      <div class="actions">
-        <a class="btn" href="/">← matpom.pl</a>
-        <button class="btn" id="theme-btn" type="button">Motyw</button>
-      </div>
-    </header>
-
-    <details class="card push-panel" id="push-panel">
-      <summary>🔔 Powiadomienia na telefon</summary>
-      <p class="sub">Codziennie rano: decyzje bez zapisu i pilne zadania (P0/P1). Powiadomienie otwiera ten panel, także gdy strona jest zamknięta.</p>
-      <p id="push-state" role="status" aria-live="polite">Sprawdzanie obsługi powiadomień…</p>
-      <div class="actions">
-        <button class="btn" type="button" id="push-pair" disabled>Włącz na tym urządzeniu</button>
-        <button class="btn" type="button" id="push-disable" hidden>Wyłącz na tym urządzeniu</button>
-      </div>
-      <div id="push-setup" hidden>
-        <p>Jednorazowo skopiuj konfigurację i zapisz ją w GitHub Actions jako sekret <code>ARTICLES_PUSH_CONFIG</code> (konto właściciela). Nie przesyłaj jej w Issue ani w wiadomości.</p>
-        <div class="actions">
-          <button class="btn" id="push-copy" type="button">Skopiuj konfigurację</button>
-          <a class="btn" href="https://github.com/MatPomGit/self/settings/secrets/actions/new" target="_blank" rel="noopener noreferrer">Zapisz sekret</a>
-          <a class="btn" href="https://github.com/MatPomGit/self/actions/workflows/article-notifications.yml" target="_blank" rel="noopener noreferrer">Uruchom test wysyłki</a>
-        </div>
-      </div>
-    </details>
-
-    <section class="kpis" aria-label="Podsumowanie">
-      <div class="kpi"><div class="label">Artykuły w wykazie</div><div class="val" id="kpi-total">—</div></div>
-      <div class="kpi"><div class="label">Średni szacowany postęp</div><div class="val" id="kpi-avg">—</div></div>
-      <div class="kpi"><div class="label">Cele ≥ 100 pkt MNiSW</div><div class="val" id="kpi-pts">—</div></div>
-      <div class="kpi"><div class="label">Artykuły z blokadą / warunkiem</div><div class="val" id="kpi-blockers">—</div></div>
-      <div class="kpi"><div class="label">Twoje otwarte zadania</div><div class="val" id="kpi-tasks">—</div></div>
-      <div class="kpi"><div class="label">Decyzje bez zapisu</div><div class="val" id="kpi-decisions">—</div></div>
-    </section>
-
-    <section aria-labelledby="owner-decisions-title">
-      <div class="decision-header">
-        <h2 id="owner-decisions-title">Decyzje właściciela</h2>
-        <button class="btn" type="button" id="refresh-decisions">Odśwież zapisy</button>
-      </div>
-      <p class="sub">Wybierz decyzję przy artykule i zatwierdź gotowy formularz Issue na GitHub jako MatPomGit.
-        Zapisy są publiczne. Panel odczytuje zapisy konta MatPomGit, z pominięciem rozpoznanych aplikacji GitHub.
-        Zapis nie dowodzi osobistego zatwierdzenia ani spełnienia bramek naukowych, technicznych lub etycznych.</p>
-      <div class="sub" id="decision-readback" role="status" aria-live="polite">Ładowanie decyzji...</div>
-      <div class="sub" id="decision-data-warning" role="status" hidden></div>
-      <div class="decision-source"><a href="https://github.com/MatPomGit/self/issues?q=is%3Aissue+author%3AMatPomGit+%22Decyzja+%2Fa%22" target="_blank" rel="noopener noreferrer">Otwórz rejestr na GitHub</a></div>
-      <div class="cards" id="owner-decisions-list"></div>
-    </section>
-
-    <h2>Twoje zadania do wykonania</h2>
-    <div class="cards" id="tasks-list"><div class="empty">Ładowanie zadań...</div></div>
-
-    <h2>Najważniejsze zweryfikowane blokady</h2>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>ID / zakres</th><th>Kategoria</th><th>Priorytet</th><th>Czego dotyczy blokada</th><th>Co ją odblokuje</th></tr></thead>
-        <tbody id="verified-blockers-body"><tr><td colspan="5" class="empty">Ładowanie blokad...</td></tr></tbody>
-      </table>
-    </div>
-
-    <h2>Wszystkie blokady i warunki wykryte w <code>docs/data/in-progress.json</code></h2>
-    <div class="filters">
-      <input type="search" id="b-search" placeholder="Szukaj w blokadach po ID, tytule, kategorii, opisie...">
-      <select id="b-cat"><option value="">Wszystkie kategorie blokad</option></select>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>ID</th><th>Program</th><th>Kategoria blokady</th><th>Czego dotyczy (status / bramka / następny krok)</th></tr></thead>
-        <tbody id="auto-blockers-body"><tr><td colspan="4" class="empty">Ładowanie blokad z wykazu...</td></tr></tbody>
-      </table>
-    </div>
-
-    <h2>Ostatnie decyzje</h2>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Data</th><th>Pozycja</th><th>Decyzja</th><th>Uzasadnienie</th></tr></thead>
-        <tbody id="decisions-body"><tr><td colspan="4" class="empty">Ładowanie decyzji...</td></tr></tbody>
-      </table>
-    </div>
-
-    <h2>Wszystkie artykuły (z <code>docs/data/in-progress.json</code>)</h2>
-    <div class="filters">
-      <input type="search" id="f-search" placeholder="Szukaj po ID, tytule, czasopiśmie, statusie...">
-      <select id="f-project"><option value="">Wszystkie programy</option></select>
-      <select id="f-decision" aria-label="Filtr decyzji">
-        <option value="">Wszystkie artykuły</option>
-        <option value="decision">Z pozycją w rejestrze decyzji</option>
-        <option value="pending">Bez potwierdzonego zapisu decyzji</option>
-      </select>
-      <select id="f-sort">
-        <option value="progress_desc">Sortuj: postęp malejąco</option>
-        <option value="points_desc">Sortuj: punkty MNiSW malejąco</option>
-        <option value="id_asc">Sortuj: ID rosnąco</option>
-      </select>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>ID</th><th>Program</th><th>Tytuł i następny krok</th><th>Czasopismo / pkt</th><th>Postęp</th><th>Status</th></tr></thead>
-        <tbody id="articles-body"><tr><td colspan="6" class="empty">Ładowanie artykułów...</td></tr></tbody>
-      </table>
-    </div>
-
-    <footer>
-      Dashboard z publicznym rejestrem decyzji (<code>noindex, nofollow</code>). Wartości procentowe mają charakter orientacyjny zgodnie z <a href="../docs/MANUSCRIPT_PROGRESS.md">metodyką szacowania postępu</a>. Punkty ministerialne wymagają każdorazowego potwierdzenia w PBN/POL-on przed zgłoszeniem.
-    </footer>
-  </div>
-
-  <script src="../docs/assets/js/article-decisions.js"></script>
-  <script src="./push.js" defer></script>
+  <main>
+    <h1>Panel prywatny</h1>
+    <p>Dostęp wyłącznie dla właściciela na urządzeniach połączonych z Tailscale.</p>
+    <p><a class="button" id="open-dashboard" hidden rel="noreferrer">Otwórz dashboard</a></p>
+    <form id="private-address">
+      <label for="endpoint">Adres HTTPS otrzymany przy uruchomieniu Tailscale Serve</label>
+      <input id="endpoint" type="url" required autocomplete="off" placeholder="https://nazwa.ts.net:8444/a/">
+      <p><button class="button" type="submit">Zapisz adres na tym urządzeniu</button></p>
+    </form>
+    <p id="route-state" role="status"></p>
+    <p>Jeśli panel jest niedostępny, sprawdź połączenie z Tailscale.</p>
+    <a href="/">Wróć na matpom.pl</a>
+  </main>
   <script>
-    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    let allArticles = [];
-    let autoBlockers = [];
-    let ownerDecisions = [];
-    let registryErrors = [];
-    let recentDecisions = [];
-    let decisionReceipts = new Map();
-    let receiptsState = 'loading';
-    let decisionsReady = false;
-
-    function decisionControls(d) {
-      const record = decisionReceipts.get(d.key);
-      const state = record
-        ? `<div class="decision-state recorded">Zapisano: <strong>${esc(record.choice.label)}</strong> · <a href="${esc(ArticleDecisions.receiptUrl(record.number))}">Issue #${record.number}</a></div>`
-        : `<div class="decision-state">${receiptsState === 'ready' ? 'Brak zapisu decyzji' : receiptsState === 'loading' ? 'Sprawdzanie zapisu...' : 'Nie można potwierdzić zapisu'}</div>`;
-      return state + `<div class="decision-actions" aria-label="Wybór dla ${esc(d.articleId)}">${d.choices.map(c =>
-        `<a class="btn" href="${esc(ArticleDecisions.decisionUrl(d, c))}" target="_blank" rel="noopener noreferrer" title="${esc(c.meaning)}" aria-label="${esc(d.articleId + ': ' + c.label + ' (otwórz GitHub)')}">${esc(c.label)}</a>`
-      ).join('')}</div>`;
-    }
-
-    function renderDecisionCards() {
-      const sorted = [...ownerDecisions].sort((a, b) =>
-        Number(decisionReceipts.has(a.key)) - Number(decisionReceipts.has(b.key)));
-      document.getElementById('owner-decisions-list').innerHTML = sorted.map(d =>
-        `<article class="card decision-card" id="decision-${esc(d.key)}">
-          <div class="card-top"><strong>${esc(d.articleId)}</strong>${d.optional ? '<span class="badge">Opcjonalne wznowienie</span>' : ''}</div>
-          <h3>${esc(d.title)}</h3>
-          <p>${esc(d.context)}</p>
-          <div class="decision-source"><a href="${esc(d.source)}" target="_blank" rel="noopener noreferrer">Źródło i warunki</a></div>
-          ${decisionControls(d)}
-        </article>`
-      ).join('') || (registryErrors.length ? '<div class="empty">Brak poprawnych decyzji w rejestrze.</div>' : '<div class="empty">Brak decyzji w rejestrze.</div>');
-      document.getElementById('kpi-decisions').textContent = receiptsState === 'ready'
-        ? String(ownerDecisions.length - decisionReceipts.size) : '—';
-    }
-
-    function renderRecentDecisions() {
-      const newRows = ownerDecisions.filter(d => decisionReceipts.has(d.key)).map(d => {
-        const record = decisionReceipts.get(d.key);
-        return { date: record.date.slice(0, 10), item: d.articleId, decision: record.choice.label,
-          reason: record.choice.meaning, number: record.number };
-      });
-      const decs = [...newRows, ...recentDecisions].sort((a, b) => String(b.date).localeCompare(String(a.date)));
-      document.getElementById('decisions-body').innerHTML = decs.map(d =>
-        `<tr><td>${esc(d.date)}</td><td><strong>${esc(d.item)}</strong></td><td>${esc(d.decision)}</td><td>${esc(d.reason)}${d.number ? `<div class="meta"><a href="${esc(ArticleDecisions.receiptUrl(d.number))}">Zapis konta MatPomGit · Issue #${d.number}</a> · do rozliczenia w repozytorium</div>` : ''}</td></tr>`
-      ).join('') || '<tr><td colspan="4" class="empty">Brak zapisanych decyzji.</td></tr>';
-    }
-
-    async function refreshDecisionReceipts() {
-      if (!decisionsReady) return;
-      const button = document.getElementById('refresh-decisions');
-      const status = document.getElementById('decision-readback');
-      button.disabled = true;
-      receiptsState = 'loading';
-      decisionReceipts = new Map();
-      status.textContent = 'Sprawdzanie zapisów w GitHub...';
-      renderDecisionCards();
-      renderArticles();
-      renderRecentDecisions();
+    // The private hostname stays on the owner's device, not in public Git.
+    const key = 'private-articles-endpoint';
+    const link = document.getElementById('open-dashboard');
+    const endpoint = document.getElementById('endpoint');
+    const state = document.getElementById('route-state');
+    function valid(value) {
       try {
-        decisionReceipts = ownerDecisions.length ? await ArticleDecisions.fetchReceipts(ownerDecisions) : new Map();
-        receiptsState = 'ready';
-        status.textContent = `${ownerDecisions.length - decisionReceipts.size} bez zapisu · ${decisionReceipts.size} zapisanych w GitHub. Kolejny wybór dla tej samej wersji decyzji zastępuje poprzedni w widoku.`;
-      } catch (error) {
-        receiptsState = 'unavailable';
-        status.textContent = 'Nie udało się potwierdzić zapisów GitHub. Otwórz rejestr lub spróbuj ponownie.';
-      } finally {
-        renderDecisionCards();
-        renderArticles();
-        renderRecentDecisions();
-        button.disabled = false;
-      }
+        const url = new URL(value);
+        return url.protocol === 'https:' && url.hostname.endsWith('.ts.net') &&
+          url.port === '8444' && !url.username && !url.password &&
+          !url.search && !url.hash && url.pathname === '/a/' ? url.href : null;
+      } catch { return null; }
     }
-
-    document.getElementById('refresh-decisions').addEventListener('click', refreshDecisionReceipts);
-
-    document.getElementById('theme-btn').addEventListener('click', () => {
-      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-      document.documentElement.dataset.theme = next;
-      try { localStorage.setItem('self-theme', next); } catch (e) {}
+    function show(url) {
+      link.href = url; link.hidden = false; endpoint.value = url;
+      state.textContent = 'Adres zapisany. Sam adres nie przyznaje dostępu.';
+    }
+    try { const saved = valid(localStorage.getItem(key)); if (saved) show(saved); } catch {}
+    document.getElementById('private-address').addEventListener('submit', event => {
+      event.preventDefault();
+      const url = valid(endpoint.value);
+      if (!url) { state.textContent = 'Wprowadź prawidłowy adres Tailscale HTTPS z portem 8444 i /a/.'; return; }
+      show(url);
+      try { localStorage.setItem(key,url); } catch { state.textContent = 'Adres dostępny tylko podczas tej wizyty.'; }
     });
-
-    function classifyBlocker(a) {
-      const blob = [a.status, a.nextGate, a.nextStep, a.stageEvidence, a.description].map((v) => String(v || '')).join(' | ');
-      const cats = [];
-      if (/etyk|zgod[ayę]|preregistr|irb|komisj/i.test(blob)) cats.push('Etyka / zgody');
-      if (/archiw|zarzuc|wycofan|zakończ|read-only|legacy/i.test(blob)) cats.push('Archiwalne / wycofane');
-      if (/wstrzym|odrocz|warunk|opcjonaln|hold|defer|stop/i.test(blob)) cats.push('Wstrzymane / warunkowe');
-      if (/brak danych|pilotaż|prób[ay]|uczestnik|zbierani|rekrut|syntetyczn/i.test(blob)) cats.push('Brak danych / pilotaż');
-      if (/walidacj|odbiór|weryfikacj|oczekuje|pending|niezależn/i.test(blob)) cats.push('Walidacja / odbiór');
-      if (/apa|anonim|format|redakcj|oświadczen/i.test(blob)) cats.push('Redakcja / format');
-      if (!cats.length && /blok|wymaga|nie uruchom|missing/i.test(blob)) cats.push('Inny warunek');
-      return cats;
+    // Retire the obsolete public subscription. Never touch another worker scope.
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistration('/a/').then(async registration => {
+        if (!registration || new URL(registration.scope).pathname !== '/a/') return;
+        const subscription = await registration.pushManager.getSubscription();
+        if (subscription) await subscription.unsubscribe();
+        await registration.unregister();
+      }).catch(() => {});
     }
-
-    function renderAutoBlockers() {
-      const q = document.getElementById('b-search').value.trim().toLowerCase();
-      const cat = document.getElementById('b-cat').value;
-      const rows = autoBlockers.filter((b) => {
-        if (cat && !b.categories.includes(cat)) return false;
-        if (!q) return true;
-        return [b.id, b.project, b.title, b.status, b.nextGate, b.nextStep, b.categories.join(' ')].some((v) => String(v || '').toLowerCase().includes(q));
-      });
-      const tbody = document.getElementById('auto-blockers-body');
-      if (!rows.length) {
-        tbody.innerHTML = '<tr><td colspan="4" class="empty">Brak blokad pasujących do filtrów.</td></tr>';
-        return;
-      }
-      tbody.innerHTML = rows.map((b) => {
-        const badges = b.categories.map((c) => {
-          const cls = c === 'Etyka / zgody' ? 'p0' : (c === 'Wstrzymane / warunkowe' || c === 'Brak danych / pilotaż' ? 'p1' : '');
-          return `<span class="badge ${cls}">${esc(c)}</span>`;
-        }).join(' ');
-        const gate = b.nextGate ? `<div class="meta">Bramka: ${esc(b.nextGate)}</div>` : '';
-        const next = b.nextStep ? `<div class="meta">Do odblokowania: ${esc(b.nextStep)}</div>` : '';
-        return `<tr>
-          <td><strong>${esc(b.id)}</strong></td>
-          <td>${esc(b.project)}</td>
-          <td>${badges}</td>
-          <td><div><strong>${esc(b.status || '—')}</strong></div>${gate}${next}</td>
-        </tr>`;
-      }).join('');
-    }
-
-    function renderArticles() {
-      const q = document.getElementById('f-search').value.trim().toLowerCase();
-      const proj = document.getElementById('f-project').value;
-      const sort = document.getElementById('f-sort').value;
-      const decisionFilter = document.getElementById('f-decision').value;
-      let rows = allArticles.filter((a) => {
-        if (proj && (a.project || '') !== proj) return false;
-        const applicable = ownerDecisions.filter(d => d.articleId === a.id);
-        if (decisionFilter === 'decision' && !applicable.length) return false;
-        if (decisionFilter === 'pending' && !applicable.some(d => !decisionReceipts.has(d.key))) return false;
-        if (!q) return true;
-        return [a.id, a.title, a.journal, a.status, a.nextStep, a.project].some((v) => String(v || '').toLowerCase().includes(q));
-      });
-      rows.sort((a, b) => {
-        if (sort === 'points_desc') return (Number(b.ministerialPoints) || 0) - (Number(a.ministerialPoints) || 0);
-        if (sort === 'id_asc') return String(a.id || '').localeCompare(String(b.id || ''));
-        return (Number(b.progress) || 0) - (Number(a.progress) || 0);
-      });
-      const tbody = document.getElementById('articles-body');
-      if (!rows.length) {
-        tbody.innerHTML = '<tr><td colspan="6" class="empty">Brak wyników dla wybranych filtrów.</td></tr>';
-        return;
-      }
-      tbody.innerHTML = rows.map((a) => {
-        const pct = Math.max(0, Math.min(100, Number(a.progress) || 0));
-        const pts = a.ministerialPoints ? `<strong>${esc(a.ministerialPoints)} pkt</strong>` : '<span class="muted">do weryfikacji</span>';
-        const jName = a.journal ? esc(a.journal) : '<span class="muted">nieprzypisane</span>';
-        const next = a.nextStep ? `<div class="meta">Następny krok: ${esc(a.nextStep)}</div>` : '';
-        const controls = ownerDecisions.filter(d => d.articleId === a.id).map(d =>
-          `<div class="decision-cell decision-context"><a href="#decision-${esc(d.key)}"><strong>${esc(d.title)}</strong></a>${decisionControls(d)}</div>`
-        ).join('');
-        return `<tr>
-          <td><strong>${esc(a.id)}</strong></td>
-          <td>${esc(a.project)}</td>
-          <td><div>${esc(a.title)}</div>${next}</td>
-          <td><div>${jName}</div><div class="meta">${pts}</div></td>
-          <td><strong>${pct}%</strong><div class="bar"><span style="width:${pct}%"></span></div></td>
-          <td>${esc(a.status)}${controls}</td>
-        </tr>`;
-      }).join('');
-    }
-
-    async function load() {
-      try {
-        const [statusRes, articlesRes] = await Promise.all([
-          fetch('status.json', { cache: 'no-store' }),
-          fetch('../docs/data/in-progress.json', { cache: 'no-store' })
-        ]);
-        if (!statusRes.ok || !articlesRes.ok) throw new Error('Dane dashboardu są niedostępne');
-        const status = await statusRes.json();
-        allArticles = await articlesRes.json();
-        try {
-          const registry = ArticleDecisions.inspectDecisions(status.ownerDecisions, allArticles);
-          ownerDecisions = registry.decisions;
-          registryErrors = registry.errors;
-          decisionsReady = true;
-          if (registryErrors.length) {
-            const warning = document.getElementById('decision-data-warning');
-            warning.textContent = `Pominięto ${registryErrors.length} niepoprawnych pozycji (${registryErrors.map(e => e.key + ': ' + e.message).join('; ')}). Licznik obejmuje wyłącznie poprawne decyzje.`;
-            warning.hidden = false;
-          }
-        } catch (error) {
-          ownerDecisions = [];
-          registryErrors = [{ message: error.message }];
-          receiptsState = 'unavailable';
-          document.getElementById('decision-readback').textContent = 'Rejestr decyzji jest niedostępny: ' + error.message;
-          document.getElementById('refresh-decisions').disabled = true;
-        }
-
-        document.getElementById('updated-line').textContent = `Ostatnia aktualizacja: ${status.updatedAt} · ${status.schedule}`;
-        const tasks = Array.isArray(status.ownerTasks) ? status.ownerTasks : [];
-        document.getElementById('kpi-tasks').textContent = String(tasks.length);
-        document.getElementById('tasks-list').innerHTML = tasks.map((t) => {
-          const cls = t.priority === 'P0' ? 'p0' : (t.priority === 'P1' ? 'p1' : '');
-          const links = ownerDecisions.filter(d => d.taskId === t.id).map(d =>
-            `<a class="btn" href="#decision-${esc(d.key)}">Podejmij decyzję · ${esc(d.articleId)}</a>`
-          ).join('');
-          return `<article class="card">
-            <div class="card-top"><span class="badge ${cls}">${esc(t.priority)} · ${esc(t.id)}</span><span class="muted">${esc(t.status)}</span></div>
-            <h3>${esc(t.title)}</h3>
-            <p>${esc(t.action)}</p>
-            <div class="meta">${esc(t.venue)}</div>
-            ${links ? `<div class="decision-actions">${links}</div>` : ''}
-          </article>`;
-        }).join('') || '<div class="empty">Brak otwartych zadań.</div>';
-
-        const vBlockers = Array.isArray(status.blockers) ? status.blockers : [];
-        document.getElementById('verified-blockers-body').innerHTML = vBlockers.map((b) => {
-          const cls = b.severity === 'P0' ? 'p0' : (b.severity === 'P1' ? 'p1' : '');
-          return `<tr>
-            <td><strong>${esc(b.id)}</strong></td>
-            <td><span class="badge ${cls}">${esc(b.category)}</span></td>
-            <td><strong>${esc(b.severity)}</strong></td>
-            <td>${esc(b.what)}</td>
-            <td>${esc(b.unblock)}</td>
-          </tr>`;
-        }).join('') || '<tr><td colspan="5" class="empty">Brak zweryfikowanych blokad.</td></tr>';
-
-        autoBlockers = allArticles.map((a) => ({ ...a, categories: classifyBlocker(a) })).filter((a) => a.categories.length > 0);
-        document.getElementById('kpi-blockers').textContent = String(autoBlockers.length);
-        const catSel = document.getElementById('b-cat');
-        [...new Set(autoBlockers.flatMap((b) => b.categories))].sort().forEach((c) => {
-          const opt = document.createElement('option');
-          opt.value = c; opt.textContent = c; catSel.appendChild(opt);
-        });
-        renderAutoBlockers();
-
-        recentDecisions = Array.isArray(status.decisions) ? status.decisions : [];
-        renderRecentDecisions();
-
-        const total = allArticles.length;
-        const avg = total ? Math.round(allArticles.reduce((s, a) => s + (Number(a.progress) || 0), 0) / total) : 0;
-        const hi = allArticles.filter((a) => (Number(a.ministerialPoints) || 0) >= 100).length;
-        document.getElementById('kpi-total').textContent = String(total);
-        document.getElementById('kpi-avg').textContent = `${avg}%`;
-        document.getElementById('kpi-pts').textContent = String(hi);
-
-        const sel = document.getElementById('f-project');
-        [...new Set(allArticles.map((a) => a.project).filter(Boolean))].sort().forEach((p) => {
-          const opt = document.createElement('option');
-          opt.value = p; opt.textContent = p; sel.appendChild(opt);
-        });
-        renderArticles();
-        if (decisionsReady) await refreshDecisionReceipts();
-        else renderDecisionCards();
-      } catch (err) {
-        document.getElementById('updated-line').textContent = 'Błąd ładowania danych: ' + err.message;
-      }
-    }
-
-    ['f-search', 'f-project', 'f-sort', 'f-decision'].forEach((id) => {
-      document.getElementById(id).addEventListener('input', renderArticles);
-      document.getElementById(id).addEventListener('change', renderArticles);
-    });
-    ['b-search', 'b-cat'].forEach((id) => {
-      document.getElementById(id).addEventListener('input', renderAutoBlockers);
-      document.getElementById(id).addEventListener('change', renderAutoBlockers);
-    });
-    load();
   </script>
 </body>
 </html>
