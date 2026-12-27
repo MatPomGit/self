@@ -102,6 +102,36 @@ Brak dostępu do GitHub API oznacza nieznany stan, a nie brak decyzji.
 
 Testy: `node tests/test_article_decisions.js`.
 
+### Powiadomienia na Androidzie
+
+Panel /a obsługuje Web Push, bez osobnej aplikacji i serwera. Workflow wysyła
+jeden poranny skrót niezałatwionych decyzji oraz zadań P0/P1, jeżeli są
+otwarte. Harmonogram: 08:17 czasu polskiego; GitHub może go opóźnić
+lub wyłączyć po 60 dniach braku aktywności repozytorium. Kliknięcie powiadomienia otwiera dashboard.
+
+1. Po opublikowaniu strony otwórz https://matpom.pl/a/ w Chrome na telefonie.
+2. Rozwiń „Powiadomienia na telefon”, wybierz „Włącz na tym urządzeniu”
+   i zezwól na powiadomienia.
+3. Skopiuj konfigurację. Wybierz „Zapisz sekret” na GitHub jako właściciel.
+   Nazwa sekretu: `ARTICLES_PUSH_CONFIG`. Wklej skopiowany JSON i zapisz.
+4. Wybierz „Uruchom test wysyłki”, następnie Run workflow z opcją test.
+   Potwierdź komunikat na telefonie, również przy zamkniętej stronie.
+
+Obsługiwane jest jedno urządzenie (Chrome lub Firefox, jeżeli obsługuje Web
+Push). Ponowne powiązanie wymaga zastąpienia sekretu, nie nowej instalacji.
+Sekret zawiera adres subskrypcji i klucz prywatny; nigdy nie zapisuj go w
+repozytorium, Issue, czacie ani logach. Przeglądarka generuje go lokalnie.
+Wyłączenie subskrypcji na telefonie oraz usunięcie sekretu zatrzymuje dostawy.
+Zapis subskrypcji nie jest dowodem dostawy; potrzebny jest test telefonu.
+Przy niedostępnym rejestrze decyzji workflow nie wysyła mylącego skrótu.
+Dane pochodzą z bieżącego `a/status.json` i publicznego rejestru Issues, nie
+z prywatnych danych ani heurystycznie wykrytych blokad. Powiadomienia zawierają
+tylko liczniki i maksymalnie trzy publiczne ID spraw. Nie wykonują decyzji i nie zmieniają artykułów.
+
+Testy: `npm ci --prefix scripts/notifications --ignore-scripts`,
+`node tests/test_article_notifications.js`.
+
+
 ## Dane i uprawnienia
 
 **Uwaga:** `files/` jest katalogiem publicznym. Udostępnione w nim dokumenty, pliki CSV i XLSX są dostępne bez uwierzytelnienia. Zawiera także przykładowe nagrania EEG pochodzące z pomiarów autora. Przed dodaniem nowych plików należy sprawdzić ich zawartość, prywatność i prawa do rozpowszechniania.

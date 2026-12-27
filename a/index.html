@@ -36,7 +36,11 @@
     h1 { margin: 0; font-family: var(--serif); font-size: clamp(1.5rem, 2.5vw, 2.1rem); }
     h2 { margin: 28px 0 12px; font-family: var(--serif); font-size: 1.25rem; }
     .sub { color: var(--muted); font-size: .92rem; margin-top: 6px; }
-    .actions { display: flex; gap: 8px; align-items: center; }
+    .actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .push-panel { margin-bottom: 20px; }
+    .push-panel summary { cursor: pointer; font-weight: 600; }
+    .push-panel p { margin: 8px 0; }
+    .push-panel .actions { margin-top: 12px; }
     .btn { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font: inherit; font-size: .88rem; cursor: pointer; text-decoration: none; }
     .btn:hover { border-color: var(--accent); }
     .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -99,6 +103,24 @@
         <button class="btn" id="theme-btn" type="button">Motyw</button>
       </div>
     </header>
+
+    <details class="card push-panel" id="push-panel">
+      <summary>🔔 Powiadomienia na telefon</summary>
+      <p class="sub">Codziennie rano: decyzje bez zapisu i pilne zadania (P0/P1). Powiadomienie otwiera ten panel, także gdy strona jest zamknięta.</p>
+      <p id="push-state" role="status" aria-live="polite">Sprawdzanie obsługi powiadomień…</p>
+      <div class="actions">
+        <button class="btn" type="button" id="push-pair" disabled>Włącz na tym urządzeniu</button>
+        <button class="btn" type="button" id="push-disable" hidden>Wyłącz na tym urządzeniu</button>
+      </div>
+      <div id="push-setup" hidden>
+        <p>Jednorazowo skopiuj konfigurację i zapisz ją w GitHub Actions jako sekret <code>ARTICLES_PUSH_CONFIG</code> (konto właściciela). Nie przesyłaj jej w Issue ani w wiadomości.</p>
+        <div class="actions">
+          <button class="btn" id="push-copy" type="button">Skopiuj konfigurację</button>
+          <a class="btn" href="https://github.com/MatPomGit/self/settings/secrets/actions/new" target="_blank" rel="noopener noreferrer">Zapisz sekret</a>
+          <a class="btn" href="https://github.com/MatPomGit/self/actions/workflows/article-notifications.yml" target="_blank" rel="noopener noreferrer">Uruchom test wysyłki</a>
+        </div>
+      </div>
+    </details>
 
     <section class="kpis" aria-label="Podsumowanie">
       <div class="kpi"><div class="label">Artykuły w wykazie</div><div class="val" id="kpi-total">—</div></div>
@@ -182,6 +204,7 @@
   </div>
 
   <script src="../docs/assets/js/article-decisions.js"></script>
+  <script src="./push.js" defer></script>
   <script>
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     let allArticles = [];
