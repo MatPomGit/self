@@ -95,6 +95,67 @@ def check_browser(browser_type, url, decisions, articles):
         browser.close()
 
 
+def check_pairing(browser_type, url):
+    browser = browser_type.launch()
+    try:
+        page = browser.new_page(viewport={"width": 375, "height": 800})
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.route("https://api.github.com/**", lambda route: route.fulfill(status=200, json=[]))
+        # Simulate the browser push service, never create a live subscription.
+        # WebCrypto still generates the real-format ephemeral VAPID key pair.
+        page.add_init_script("""
+          let subscription = null;
+          let copied = '';
+          const registration = {
+            scope: location.origin + '/a/',
+            pushManager: {
+              getSubscription: async () => subscription,
+              subscribe: async options => {
+                if (!options.userVisibleOnly || options.applicationServerKey.byteLength !== 65)
+                  throw Error('bad key');
+                subscription = {
+                  toJSON: () => ({endpoint: 'https://fcm.googleapis.com/fcm/send/fixture',
+                    keys: {auth: 'fixture', p256dh: 'fixture'}}),
+                  unsubscribe: async () => { subscription = null; return true; }
+                };
+                return subscription;
+              }
+            }
+          };
+          const notification = { permission: 'default',
+            requestPermission: async () => { notification.permission='granted'; return 'granted'; }};
+          Object.defineProperty(window, 'Notification', {value: notification});
+          Object.defineProperty(window, 'PushManager', {value: class {}});
+          Object.defineProperty(navigator, 'serviceWorker', {value: {
+            register: async () => registration, ready: Promise.resolve(registration)
+          }});
+          Object.defineProperty(navigator, 'clipboard', {value: {
+            writeText: async text => { copied = text; }
+          }});
+          window.verifyCopiedConfig = () => {
+            const config = JSON.parse(copied);
+            return config.privateKey.length === 43 && config.publicKey.length === 87 &&
+              config.subscription.endpoint.endsWith('/fixture');
+          };
+        """)
+        page.goto(url)
+        page.locator("#push-panel summary").click()
+        page.locator("#push-pair").click()
+        page.locator("#push-setup").wait_for(state="visible")
+        page.locator("#push-copy").click()
+        page.wait_for_function("document.querySelector('#push-state').textContent.includes('Skopiowano')")
+        assert page.evaluate("window.verifyCopiedConfig()")
+        assert page.locator("#push-disable").is_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+        page.locator("#push-disable").click()
+        page.locator("#push-setup").wait_for(state="hidden")
+        page.wait_for_function("document.querySelector('#push-state').textContent.includes('Subskrypcja usunięta')")
+        assert not errors, errors
+    finally:
+        browser.close()
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", type=Path, required=True)
@@ -111,6 +172,8 @@ def main():
             for browser_type in (pw.chromium, pw.firefox):
                 check_browser(browser_type, url, decisions, articles)
                 print(f"{browser_type.name}: dashboard decisions PASS")
+                check_pairing(browser_type, url)
+                print(f"{browser_type.name}: simulated phone pairing PASS")
     finally:
         server.shutdown()
         server.server_close()
