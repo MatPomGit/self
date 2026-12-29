@@ -12,7 +12,7 @@
     "nextStep": "Po spełnieniu warunków: Pilotaż wykonalności i równoważności zadań, następnie badanie po zgodach.",
     "journalUrl": "https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/README.md; journal-targets.md (2026-11-22)",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/article.yaml (2026-11-22)",
     "journalIssn": "1071-5819",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -20,7 +20,7 @@
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P02/article.yaml"
   },
   {
     "id": "MSC-ADHD-P01",
@@ -35,7 +35,7 @@
     "nextStep": "Zdefiniować kwalifikowane epizody wyzwania, okna referencyjne i recovery; zamrozić miarę i zasady cenzorowania.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/article.yaml",
     "journalIssn": "1087-0547",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -43,7 +43,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P01/article.yaml"
   },
   {
     "id": "MSC-ADHD-P02",
@@ -58,7 +58,7 @@
     "nextStep": "Zaimplementować i testować odcięcie predyktorów przed prezentacją pytania; audyt czasu i dostępności kamery.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/article.yaml",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -66,7 +66,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P02/article.yaml"
   },
   {
     "id": "MSC-ADHD-P03",
@@ -81,7 +81,7 @@
     "nextStep": "Po spełnieniu warunków: Zweryfikować fizyczne odtwarzanie, poziomy dźwięku i synchronizację zdarzeń niezależnie od efektu psychologicznego.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/article.yaml",
     "journalIssn": "1087-0547",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -89,7 +89,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P03/article.yaml"
   },
   {
     "id": "MSC-ADHD-P05",
@@ -104,7 +104,7 @@
     "nextStep": "E0 badania: potwierdzić dostęp do surowego EEG Muse S Athena, jednostki, utratę pakietów, synchronizację i jitter.",
     "journalUrl": "https://shop.elsevier.com/journals/journal-of-neuroscience-methods/0165-0270",
     "ministerialPoints": 100,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/article.yaml",
     "journalIssn": "0165-0270",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -112,7 +112,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P05/article.yaml"
   },
   {
     "id": "MSC-ADHD-R01",
@@ -127,7 +127,7 @@
     "nextStep": "Odzyskać brakujące abstrakty i metadane; niezależnie ponownie ocenić kwalifikację badań przerwania i regulacji.",
     "journalUrl": "https://journals.sagepub.com/home/jad",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/article.yaml",
     "journalIssn": "1087-0547",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -135,7 +135,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-R01/article.yaml"
   },
   {
     "id": "MSC-ADHD-R02",
@@ -150,7 +150,7 @@
     "nextStep": "Po spełnieniu warunków: Przeprowadzić reprodukowalne wyszukiwanie i niezależną kwalifikację źródeł; ekstrakcja liczby kanałów, referencji i artefaktów.",
     "journalUrl": "https://shop.elsevier.com/journals/neuroscience-and-biobehavioral-reviews/0149-7634",
     "ministerialPoints": 200,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/article.yaml",
     "journalIssn": "0149-7634",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -158,7 +158,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-R02/article.yaml"
   },
   {
     "id": "MSC-ADHD-S02",
@@ -173,7 +173,7 @@
     "nextStep": "Testować duplikaty, zmianę kolejności, utratę zdarzeń i błędne timestampy.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/article.yaml",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -181,7 +181,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-S02/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P05",
@@ -196,7 +196,7 @@
     "nextStep": "Zweryfikować dostęp, wersję i prawa do sprzętu oraz oprogramowania Leap Motion; ocenić jakość śledzenia.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/article.yaml",
     "legacyRecord": {
       "id": "arc-affective-P05",
       "project": "arc-neuro",
@@ -219,7 +219,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AFFECT-P05/article.yaml"
   },
   {
     "id": "MSC-ATTACH-P01",
@@ -234,7 +234,7 @@
     "nextStep": "Audyt teorii i źródeł, matryca twierdzeń, porównanie konkurencyjnych modeli regulacji przywiązania. Zachować zamrożoną wersję zgłoszeniową; potwierdzić stan redakcyjny.",
     "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
     "ministerialPoints": 100,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/article.yaml",
     "journalIssn": "0265-4075",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -242,7 +242,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P01/article.yaml"
   },
   {
     "id": "MSC-ATTACH-P02",
@@ -257,7 +257,7 @@
     "nextStep": "Implementować odzyskiwanie parametrów, misspecification, braki i niezależne holdouty z jawnymi seedami.",
     "journalUrl": "https://www.apa.org/pubs/journals/met/about",
     "ministerialPoints": 200,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/article.yaml",
     "journalIssn": "1082-989X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -265,7 +265,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P02/article.yaml"
   },
   {
     "id": "MSC-ATTACH-P03",
@@ -280,7 +280,7 @@
     "nextStep": "Symulować precyzję, zaplanować wywiady poznawcze, ocenę ekspercką i osobną decyzję GO/DEFER/STOP; rekrutacja dopiero po zgodach.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/article.yaml",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -288,7 +288,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P03/article.yaml"
   },
   {
     "id": "MSC-ATTACH-P04",
@@ -303,7 +303,7 @@
     "nextStep": "Porównać legalne zbiory wtórne; symulować braki i wrażliwość. Nowe ESM tylko po decyzji naukowej i zgodach.",
     "journalUrl": "https://journals.sagepub.com/author-instructions/spr",
     "ministerialPoints": 100,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/article.yaml",
     "journalIssn": "0265-4075",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -311,7 +311,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P04/article.yaml"
   },
   {
     "id": "MSC-CR-P01",
@@ -326,7 +326,7 @@
     "nextStep": "Manipulować jakością dowodów i retoryką niezależnie; przygotować odpowiedzi o kontrolowanej poprawności.",
     "journalUrl": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-CR-P01/article.yaml",
     "journalIssn": "0747-5632",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -334,7 +334,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P01/article.yaml"
   },
   {
     "id": "MSC-EYE-P01",
@@ -349,7 +349,7 @@
     "nextStep": "Zdefiniować błąd punktowy w pikselach i stopniach kąta oraz powtarzalność między sesjami; rozdzielić od klasyfikacji ROI P03.",
     "journalUrl": "https://ieee-ims.org/publication/ieee-tim",
     "ministerialPoints": 100,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/article.yaml",
     "journalIssn": "0018-9456",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -357,7 +357,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P01/article.yaml"
   },
   {
     "id": "MSC-NDD-P01",
@@ -372,7 +372,7 @@
     "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-NDD-P01.",
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/article.yaml",
     "journalIssn": "1554-351X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -380,7 +380,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P01/article.yaml"
   },
   {
     "id": "MSC-NDD-P02",
@@ -395,7 +395,7 @@
     "nextStep": "Audyt źródeł, odrębności i wykonalności MSC-NDD-P02.",
     "journalUrl": "https://link.springer.com/journal/12144/aims-and-scope",
     "ministerialPoints": 70,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/article.yaml",
     "journalIssn": "1046-1310",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -403,7 +403,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P02/article.yaml"
   },
   {
     "id": "MSC-PAIN-P01",
@@ -418,7 +418,7 @@
     "nextStep": "Zdefiniować zasługiwanie na cierpienie, narzucanie wyrzeczeń i konkurencyjne mechanizmy; zbudować mapę twierdzeń teoretycznych.",
     "journalUrl": "https://shop.elsevier.com/journals/new-ideas-in-psychology/0732-118X",
     "ministerialPoints": 70,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/article.yaml",
     "journalIssn": "0732-118X",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -426,7 +426,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P01/article.yaml"
   },
   {
     "id": "MSC-PAIN-P02",
@@ -441,7 +441,7 @@
     "nextStep": "Zdefiniować lęk przed szczęściem, przyszłością i unikanie kosztu; rozdzielić konstrukty i audytować odrębność od P07.",
     "journalUrl": "https://shop.elsevier.com/journals/journal-of-mathematical-psychology/0022-2496",
     "ministerialPoints": 100,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/article.yaml",
     "journalIssn": "0022-2496",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -449,7 +449,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P02/article.yaml"
   },
   {
     "id": "MSC-PAIN-P03",
@@ -464,7 +464,7 @@
     "nextStep": "Rozdzielić religijność, normy moralne, karanie i współczucie; ustalić konkurencyjne wyjaśnienia bez stereotypizacji.",
     "journalUrl": "https://www.apa.org/pubs/journals/rel",
     "ministerialPoints": 200,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/article.yaml",
     "journalIssn": "1941-1022",
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
     "pointsStatus": "historical_2024",
@@ -472,7 +472,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P03/article.yaml"
   },
   {
     "id": "MSC-PAIN-P06",
@@ -487,7 +487,7 @@
     "nextStep": "Zdefiniować reguły agentów, topologię sieci i mechanizmy karania oraz współczucia.",
     "journalUrl": "https://www.jasss.org/",
     "ministerialPoints": 70,
-    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/article.yaml",
     "journalIssn": "1460-7425",
     "pointsBasis": "2024; verified against UJ and SGH journal registers",
     "pointsEvidence": "https://apacz.matinf.uj.edu.pl/czasopisma/229990-jasss_the_journal_of_artificial_societies_and_social_simulation",
@@ -496,7 +496,7 @@
     "recordKind": "MANUSCRIPT",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P06/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P01",
@@ -531,7 +531,7 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P01/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P02",
@@ -566,7 +566,7 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P02/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P03",
@@ -601,7 +601,7 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P03/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P04",
@@ -636,7 +636,7 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P04/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P06",
@@ -671,7 +671,7 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P06/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P08",
@@ -706,7 +706,7 @@
       "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)"
     },
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P08/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AFFECT-P08/article.yaml"
   },
   {
     "id": "MSC-AFFECT-P07",
@@ -721,7 +721,7 @@
     "nextStep": "Zdefiniować scenę symulacyjną i niezależne warunki bezpieczeństwa dla teleoperacji.",
     "journalUrl": "https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890",
     "ministerialPoints": 140,
-    "journalEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/journal-targets.md",
+    "journalEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/article.yaml",
     "legacyRecord": {
       "id": "arc-affective-P07",
       "project": "arc-robo",
@@ -743,7 +743,7 @@
     "researchStage": "PLANNED",
     "stageEvidence": "arc-robo/config/manuscript-owners.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-AFFECT-P07/article.yaml"
   },
   {
     "id": "MSC-HRI-P01",
@@ -1632,7 +1632,7 @@
     "journalUrl": "https://link.springer.com/journal/13428/aims-and-scope",
     "ministerialPoints": 140,
     "pointsBasis": "Wykaz MNiSW 2024-01-05; dopasowanie tytułu, ISSN z wykazu",
-    "journalEvidence": "arc-neuro/manuscripts/MSC-DERA-P01/journal-targets.md",
+    "journalEvidence": "arc-neuro/manuscripts/MSC-DERA-P01/article.yaml",
     "legacyRecord": {
       "id": "arc-dera-hri-P01",
       "project": "arc-dera-hri",
@@ -1654,7 +1654,7 @@
     "recordKind": "IDEA",
     "stageEvidence": "arc-neuro/manuscripts/catalog.json",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-DERA-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-DERA-P01/article.yaml"
   },
   {
     "id": "MSC-RGBT-P07",
@@ -1739,13 +1739,13 @@
     "progress": 65,
     "status": "Manuskrypt roboczy; badanie obliczeniowe wykonane · T08: do weryfikacji",
     "researchStage": "DRAFT",
-    "stageEvidence": "arc-robo/manuscripts/MSC-HUM-P01/README.md",
+    "stageEvidence": "arc-robo/manuscripts/MSC-HUM-P01/article.yaml",
     "nextStep": "Manuskrypt z wynikami i kontrola PDF.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P01/article.yaml"
   },
   {
     "id": "MSC-CR-P02",
@@ -1756,14 +1756,14 @@
     "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P02/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P02/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie podłużne transferu samodzielnego osądu po korzystaniu z AI u dorosłych.",
     "nextStep": "Zdefiniować transfer samodzielnego osądu do zadań bez AI i horyzont odroczony.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P02/article.yaml"
   },
   {
     "id": "MSC-CR-P03",
@@ -1774,14 +1774,14 @@
     "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P03/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P03/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Modelowanie językowej dyfuzji norm w sieciach społecznych z udziałem AI.",
     "nextStep": "Zbudować symulację sieci z kontrolowanym wpływem i wspólną ekspozycją; porównać modele zerowe.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P03/article.yaml"
   },
   {
     "id": "MSC-CR-P04",
@@ -1792,14 +1792,14 @@
     "status": "Projekt prospektywny · T03: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P04/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P04/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie wpływu ramowania porad LLM i brakującego kontekstu na wykrywanie nieuprawnionych założeń.",
     "nextStep": "Przygotować sparowane porady, niezależny klucz założeń i ocenę zgodności koderów.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P04/article.yaml"
   },
   {
     "id": "MSC-CR-P05",
@@ -1810,14 +1810,14 @@
     "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P05/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P05/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Projekt rozwojowego porównania zaufania do AI i samodzielnego myślenia.",
     "nextStep": "Zoperacjonalizować zaufanie i samodzielność poznawczą w grupach rozwojowych.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P05/article.yaml"
   },
   {
     "id": "MSC-CR-P06",
@@ -1828,14 +1828,14 @@
     "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P06/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P06/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie interwencyjne wpływu krótkiej edukacji o AI na niezależny osąd.",
     "nextStep": "Zdefiniować krótką interwencję edukacyjną o AI, aktywną kontrolę i niezależny test.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P06/article.yaml"
   },
   {
     "id": "MSC-CR-P07",
@@ -1846,14 +1846,14 @@
     "status": "Projekt prospektywny · T02: do weryfikacji",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P07/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P07/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Eksperyment 2 × 2 rozdzielający ton pewności i poprawność porady LLM w ocenie polegania na AI.",
     "nextStep": "Przygotować sparowane odpowiedzi i niezależnie zweryfikować manipulację tonu oraz równoważność treści.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P07/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P07/article.yaml"
   },
   {
     "id": "MSC-CR-P08",
@@ -1864,14 +1864,14 @@
     "status": "Projekt prospektywny · T02: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P08/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P08/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie naturalnych promptów uczniów, ujawniania założeń i jakości samodzielnych uzasadnień.",
     "nextStep": "Opracować rubrykę kodowania naturalnych promptów i uzasadnień; niezależni koderzy, test zgodności i anonimizacja.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P08/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P08/article.yaml"
   },
   {
     "id": "MSC-CR-P09",
@@ -1882,14 +1882,14 @@
     "status": "Projekt prospektywny · T02: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P09/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P09/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie źródła porad AI, przypisywania odpowiedzialności i następstw dla relacji rówieśniczych.",
     "nextStep": "Przygotować równoważne winiety, klucz kodowania i pilotaż zrozumiałości; zapewnić ochronę małoletnich.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P09/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P09/article.yaml"
   },
   {
     "id": "MSC-CR-P10",
@@ -1900,14 +1900,14 @@
     "status": "Projekt prospektywny · T03: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P10/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-CR-P10/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Badanie odroczonego transferu samodzielnego osądu bez AI w zależności od etapu edukacji.",
     "nextStep": "Opracować podłużny protokół z pomiarem wyjściowym, odroczonym i odrębnymi zgodami dla małoletnich.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P10/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P10/article.yaml"
   },
   {
     "id": "MSC-PAIN-P04",
@@ -1918,14 +1918,14 @@
     "status": "Protokół syntezy jakościowej; metaanaliza warunkowa · T01: w opracowaniu",
     "researchStage": "CONDITIONAL",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P04/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P04/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Synteza badań nad różnicami między aktualizacją przekonań faktualnych, normami moralnymi i zmianą zachowania po korekcie informacji. Metaanaliza zależy od porównywalności efektów.",
     "nextStep": "Przeprowadzić scoping i ocenić odrębność od P08; zdefiniować aktualizację faktów i norm oraz porównywalny kontrast.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P04/article.yaml"
   },
   {
     "id": "MSC-PAIN-P05",
@@ -1936,14 +1936,14 @@
     "status": "Szkic syntezy krytycznej · T01: w opracowaniu",
     "researchStage": "PLAN",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P05/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P05/article.yaml",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
     "description": "Krytyczna synteza neuronaukowa rozróżniająca lęk antycypacyjny, ocenę moralną, decyzje o karaniu i znaczenie religijne, z kontrolą wnioskowania odwrotnego.",
     "nextStep": "Zdefiniować zakres neuronaukowych twierdzeń o krzywdzie oraz warunki uzasadnionego wnioskowania odwrotnego.",
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P05/article.yaml"
   },
   {
     "id": "MSC-HRI-P05",
@@ -1995,7 +1995,7 @@
     "journalConfirmed": false,
     "ministerialPoints": null,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P07/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P07/article.yaml"
   },
   {
     "id": "MSC-ADHD-P10",
@@ -2008,12 +2008,12 @@
     "status": "Implementacja estymatorów; walidacja syntetyczna · T04: do weryfikacji",
     "researchStage": "DEFER",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-ADHD-P10/ROADMAP.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-ADHD-P10/article.yaml",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "ministerialPoints": null,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P10/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P10/article.yaml"
   },
   {
     "id": "MSC-NDD-P05",
@@ -2026,12 +2026,12 @@
     "status": "Projekt metodologiczny; bez danych empirycznych",
     "researchStage": "IDEA_REVIEW",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-NDD-P05/study.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-NDD-P05/article.yaml",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "ministerialPoints": null,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-NDD-P05/ROADMAP.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-NDD-P05/article.yaml"
   },
   {
     "id": "MSC-PAIN-P07",
@@ -2044,12 +2044,12 @@
     "status": "Projekt prospektywny; symulacja mocy wykonana · T01: w opracowaniu",
     "researchStage": "PROSPECTIVE",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P07/README.md",
+    "stageEvidence": "arc-neuro/manuscripts/MSC-PAIN-P07/article.yaml",
     "journal": "Do ustalenia",
     "journalConfirmed": false,
     "ministerialPoints": null,
     "progressBasis": "Szacunek ekspercki według etapu i dostępnych opisów, 2026-12-18",
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P07/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P07/article.yaml"
   },
   {
     "id": "MSC-AAL-P06",
@@ -2067,7 +2067,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P06/article.yaml"
   },
   {
     "id": "MSC-AAL-P08",
@@ -2085,7 +2085,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P08/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AAL-P08/article.yaml"
   },
   {
     "id": "MSC-AD-P01",
@@ -2098,12 +2098,12 @@
     "status": "Kalibracja GLMM; protokół niezamrożony",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-AD-P01/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-AD-P01/main.tex; article.yaml",
     "nextStep": "Uzyskać decyzję T01, zweryfikować model efektu opiekuna i braków danych, uzupełnić protokół oraz kwalifikację kliniczną.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-AD-P01/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-AD-P01/article.yaml"
   },
   {
     "id": "MSC-ADHD-P06",
@@ -2121,7 +2121,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P06/article.yaml"
   },
   {
     "id": "MSC-ADHD-P08",
@@ -2139,7 +2139,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P08/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P08/article.yaml"
   },
   {
     "id": "MSC-ADHD-P09",
@@ -2157,7 +2157,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P09/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ADHD-P09/article.yaml"
   },
   {
     "id": "MSC-ANX-P01",
@@ -2175,7 +2175,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ANX-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ANX-P01/article.yaml"
   },
   {
     "id": "MSC-APH-P02",
@@ -2188,12 +2188,12 @@
     "status": "Kalibracja GLMM i wrażliwość; screening E1.21 nieukończony",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-APH-P02/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-APH-P02/main.tex; article.yaml",
     "nextStep": "Dokończyć walidację scenariuszy E1.21, uzgodnić opóźnienie pomiaru, ocenę logopedyczną i protokół.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-APH-P02/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-APH-P02/article.yaml"
   },
   {
     "id": "MSC-AR-P16",
@@ -2211,7 +2211,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AR-P16/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AR-P16/article.yaml"
   },
   {
     "id": "MSC-AR-P24",
@@ -2229,7 +2229,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AR-P24/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-AR-P24/article.yaml"
   },
   {
     "id": "MSC-ATTACH-P05",
@@ -2247,7 +2247,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P05/article.yaml"
   },
   {
     "id": "MSC-ATTACH-P06",
@@ -2265,7 +2265,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ATTACH-P06/article.yaml"
   },
   {
     "id": "MSC-CR-P11",
@@ -2283,7 +2283,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P11/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P11/article.yaml"
   },
   {
     "id": "MSC-CR-P12",
@@ -2301,7 +2301,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P12/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-CR-P12/article.yaml"
   },
   {
     "id": "MSC-EEG-P01",
@@ -2319,7 +2319,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EEG-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EEG-P01/article.yaml"
   },
   {
     "id": "MSC-EEG-P02",
@@ -2337,7 +2337,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EEG-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EEG-P02/article.yaml"
   },
   {
     "id": "MSC-EYE-P02",
@@ -2355,7 +2355,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P02/article.yaml"
   },
   {
     "id": "MSC-EYE-P03",
@@ -2373,7 +2373,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P03/article.yaml"
   },
   {
     "id": "MSC-EYE-P04",
@@ -2391,7 +2391,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-EYE-P04/article.yaml"
   },
   {
     "id": "MSC-FAT-P01",
@@ -2409,7 +2409,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-FAT-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-FAT-P01/article.yaml"
   },
   {
     "id": "MSC-INTERO-P01",
@@ -2427,7 +2427,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-INTERO-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-INTERO-P01/article.yaml"
   },
   {
     "id": "MSC-IRT-P03",
@@ -2440,12 +2440,12 @@
     "status": "Formalizacja fuzji; benchmark niewykonany",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P03/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P03/main.tex; article.yaml",
     "nextStep": "Zweryfikować literaturę i identyfikowalność mieszaniny; przygotować generator zakłóceń oraz modele porównawcze.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P03/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P03/article.yaml"
   },
   {
     "id": "MSC-IRT-P04",
@@ -2458,12 +2458,12 @@
     "status": "Model AR(1); identyfikowalność niezweryfikowana",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P04/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P04/main.tex; article.yaml",
     "nextStep": "Zbudować symulator i porównać odzyskiwanie stanu przy różnych długościach sesji, persystencji i informacji pozycji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P04/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P04/article.yaml"
   },
   {
     "id": "MSC-IRT-P06",
@@ -2476,12 +2476,12 @@
     "status": "Metoda kalibracji 2D/XR; bez benchmarku",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P06/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P06/main.tex; article.yaml",
     "nextStep": "Zaprojektować symulację różnych rodzajów DIF i porównać kalibrację wspólną, odrębną i częściowo łączoną.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P06/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P06/article.yaml"
   },
   {
     "id": "MSC-IRT-P08",
@@ -2494,12 +2494,12 @@
     "status": "Polityka doboru pozycji; benchmark niewykonany",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P08/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P08/main.tex; article.yaml",
     "nextStep": "Zaimplementować politykę i wspólne banki testowe; porównać z metodami Fishera, informacja/czas i doborem uwzględniającym zaangażowanie.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P08/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-IRT-P08/article.yaml"
   },
   {
     "id": "MSC-MGR-P01",
@@ -2517,7 +2517,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-MGR-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-MGR-P01/article.yaml"
   },
   {
     "id": "MSC-NDD-P03",
@@ -2535,7 +2535,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P03/article.yaml"
   },
   {
     "id": "MSC-NDD-P04",
@@ -2553,7 +2553,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-NDD-P04/article.yaml"
   },
   {
     "id": "MSC-PAIN-P08",
@@ -2571,7 +2571,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P08/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P08/article.yaml"
   },
   {
     "id": "MSC-PAIN-P09",
@@ -2589,7 +2589,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P09/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P09/article.yaml"
   },
   {
     "id": "MSC-PAIN-P10",
@@ -2607,7 +2607,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P10/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-PAIN-P10/article.yaml"
   },
   {
     "id": "MSC-SAPIENS-P01",
@@ -2625,7 +2625,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P01/article.yaml"
   },
   {
     "id": "MSC-SAPIENS-P02",
@@ -2643,7 +2643,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P02/article.yaml"
   },
   {
     "id": "MSC-SAPIENS-P03",
@@ -2661,7 +2661,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SAPIENS-P03/article.yaml"
   },
   {
     "id": "MSC-STROKE-P02",
@@ -2674,12 +2674,12 @@
     "status": "Kalibracja GLMM; transfer i protokół wymagają dopracowania",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-STROKE-P02/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-STROKE-P02/main.tex; article.yaml",
     "nextStep": "Uzgodnić kryteria kliniczne, kwalifikację okulografii i model transferu; zweryfikować scenariusze wrażliwości przed zamrożeniem protokołu.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-STROKE-P02/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-neuro/manuscripts/MSC-STROKE-P02/article.yaml"
   },
   {
     "id": "MSC-SYNC-P04",
@@ -2697,7 +2697,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SYNC-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-SYNC-P04/article.yaml"
   },
   {
     "id": "MSC-TRUST-P01",
@@ -2715,7 +2715,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-TRUST-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-TRUST-P01/article.yaml"
   },
   {
     "id": "MSC-ZAH-P02",
@@ -2733,7 +2733,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P02/article.yaml"
   },
   {
     "id": "MSC-ZAH-P03",
@@ -2751,7 +2751,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P03/article.yaml"
   },
   {
     "id": "MSC-ZAH-P04",
@@ -2769,7 +2769,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-neuro/manuscripts/MSC-ZAH-P04/article.yaml"
   },
   {
     "id": "MSC-AR-P01",
@@ -2782,12 +2782,12 @@
     "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P01/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P01/article.yaml",
     "nextStep": "Porównać statyczny HUD z prostą jawną regułą zagęszczania; fuzja multimodalna jest odłożonym rozszerzeniem.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P01/article.yaml"
   },
   {
     "id": "MSC-AR-P02",
@@ -2800,12 +2800,12 @@
     "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P02/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P02/article.yaml",
     "nextStep": "Rozdzielić frustrację od dekoncentracji; ustalić niezależne etykiety i porównać modele z telemetrią zadania.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P02/article.yaml"
   },
   {
     "id": "MSC-AR-P03",
@@ -2818,12 +2818,12 @@
     "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P03/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P03/article.yaml",
     "nextStep": "Porównać renderowanie referencyjne z jednym kontrolowanym poziomem opóźnienia; główny wynik: zmiana podskali okulomotorycznej SSQ. Pełny układ okluzja × opóźnienie pozostaje rozszerzeniem.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P03/article.yaml"
   },
   {
     "id": "MSC-AR-P04",
@@ -2836,12 +2836,12 @@
     "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P04/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P04/article.yaml",
     "nextStep": "Porównać ten sam VLM 2D z VLM wzbogaconym o jawną geometrię 3D; proponowany główny wynik: odsetek poprawnie wskazanych obiektów. Kotwiczenie i abstencja pozostają rozszerzeniem.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P04/article.yaml"
   },
   {
     "id": "MSC-AR-P05",
@@ -2854,12 +2854,12 @@
     "status": "Planowany manuskrypt · T02: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P05/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P05/article.yaml",
     "nextStep": "Porównać wykrywanie kroków bez pamięci z prostą sekwencją stanów; główny wynik: czułość pominięć przy ustalonym limicie fałszywych alarmów.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P05/article.yaml"
   },
   {
     "id": "MSC-AR-P06",
@@ -2872,12 +2872,12 @@
     "status": "Planowany manuskrypt · T01: do weryfikacji",
     "researchStage": "PLANNED",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P06/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P06/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P06, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P06/article.yaml"
   },
   {
     "id": "MSC-AAL-P07",
@@ -2890,12 +2890,12 @@
     "status": "T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AAL-P07/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AAL-P07/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AAL-P07, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AAL-P07/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AAL-P07/article.yaml"
   },
   {
     "id": "MSC-ADHD-P04",
@@ -2908,12 +2908,12 @@
     "status": "Planowany manuskrypt · T01: do weryfikacji",
     "researchStage": "ACTIVE",
     "recordKind": "MANUSCRIPT",
-    "stageEvidence": "arc-xr/manuscripts/MSC-ADHD-P04/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-ADHD-P04/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-ADHD-P04, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-ADHD-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-ADHD-P04/article.yaml"
   },
   {
     "id": "MSC-AR-P07",
@@ -2926,12 +2926,12 @@
     "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P07/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P07/article.yaml",
     "nextStep": "Porównać historię telemetrii z regułą reaktywną: horyzont 2 s, budżet 2 alarmów fałszywych/h na walidacji; użyteczne wyprzedzenie ze zerem dla niewykrytych.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P07/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P07/article.yaml"
   },
   {
     "id": "MSC-AR-P08",
@@ -2944,12 +2944,12 @@
     "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P08/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P08/article.yaml",
     "nextStep": "Porównać adaptację wyzwania z polityką stałą i ocenić transfer na odrębnych zadaniach bez adaptacji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P08/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P08/article.yaml"
   },
   {
     "id": "MSC-AR-P09",
@@ -2962,12 +2962,12 @@
     "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P09/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P09/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P09, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P09/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P09/article.yaml"
   },
   {
     "id": "MSC-AR-P10",
@@ -2980,12 +2980,12 @@
     "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P10/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P10/article.yaml",
     "nextStep": "Porównać adaptacyjne i stałe uczenie przy równym czasie ekspozycji; ustalić odroczony test retencji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P10/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P10/article.yaml"
   },
   {
     "id": "MSC-AR-P11",
@@ -2998,12 +2998,12 @@
     "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P11/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P11/article.yaml",
     "nextStep": "Porównać informację zwrotną o obciążeniu z kontrolą; mierzyć kalibrację osądu i zachowanie zadaniowe.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P11/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P11/article.yaml"
   },
   {
     "id": "MSC-AR-P12",
@@ -3016,12 +3016,12 @@
     "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P12/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P12/article.yaml",
     "nextStep": "Po spełnieniu warunków: Porównać jawnie niepewną informację zwrotną z neutralnym HUD; wynik główny: zgodność wcześniejszego i późniejszego samoopisu.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P12/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P12/article.yaml"
   },
   {
     "id": "MSC-AR-P13",
@@ -3034,12 +3034,12 @@
     "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P13/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P13/article.yaml",
     "nextStep": "Po spełnieniu warunków: Porównać adaptacyjne i nieadaptacyjne doświadczenie artystyczne przy równoważnych bodźcach; określić bezpieczeństwo i zadaniową ocenę sprawczości.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P13/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P13/article.yaml"
   },
   {
     "id": "MSC-AR-P14",
@@ -3052,12 +3052,12 @@
     "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P14/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P14/article.yaml",
     "nextStep": "Porównać komunikację dostosowaną do pobudzenia z ustaloną; kontrolować treść i ocenić akceptację oraz błędy adaptacji.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P14/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P14/article.yaml"
   },
   {
     "id": "MSC-AR-P15",
@@ -3070,12 +3070,12 @@
     "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P15/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P15/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P15, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P15/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P15/article.yaml"
   },
   {
     "id": "MSC-AR-P17",
@@ -3088,12 +3088,12 @@
     "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P17/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P17/article.yaml",
     "nextStep": "Po spełnieniu warunków: Porównać selekcję według rankingu niepewności z losową abstencją przy 80% pokrycia; kalibracja pomocniczo.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P17/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P17/article.yaml"
   },
   {
     "id": "MSC-AR-P18",
@@ -3106,12 +3106,12 @@
     "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P18/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P18/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P18, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P18/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P18/article.yaml"
   },
   {
     "id": "MSC-AR-P21",
@@ -3124,12 +3124,12 @@
     "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P21/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P21/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P21, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P21/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P21/article.yaml"
   },
   {
     "id": "MSC-AR-P22",
@@ -3142,12 +3142,12 @@
     "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P22/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P22/article.yaml",
     "nextStep": "Rozdzielić personalizację uczestników od wspólnej polityki; analizować wyniki z uwzględnieniem zależności w parach.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P22/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P22/article.yaml"
   },
   {
     "id": "MSC-AR-P23",
@@ -3160,12 +3160,12 @@
     "status": "Koncepcja badawcza · T02: oczekuje na spełnienie warunków",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P23/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P23/article.yaml",
     "nextStep": "Po spełnieniu warunków: Manipulować wyzwaniem przy kontrolowanym poziomie umiejętności; mierzyć dynamikę flow z powtarzanych pomiarów.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P23/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P23/article.yaml"
   },
   {
     "id": "MSC-AR-P25",
@@ -3178,12 +3178,12 @@
     "status": "Koncepcja badawcza · T02: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P25/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P25/article.yaml",
     "nextStep": "Porównać abstencję zależną od niepewności ze stałą regułą reaktywną przy identycznej dostępności pomocy; kontrola statyczna jedynie opisowa.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P25/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P25/article.yaml"
   },
   {
     "id": "MSC-AR-P26",
@@ -3196,12 +3196,12 @@
     "status": "T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P26/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P26/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P26, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P26/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P26/article.yaml"
   },
   {
     "id": "MSC-AR-P27",
@@ -3214,12 +3214,12 @@
     "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P27/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P27/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P27, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P27/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P27/article.yaml"
   },
   {
     "id": "MSC-AR-P28",
@@ -3232,12 +3232,12 @@
     "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P28/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P28/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P28, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P28/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P28/article.yaml"
   },
   {
     "id": "MSC-AR-P29",
@@ -3250,12 +3250,12 @@
     "status": "Koncepcja badawcza · T01: do weryfikacji",
     "researchStage": "IDEA",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P29/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-AR-P29/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-AR-P29, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P29/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-AR-P29/article.yaml"
   },
   {
     "id": "MSC-ZAH-P01",
@@ -3268,12 +3268,12 @@
     "status": "T01: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-xr/manuscripts/MSC-ZAH-P01/paper.json",
+    "stageEvidence": "arc-xr/manuscripts/MSC-ZAH-P01/article.yaml",
     "nextStep": "Zweryfikować nowość i wykonalność MSC-ZAH-P01, rozdzielić wkład od pokrewnych prac.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-xr/manuscripts/MSC-ZAH-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-xr/manuscripts/MSC-ZAH-P01/article.yaml"
   },
   {
     "id": "MSC-AGN-P01",
@@ -3286,12 +3286,12 @@
     "status": "Kalibracja GLMM; kwalifikacja detektora przed badaniem",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-xr/manuscripts/MSC-AGN-P01/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-xr/manuscripts/MSC-AGN-P01/main.tex; article.yaml",
     "nextStep": "Zweryfikować źródła, kwalifikację detektora i rejestracji AR; uzgodnić plan analizy awarii i kryteria kliniczne.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-xr/manuscripts/MSC-AGN-P01/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-xr/manuscripts/MSC-AGN-P01/article.yaml"
   },
   {
     "id": "MSC-STROKE-P01",
@@ -3304,12 +3304,12 @@
     "status": "Plan ANCOVA; brak dedykowanej walidacji dwóch wyników",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-xr/manuscripts/MSC-STROKE-P01/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-xr/manuscripts/MSC-STROKE-P01/main.tex; article.yaml",
     "nextStep": "Uzasadnić margines niepogorszenia ruchowego i zbudować dwuwymiarową symulację wspólnego kryterium.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-xr/manuscripts/MSC-STROKE-P01/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-xr/manuscripts/MSC-STROKE-P01/article.yaml"
   },
   {
     "id": "MSC-SYNC-P01",
@@ -3322,12 +3322,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P01/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P01/article.yaml",
     "nextStep": "Audyt nowości, wykonalności i pokrewnych prac dla MSC-SYNC-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P01/article.yaml"
   },
   {
     "id": "MSC-SYNC-P02",
@@ -3340,12 +3340,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P02/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P02/article.yaml",
     "nextStep": "Audyt nowości, wykonalności i pokrewnych prac dla MSC-SYNC-P02.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P02/article.yaml"
   },
   {
     "id": "MSC-SYNC-P03",
@@ -3358,12 +3358,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P03/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-SYNC-P03/article.yaml",
     "nextStep": "Rozstrzygnąć odrębność od SYNC-P01/P02/P04 i AGENT-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-SYNC-P03/article.yaml"
   },
   {
     "id": "MSC-AR-P19",
@@ -3376,12 +3376,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AR-P19/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AR-P19/article.yaml",
     "nextStep": "Rozstrzygnąć równoważność konstruktu i dostęp do danych obu domen.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AR-P19/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AR-P19/article.yaml"
   },
   {
     "id": "MSC-AR-P20",
@@ -3394,12 +3394,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AR-P20/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AR-P20/article.yaml",
     "nextStep": "Rozstrzygnąć odrębność od POLICY-P02 i rozbieżność zakresu study.md/main.tex.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AR-P20/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AR-P20/article.yaml"
   },
   {
     "id": "MSC-AAL-P01",
@@ -3412,12 +3412,12 @@
     "status": "T05: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P01/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P01/article.yaml",
     "nextStep": "Wykonać sparowane przebiegi awarii i zachować nieudane realizacje; manifest.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P01/article.yaml"
   },
   {
     "id": "MSC-AAL-P03",
@@ -3430,12 +3430,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P03/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P03/article.yaml",
     "nextStep": "Rozstrzygnąć odrębność od P05/P10 i dostępność wiarygodnych etykiet.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P03/article.yaml"
   },
   {
     "id": "MSC-AAL-P04",
@@ -3448,12 +3448,12 @@
     "status": "T04: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P04/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P04/article.yaml",
     "nextStep": "Sprawdzić zgodność etykiet niejednoznacznych poleceń; raport.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P04/article.yaml"
   },
   {
     "id": "MSC-AAL-P05",
@@ -3466,12 +3466,12 @@
     "status": "T02: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P05/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P05/article.yaml",
     "nextStep": "Uzgodnić rozdzielenie dryfu, awarii i zapominania; protokół.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P05/article.yaml"
   },
   {
     "id": "MSC-POLICY-P01",
@@ -3484,12 +3484,12 @@
     "status": "T02: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-POLICY-P01/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-POLICY-P01/article.yaml",
     "nextStep": "Uzgodnić porównywalność kosztów i kryterium transferu; protokół.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-POLICY-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-POLICY-P01/article.yaml"
   },
   {
     "id": "MSC-POLICY-P02",
@@ -3502,12 +3502,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-POLICY-P02/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-POLICY-P02/article.yaml",
     "nextStep": "Rozstrzygnąć identyfikowalność MNAR i odrębność od AR-P20.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-POLICY-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-POLICY-P02/article.yaml"
   },
   {
     "id": "MSC-AAL-P09",
@@ -3520,12 +3520,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P09/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P09/article.yaml",
     "nextStep": "Rozstrzygnąć odrębność od P01/P03 i wiarygodność modelu zagrożeń.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P09/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P09/article.yaml"
   },
   {
     "id": "MSC-AAL-P10",
@@ -3538,12 +3538,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P10/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P10/article.yaml",
     "nextStep": "Rozstrzygnąć odrębność od P03/P11 i zwykłego feature selection.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P10/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P10/article.yaml"
   },
   {
     "id": "MSC-AGENT-P01",
@@ -3556,12 +3556,12 @@
     "status": "T03: do weryfikacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AGENT-P01/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AGENT-P01/article.yaml",
     "nextStep": "Przygotować adapter replay współbieżności i testy restartów; bez fizycznego wdrożenia.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AGENT-P01/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AGENT-P01/article.yaml"
   },
   {
     "id": "MSC-AAL-P11",
@@ -3574,12 +3574,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P11/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AAL-P11/article.yaml",
     "nextStep": "Rozstrzygnąć odrębność od P10 i POLICY-P01.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P11/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AAL-P11/article.yaml"
   },
   {
     "id": "MSC-APH-P01",
@@ -3592,12 +3592,12 @@
     "status": "Protokół niezamrożony; brak dedykowanego benchmarku",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-ai/manuscripts/MSC-APH-P01/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-ai/manuscripts/MSC-APH-P01/main.tex; article.yaml",
     "nextStep": "Zweryfikować rubrykę intencji, źródła i prawa do danych, zamrozić pokrycie i przeprowadzić dedykowaną symulację.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-ai/manuscripts/MSC-APH-P01/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-ai/manuscripts/MSC-APH-P01/article.yaml"
   },
   {
     "id": "MSC-AGN-P02",
@@ -3610,12 +3610,12 @@
     "status": "Protokół niezamrożony; brak dedykowanej walidacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-AGN-P02/main.tex; study.yaml; ROADMAP.md (2026-12-20)",
+    "stageEvidence": "arc-ai/manuscripts/MSC-AGN-P02/main.tex; article.yaml (2026-12-20)",
     "nextStep": "Zweryfikować literaturę, nowość i dostępność danych; zamrozić protokół i przygotować dedykowaną symulację porównania przy równym pokryciu.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-AGN-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-AGN-P02/article.yaml"
   },
   {
     "id": "MSC-ZAH-P06",
@@ -3628,12 +3628,12 @@
     "status": "T01: w opracowaniu",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "arc-ai/manuscripts/MSC-ZAH-P06/README.md",
+    "stageEvidence": "arc-ai/manuscripts/MSC-ZAH-P06/article.yaml",
     "nextStep": "Wykonać audyt nowości i legalności danych.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-ai/manuscripts/MSC-ZAH-P06/ROADMAP.md"
+    "nextStepEvidence": "arc-ai/manuscripts/MSC-ZAH-P06/article.yaml"
   },
   {
     "id": "MSC-AD-P02",
@@ -3646,12 +3646,12 @@
     "status": "Model polityk HRI; brak dedykowanej symulacji",
     "researchStage": "IDEA_HOLD",
     "recordKind": "IDEA",
-    "stageEvidence": "MatPomGit/arc-robo/manuscripts/MSC-AD-P02/main.tex; study.md; ROADMAP.md",
+    "stageEvidence": "MatPomGit/arc-robo/manuscripts/MSC-AD-P02/main.tex; article.yaml",
     "nextStep": "Zweryfikować rubrykę potrzeb i bezpieczeństwa, zaimplementować generator wspólnych scenariuszy i trzy polityki.",
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "MatPomGit/arc-robo/manuscripts/MSC-AD-P02/ROADMAP.md; study.md"
+    "nextStepEvidence": "MatPomGit/arc-robo/manuscripts/MSC-AD-P02/article.yaml"
   },
   {
     "id": "MSC-HRI-P09",
@@ -3705,7 +3705,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P02/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P02/article.yaml"
   },
   {
     "id": "MSC-HUM-P03",
@@ -3723,7 +3723,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P03/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P03/article.yaml"
   },
   {
     "id": "MSC-HUM-P04",
@@ -3741,7 +3741,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P04/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P04/article.yaml"
   },
   {
     "id": "MSC-HUM-P05",
@@ -3759,7 +3759,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-HUM-P05/article.yaml"
   },
   {
     "id": "MSC-RVI-P09",
@@ -3777,7 +3777,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-RVI-P09/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-RVI-P09/article.yaml"
   },
   {
     "id": "MSC-S4D-P02",
@@ -3831,7 +3831,7 @@
     "journal": "Do ustalenia",
     "ministerialPoints": null,
     "journalConfirmed": false,
-    "nextStepEvidence": "arc-robo/manuscripts/MSC-ZAH-P05/ROADMAP.md"
+    "nextStepEvidence": "arc-robo/manuscripts/MSC-ZAH-P05/article.yaml"
   },
   {
     "id": "MSC-EDU-P01",
