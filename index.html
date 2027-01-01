@@ -220,8 +220,8 @@
     .manuscript-title{display:block;font-size:.84rem;font-weight:600;min-width:0;flex:1}
     .manuscript-meta{display:flex;align-items:baseline;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;margin-top:1px}
     .manuscript-project{font-size:.73rem;flex:1 1 360px;min-width:0;overflow-wrap:anywhere}
-    .manuscript-description{font-size:.76rem;line-height:1.35;margin:2px 0;max-width:110ch}
     .manuscript-next{font-size:inherit;line-height:inherit;color:var(--text)}
+    .manuscript-description{font-size:.76rem;line-height:1.35;margin:2px 0;max-width:110ch}
     .manuscript-journal,.manuscript-status{font-size:.75rem;color:var(--muted);margin-top:2px}
     .manuscript-track{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex:0 0 clamp(118px,20vw,260px);margin-left:auto}
     .manuscript-track progress{height:8px;width:100%;min-width:0;accent-color:var(--accent)}
@@ -406,7 +406,7 @@
             <a class="seg" href="#publikacje" data-tab="publikacje" aria-label="Publikacje">
               <g class="seg-body" style="--dx:-5.3px;--dy:7.3px"><path d="M 230.00 430.00 A 200 200 0 0 1 39.79 291.80 L 153.92 254.72 A 80 80 0 0 0 230.00 310.00 Z"/><text class="seg-label" x="147.7" y="343.3">Publikacje</text><text class="seg-sub" x="147.7" y="366.3">Dorobek naukowy</text></g>
             </a>
-            <g class="subs"><line class="conn" x1="107.2" y1="399.1" x2="8.0" y2="399.1"/><rect class="bridge" x="8.0" y="385.1" width="99.2" height="28"/><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="all"><rect x="-182.0" y="307.6" width="190" height="28"/><text x="-172.0" y="321.6">Wszystkie publikacje</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="journal"><rect x="-182.0" y="338.6" width="190" height="28"/><text x="-172.0" y="352.6">Czasopisma</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="conference"><rect x="-182.0" y="369.6" width="190" height="28"/><text x="-172.0" y="383.6">Konferencje</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="patent"><rect x="-182.0" y="400.6" width="190" height="28"/><text x="-172.0" y="414.6">Patenty</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="progress"><rect x="-182.0" y="431.6" width="190" height="28"/><text x="-172.0" y="445.6">Robocze</text></a></g>
+            <g class="subs"><line class="conn" x1="107.2" y1="399.1" x2="8.0" y2="399.1"/><rect class="bridge" x="8.0" y="385.1" width="99.2" height="28"/><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="all"><rect x="-182.0" y="307.6" width="190" height="28"/><text x="-172.0" y="321.6">Wszystkie publikacje</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="journal"><rect x="-182.0" y="338.6" width="190" height="28"/><text x="-172.0" y="352.6">Czasopisma</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="conference"><rect x="-182.0" y="369.6" width="190" height="28"/><text x="-172.0" y="383.6">Konferencje</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="patent"><rect x="-182.0" y="400.6" width="190" height="28"/><text x="-172.0" y="414.6">Patenty</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="progress"><rect x="-182.0" y="431.6" width="190" height="28"/><text x="-172.0" y="445.6">Artykuły robocze</text></a><a class="pill" href="#publikacje" data-tab="publikacje" data-filter="habilitation"><rect x="-182.0" y="462.6" width="190" height="28"/><text x="-172.0" y="476.6">Droga ku habilitacji</text></a></g>
           </g>
           <g class="grp">
             <a class="seg" href="#badania" data-tab="badania" aria-label="Badania">
@@ -469,11 +469,13 @@
             <button type="button" data-filter="journal" aria-pressed="false">Czasopisma</button>
             <button type="button" data-filter="conference" aria-pressed="false">Konferencje</button>
             <button type="button" data-filter="patent" aria-pressed="false">Patenty</button>
-            <button type="button" data-filter="progress" aria-pressed="false">Robocze</button>
+            <button type="button" data-filter="progress" aria-pressed="false">Artykuły robocze</button>
+            <button type="button" data-filter="habilitation" aria-pressed="false">Droga ku habilitacji</button>
           </div>
           <p id="citation-status" role="status" class="citation-status" aria-live="polite"></p>
           <ol class="publication-list" id="publications-list"></ol>
           <div id="progress-list" class="progress-list" hidden></div>
+          <div id="habilitation-list" class="progress-list" hidden></div>
         </article>
 
         <article class="panel" id="kontakt" role="region" aria-label="Kontakt">
@@ -783,6 +785,7 @@
     }
     async function renderProgress(){
       const target=document.getElementById('progress-list');
+      const habilitation=document.getElementById('habilitation-list');
       try{
         const response=await fetch('docs/data/in-progress.json');
         if(!response.ok)throw new Error('HTTP '+response.status);
@@ -794,50 +797,58 @@
           entries=i18n.translateManuscripts(entries,await translationResponse.json());
         }
         const en=i18n.language==='en';
-        const intro=makeElement('p','',en?'Progress is an approximate editorial estimate based on available project stages, not a measured result.':'Postęp jest orientacyjnym szacunkiem redakcyjnym na podstawie dostępnych etapów prac, a nie wynikiem pomiaru.');
-        const sections=document.createDocumentFragment();
-        const list=document.createElement('ol');list.className='manuscript-list';
-        // Generic catalogue labels add no information to the work-in-progress list.
-        const genericStatuses=new Set(en
-          ? ['Planned article','Planned manuscript','Planned','In progress','Research concept','Prospective study']
-          : ['Planowany artykuł','Planowany manuskrypt','Planowany','W realizacji','Koncepcja badawcza','Projekt prospektywny']);
-        const members=entries.slice();
-        members.sort((a,b)=>{
-          const progress=entry=>Number.isFinite(entry.progress)?entry.progress:-1;
-          return progress(b)-progress(a)||a.project.localeCompare(b.project)||a.id.localeCompare(b.id);
-        }).forEach(entry=>{
-          const item=document.createElement('li');
-          const statusParts=(entry.status||'').split(' · ');
-          if(genericStatuses.has(statusParts[0]))statusParts.shift();
-          const status=statusParts.join(' · ');
-          const title=makeElement('strong','manuscript-title',entry.title);
-          const project=makeElement('div','manuscript-project');
-          const projectUrl=safeHttpsUrl(entry.projectUrl);
-          const projectLink=makeElement(projectUrl?'a':'span','',entry.project.toUpperCase());
-          if(projectUrl){projectLink.href=projectUrl;projectLink.target='_blank';projectLink.rel='noopener noreferrer';}
-          const next=makeElement('span','manuscript-next',tr('Następny krok: ')+entry.nextStep);
-          if(entry.nextStep){project.append(projectLink,document.createTextNode(', '),next);}else{project.append(projectLink);}
-          const meta=makeElement('div','manuscript-meta');
-          const description=makeElement('p','manuscript-description',entry.description);
-          const journal=makeElement('div','manuscript-journal',tr('Docelowe czasopismo: '));
-          const journalUrl=safeHttpsUrl(entry.journalUrl);
-          const journalLink=makeElement(journalUrl?'a':'span','',entry.journal);
-          if(journalUrl){journalLink.href=journalUrl;journalLink.target='_blank';journalLink.rel='noopener noreferrer';}
-          journal.append(journalLink,document.createTextNode(' ('+(entry.ministerialPoints==null?tr('pkt: do weryfikacji'):entry.ministerialPoints+tr(' pkt'))+')'));
-          const track=makeElement('div','manuscript-track');
-          const bar=document.createElement('progress');bar.max=100;bar.value=entry.progress;
-          bar.setAttribute('aria-label',tr('Szacunkowy postęp: ')+entry.title);
-          if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{bar.removeAttribute('value');track.append(bar,makeElement('span','manuscript-percent',en?'Progress not estimated':'Postęp nieoszacowany'));}
-          const heading=makeElement('div','manuscript-heading');
-          heading.append(title,track);
-          meta.append(project);if(status)meta.append(makeElement('div','manuscript-status',status));if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
-          if(!entry.description)description.hidden=true;
-          item.append(heading,meta,description);list.append(item);
-        });
-        sections.append(list);
-        target.replaceChildren(intro,sections);
+        const estimate=en?'Progress estimates reflect the current stage of work, not scientific validation or acceptance.':'Procenty są szacunkami ukończenia prac, a nie miarami wyników naukowych ani akceptacji do publikacji.';
+        function renderList(container,members,introText){
+          const intro=makeElement('p','',introText);
+          const sections=document.createDocumentFragment();
+          const list=document.createElement('ol');list.className='manuscript-list';
+          // Generic catalogue labels add no information to the work-in-progress list.
+          const genericStatuses=new Set(en
+            ? ['Planned article','Planned manuscript','Planned','In progress','Research concept','Prospective study']
+            : ['Planowany artykuł','Planowany manuskrypt','Planowany','W realizacji','Koncepcja badawcza','Projekt prospektywny']);
+          members.slice().sort((a,b)=>{
+            const progress=entry=>Number.isFinite(entry.progress)?entry.progress:-1;
+            return progress(b)-progress(a)||a.project.localeCompare(b.project)||a.id.localeCompare(b.id);
+          }).forEach(entry=>{
+            const item=document.createElement('li');
+            const statusParts=(entry.status||'').split(' · ');
+            if(genericStatuses.has(statusParts[0]))statusParts.shift();
+            const status=statusParts.join(' · ');
+            const title=makeElement('strong','manuscript-title',entry.title);
+            item.dataset.manuscriptId=entry.id;
+            const project=makeElement('div','manuscript-project');
+            const projectUrl=safeHttpsUrl(entry.projectUrl);
+            const projectLink=makeElement(projectUrl?'a':'span','',entry.project.toUpperCase());
+            if(projectUrl){projectLink.href=projectUrl;projectLink.target='_blank';projectLink.rel='noopener noreferrer';}
+            const next=makeElement('span','manuscript-next',tr('Następny krok: ')+entry.nextStep);
+            project.append(projectLink,document.createTextNode(' · '+entry.id));
+            if(entry.nextStep)project.append(document.createTextNode(', '),next);
+            const meta=makeElement('div','manuscript-meta');
+            const description=makeElement('p','manuscript-description',entry.description);
+            const journal=makeElement('div','manuscript-journal',tr('Docelowe czasopismo: '));
+            const journalUrl=safeHttpsUrl(entry.journalUrl);
+            const journalLink=makeElement(journalUrl?'a':'span','',entry.journal);
+            if(journalUrl){journalLink.href=journalUrl;journalLink.target='_blank';journalLink.rel='noopener noreferrer';}
+            const pointsLabel=entry.pointsStatus==='not_listed_2024'?(en?'not listed in 2024':'brak w wykazie 2024'):entry.ministerialPoints==null?tr('pkt: do weryfikacji'):entry.ministerialPoints+tr(' pkt')+(entry.pointsStatus==='historical_2024'?(en?' · 2024 list':' · wykaz 2024'):'');
+            journal.append(journalLink,document.createTextNode(' ('+pointsLabel+')'));
+            const track=makeElement('div','manuscript-track');
+            const bar=document.createElement('progress');bar.max=100;bar.value=entry.progress;
+            bar.setAttribute('aria-label',tr('Szacunkowy postęp: ')+entry.title);
+            if(Number.isFinite(entry.progress)){track.append(bar,makeElement('span','manuscript-percent',entry.progress+'%'));}else{bar.removeAttribute('value');track.append(bar,makeElement('span','manuscript-percent',en?'Progress not estimated':'Postęp nieoszacowany'));}
+            const heading=makeElement('div','manuscript-heading');
+            heading.append(title,track);
+            meta.append(project);if(status)meta.append(makeElement('div','manuscript-status',status));if(entry.journal&&!['Do ustalenia','To be determined'].includes(entry.journal))meta.append(journal);
+            if(!entry.description)description.hidden=true;
+            item.append(heading,meta,description);list.append(item);
+          });
+          sections.append(list);
+          container.replaceChildren(intro,sections);
+        }
+        renderList(target,entries,estimate);
+        const cycle=en?'Proposed article cycle on multimodal modelling of human cognitive state and adaptive digital interfaces. The composition is provisional and depends on scientific evidence.':'Planowany cykl artykułów dotyczący multimodalnego modelowania stanu poznawczego człowieka i adaptacji interfejsów cyfrowych. Skład cyklu jest roboczy i zależy od weryfikacji wkładu naukowego oraz wyników.';
+        renderList(habilitation,entries.filter(entry=>entry.habilitation===true),cycle+' '+estimate);
       }catch(error){
-        target.textContent=tr('Nie udało się wczytać planowanych manuskryptów.');
+        target.textContent=habilitation.textContent=tr('Nie udało się wczytać planowanych manuskryptów.');
         console.error(error);
       }
     }
@@ -846,14 +857,16 @@
       document.querySelectorAll('#publication-filters button').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
       activePublicationFilter=button.dataset.filter;
       const progress=activePublicationFilter==='progress';
-      document.getElementById('publications-list').hidden=progress;
+      const habilitation=activePublicationFilter==='habilitation';
+      document.getElementById('publications-list').hidden=progress||habilitation;
       document.getElementById('progress-list').hidden=!progress;
-      if(!progress)renderPublications(activePublicationFilter);
+      document.getElementById('habilitation-list').hidden=!habilitation;
+      if(!progress&&!habilitation)renderPublications(activePublicationFilter);
     }));
     loadData('docs/data/projects.json','projects-list','projects-status',renderProjects);
     loadData('docs/data/publications.json','publications-list','publications-status',records=>{
       publicationRecords=records;
-      if(activePublicationFilter!=='progress')renderPublications(activePublicationFilter);
+      if(!['progress','habilitation'].includes(activePublicationFilter))renderPublications(activePublicationFilter);
     });
 
     const requested=location.hash.slice(1);

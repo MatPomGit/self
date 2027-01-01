@@ -43,13 +43,14 @@ const eventsStart = html.indexOf("    document.querySelectorAll('#publication-fi
 const eventsStop = html.indexOf('    const requested=location.hash.slice(1);', eventsStart);
 assert.ok(start > 0 && stop > start && eventsStart > stop && eventsStop > eventsStart);
 const observed = [];
-const buttons = ['all', 'journal', 'progress'].map(filter => ({
+const buttons = ['all', 'journal', 'progress', 'habilitation'].map(filter => ({
   dataset: {filter},
   setAttribute() {},
   addEventListener(name, callback) {this[name] = callback;}
 }));
 const publications = {hidden:false};
 const progress = {hidden:true};
+const habilitation = {hidden:true};
 let delayedPublicationCallback;
 const context = {
   window: {SelfPublications: window.SelfPublications},
@@ -60,7 +61,7 @@ const context = {
       return buttons;
     },
     getElementById(id) {
-      return id === 'publications-list' ? publications : progress;
+      return id === 'publications-list' ? publications : id === 'habilitation-list' ? habilitation : progress;
     }
   },
   loadData(path, listId, statusId, callback) {
@@ -84,4 +85,15 @@ delayedPublicationCallback([entry]);
 assert.equal(observed.length, renders, 'late response does not render behind progress view');
 assert.equal(publications.hidden, true);
 assert.equal(progress.hidden, false);
+assert.equal(habilitation.hidden, true);
+buttons[3].click();
+delayedPublicationCallback([entry]);
+assert.equal(observed.length, renders);
+assert.equal(publications.hidden, true);
+assert.equal(progress.hidden, true);
+assert.equal(habilitation.hidden, false);
+buttons[0].click();
+assert.equal(publications.hidden, false);
+assert.equal(progress.hidden, true);
+assert.equal(habilitation.hidden, true);
 console.log('[DONE] PUBLICATION_UTILS_PASS');

@@ -139,9 +139,36 @@ for (const paper of en.translateManuscripts(progress, manuscriptTranslations)) {
   assert.equal(paper.progress, original.progress);
   assert.equal(paper.status, manuscriptTranslations[paper.id].status || original.status);
   assert.equal(paper.description, manuscriptTranslations[paper.id].description);
-  assert.equal(paper.nextStep, manuscriptTranslations[paper.id].nextStep);
-  assert.ok(paper.description.trim() && paper.nextStep.trim());
+  assert.equal(paper.habilitation, original.habilitation);
+  assert.ok(paper.description.trim());
 }
+assert.equal(en.translate('Droga ku habilitacji'), 'Path to habilitation');
+assert.deepEqual(progress.filter(paper => paper.habilitation).map(paper => paper.id).sort(), ['MSC-ADHD-P07', 'MSC-AFFECT-P03', 'MSC-IRT-P03', 'MSC-IRT-P04', 'MSC-IRT-P06', 'MSC-IRT-P08', 'MSC-SYNC-P02']);
+assert.ok(progress.every((paper, index) => !index || progress[index - 1].progress >= paper.progress), 'Catalogue descending by progress');
+assert.ok(progress.every(paper => !/Temat opisany w rejestrze projektu/.test(paper.description)));
+assert.equal(progress.find(paper => paper.id === 'MSC-ATTACH-P01').status, 'Zgłoszony do czasopisma');
+assert.ok(progress.every(paper => !paper.legacyRecord && !paper.nextGate && !paper.publicListingReviewRequired), 'Public catalogue contains no legacy operational records');
+assert.ok(progress.every(paper => paper.ministerialPoints == null || !/2024/.test(paper.pointsBasis || '') || paper.pointsStatus === 'historical_2024'), 'Points from the 2024 list are explicitly marked');
+const expectedJournalPoints = { 'MSC-CP-P03': 100, 'MSC-CP-P04': 100, 'MSC-EDU-P01': 40, 'MSC-IRT-P06': 70, 'MSC-AFFECT-P03': 140, 'MSC-AFFECT-P06': 70, 'MSC-MUS-P01': 100, 'MSC-SYNC-P02': 200 };
+for (const [id, points] of Object.entries(expectedJournalPoints)) {
+  const paper = progress.find(entry => entry.id === id);
+  assert.equal(paper.ministerialPoints, points, id);
+  assert.equal(paper.pointsStatus, 'historical_2024', id);
+  assert.equal(manuscriptTranslations[id].ministerialPoints, points, id);
+}
+for (const [id, points] of Object.entries({"MSC-CP-P01":100,"MSC-CP-P02":100,"MSC-IRT-P03":200,"MSC-IRT-P04":200,"MSC-IRT-P08":200,"MSC-AGN-P01":70,"MSC-APH-P02":70,"MSC-AD-P01":70,"MSC-STROKE-P01":70,"MSC-AGN-P02":70,"MSC-APH-P01":70,"MSC-STROKE-P02":70,"MSC-RVI-P07":140,"MSC-RVI-P02":100,"MSC-RVI-P03":140,"MSC-RVI-P05":200,"MSC-RVI-P06":100,"MSC-AFFECT-P01":140,"MSC-AFFECT-P04":200,"MSC-AFFECT-P06":70,"MSC-AFFECT-P08":200})) {
+  const paper = progress.find(entry => entry.id === id);
+  assert.equal(paper.ministerialPoints, points, id);
+  assert.equal(paper.pointsStatus, 'historical_2024', id);
+  assert.equal(paper.journalConfirmed, false, id);
+  assert.equal(manuscriptTranslations[id].ministerialPoints, points, id);
+}
+assert.ok(progress.every(paper => !paper.projectUrl || !/arc-music|msc-hri-safety/.test(paper.projectUrl)));
+for (const id of ['MSC-CP-P01','MSC-CP-P02','MSC-CP-P03','MSC-CP-P04']) assert.ok(progress.some(paper => paper.id === id));
+const optionalNext = [{ ...progress[0], nextStep: 'Kolejny krok' }];
+assert.throws(() => en.translateManuscripts(optionalNext, { [progress[0].id]: manuscriptTranslations[progress[0].id] }), /Missing translation/);
+const localizedNext = en.translateManuscripts(optionalNext, { [progress[0].id]: { ...manuscriptTranslations[progress[0].id], nextStep: 'Next task' } });
+assert.equal(localizedNext[0].nextStep, 'Next task');
 const missing = { ...manuscriptTranslations };
 delete missing[progress[0].id];
 assert.throws(() => en.translateManuscripts(progress, missing), /mismatch|Missing/);
