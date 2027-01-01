@@ -244,10 +244,12 @@ class ThemeTests(unittest.TestCase):
     def test_work_in_progress_filter_matches_wheel(self):
         self.assertNotIn(">Cytowania</text>", HTML)
         self.assertIn('data-filter="progress">', HTML)
-        self.assertIn('>Robocze</text>', HTML)
-        self.assertIn('data-filter="progress" aria-pressed="false">Robocze</button>', HTML)
+        self.assertIn('>Artykuły robocze</text>', HTML)
+        self.assertIn('>Droga ku habilitacji</text>', HTML)
+        self.assertIn('data-filter="progress" aria-pressed="false">Artykuły robocze</button>', HTML)
+        self.assertIn('data-filter="habilitation" aria-pressed="false">Droga ku habilitacji</button>', HTML)
         self.assertIn("if(el.dataset.filter)", HTML)
-        for name in ("all", "journal", "conference", "patent", "progress"):
+        for name in ("all", "journal", "conference", "patent", "progress", "habilitation"):
             self.assertIn('data-filter="' + name + '">', HTML)
 
     def test_publication_actions_aligned_with_title(self):
@@ -262,7 +264,8 @@ class ThemeTests(unittest.TestCase):
 
     def test_next_step_is_inline_after_project(self):
         self.assertIn("const next=makeElement('span','manuscript-next'", HTML)
-        self.assertIn("project.append(projectLink,document.createTextNode(', '),next);", HTML)
+        self.assertIn("project.append(projectLink,document.createTextNode(' · '+entry.id));", HTML)
+        self.assertIn("if(entry.nextStep)project.append(document.createTextNode(', '),next);", HTML)
         self.assertIn("item.append(heading,meta,description);list.append(item);", HTML)
         self.assertNotIn("item.append(heading,meta,description,next)", HTML)
         self.assertIn('.manuscript-next{font-size:inherit;line-height:inherit;', HTML)

@@ -204,10 +204,10 @@
     }
     return originals.map(original => {
       const translation = translations[original.id];
-      if (!translation || typeof translation.title !== 'string' || !translation.title.trim() || !translation.description) {
+      if (!translation || typeof translation.title !== 'string' || !translation.title.trim() || !translation.description || (original.nextStep && !translation.nextStep)) {
         throw new Error('Missing translation for manuscript: ' + original.id);
       }
-      return { ...original, title: translation.title, status: translation.status || original.status, journal: translation.journal || original.journal, description: translation.description };
+      return { ...original, title: translation.title, status: translation.status || original.status, journal: translation.journal || original.journal, description: translation.description, nextStep: original.nextStep ? translation.nextStep : undefined };
     });
   }
 

@@ -149,6 +149,10 @@ assert.ok(progress.every(paper => !/Temat opisany w rejestrze projektu/.test(pap
 assert.equal(progress.find(paper => paper.id === 'MSC-ATTACH-P01').status, 'Zgłoszony do czasopisma');
 assert.ok(progress.every(paper => !paper.projectUrl || !/arc-music|msc-hri-safety/.test(paper.projectUrl)));
 for (const id of ['MSC-CP-P01','MSC-CP-P02','MSC-CP-P03','MSC-CP-P04']) assert.ok(progress.some(paper => paper.id === id));
+const optionalNext = [{ ...progress[0], nextStep: 'Kolejny krok' }];
+assert.throws(() => en.translateManuscripts(optionalNext, { [progress[0].id]: manuscriptTranslations[progress[0].id] }), /Missing translation/);
+const localizedNext = en.translateManuscripts(optionalNext, { [progress[0].id]: { ...manuscriptTranslations[progress[0].id], nextStep: 'Next task' } });
+assert.equal(localizedNext[0].nextStep, 'Next task');
 const missing = { ...manuscriptTranslations };
 delete missing[progress[0].id];
 assert.throws(() => en.translateManuscripts(progress, missing), /mismatch|Missing/);

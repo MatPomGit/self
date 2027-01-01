@@ -220,6 +220,7 @@
     .manuscript-title{display:block;font-size:.84rem;font-weight:600;min-width:0;flex:1}
     .manuscript-meta{display:flex;align-items:baseline;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;margin-top:1px}
     .manuscript-project{font-size:.73rem;flex:1 1 360px;min-width:0;overflow-wrap:anywhere}
+    .manuscript-next{font-size:inherit;line-height:inherit;color:var(--text)}
     .manuscript-description{font-size:.76rem;line-height:1.35;margin:2px 0;max-width:110ch}
     .manuscript-journal,.manuscript-status{font-size:.75rem;color:var(--muted);margin-top:2px}
     .manuscript-track{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex:0 0 clamp(118px,20vw,260px);margin-left:auto}
@@ -819,7 +820,9 @@
             const projectUrl=safeHttpsUrl(entry.projectUrl);
             const projectLink=makeElement(projectUrl?'a':'span','',entry.project.toUpperCase());
             if(projectUrl){projectLink.href=projectUrl;projectLink.target='_blank';projectLink.rel='noopener noreferrer';}
+            const next=makeElement('span','manuscript-next',tr('Następny krok: ')+entry.nextStep);
             project.append(projectLink,document.createTextNode(' · '+entry.id));
+            if(entry.nextStep)project.append(document.createTextNode(', '),next);
             const meta=makeElement('div','manuscript-meta');
             const description=makeElement('p','manuscript-description',entry.description);
             const journal=makeElement('div','manuscript-journal',tr('Docelowe czasopismo: '));
