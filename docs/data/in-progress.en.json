@@ -127,21 +127,25 @@
     "title": "Self-regulation dynamics in ADHD: Identifiability of perturbation magnitude and recovery rate",
     "description": "A simulation study of distinguishing perturbation magnitude from regulation recovery rate using observed task trajectories.",
     "status": "Simulation pilot",
-    "journal": "To be determined"
+    "journal": "Journal of Mathematical Psychology (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-IRT-P03": {
     "title": "Quality-Aware Multimodal Latent Trait Estimation under Sensor Uncertainty",
     "description": "An exploratory synthetic benchmark investigates whether gaze-signal quality improves latent-trait estimation under measurement corruption.",
     "status": "Exploratory benchmark",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Information Fusion (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-IRT-P04": {
     "title": "Dynamic State-Space Item Response Models for Cognitive State Estimation",
     "description": "An exploratory synthetic benchmark compares dynamic IRT models separating a stable trait from a transient cognitive state.",
     "status": "Exploratory benchmark",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "User Modeling and User-Adapted Interaction (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P01": {
     "title": "Deserved Suffering and Imposed Hardship: A Competing-Pathways Conceptual Framework",
@@ -187,14 +191,17 @@
     "title": "Computational modelling of anxiety and decision-making under uncertainty: Distinguishing caution from valuation",
     "description": "A simulation study of joint choice and decision-time modelling to distinguish caution from risk valuation.",
     "status": "Simulation pilot",
-    "journal": "To be determined"
+    "journal": "Journal of Mathematical Psychology (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-IRT-P08": {
     "title": "Uncertainty- and Cognitive-State-Aware Sequential Optimization for Adaptive Testing",
     "description": "Exploratory simulations compare uncertainty- and cognitive-state-aware item selection strategies; an adaptive advantage has not been established.",
     "status": "Exploratory benchmark",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "User Modeling and User-Adapted Interaction (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P05": {
     "title": "Threat, Morality, and Religious Cognition: Neurobiological Convergence Without Reverse Inference",
@@ -208,12 +215,12 @@
     "title": "Robust Instance-Level Object Localization in Multi-Object Environments for Humanoid Robots",
     "description": "Planned study of robust instance-level object localisation in multi-object environments using a humanoid robot. A manuscript template is available.",
     "status": "Working manuscript",
-    "journal": "Image and Vision Computing",
+    "journal": "Machine Vision and Applications (candidate)",
     "legacyRecord": {
       "description": "Tests of locating a specified object among similar items. The planned outputs are a localisation algorithm and a set of test scenes.",
       "nextStep": "Define the objects, test scenes and localisation metrics."
     },
-    "ministerialPoints": 70,
+    "ministerialPoints": 100,
     "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P04": {
@@ -396,7 +403,7 @@
     "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
     "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
     "status": "Planned article",
-    "journal": "Entertainment Computing",
+    "journal": "IEEE Transactions on Games (candidate)",
     "ministerialPoints": 70,
     "pointsStatus": "historical_2024"
   },
@@ -580,12 +587,12 @@
     "title": "Whole-Body-Aware Viewpoint and Path Planning for Humanoid Visual Inspection",
     "description": "Whole-body-aware viewpoint and path planning for humanoid inspection. A manuscript template is available without reported findings.",
     "status": "Working manuscript",
-    "journal": "IEEE Robotics and Automation Letters",
+    "journal": "Robotics and Autonomous Systems (candidate)",
     "legacyRecord": {
       "description": "Camera pose and route planning that accounts for the humanoid's entire body. The planned output is a planner for safe observation poses.",
       "nextStep": "Freeze the kinematic model and the camera pose planner constraints."
     },
-    "ministerialPoints": 200,
+    "ministerialPoints": 140,
     "pointsStatus": "historical_2024"
   },
   "MSC-AR-P01": {
@@ -804,8 +811,9 @@
     "title": "Compensating for visual agnosia through AR object recognition and labelling",
     "description": "Comparison of spatial AR and 2D screen cues for object selection. The draft includes a hypothesis, SAP, GLMM calibration (reported power 87.64% at N=60) and failure scenarios. Detector qualification and the clinical protocol remain pending.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Disability and Rehabilitation: Assistive Technology (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P02": {
     "title": "Frustration and distraction in AR-guided manual procedures",
@@ -859,8 +867,9 @@
     "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
     "status": "Planned article",
-    "journal": "Biomedical Signal Processing and Control",
-    "pointsStatus": "historical_2024"
+    "journal": "IEEE Transactions on Affective Computing (candidate)",
+    "pointsStatus": "historical_2024",
+    "ministerialPoints": 140
   },
   "MSC-AFFECT-P02": {
     "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
@@ -873,15 +882,17 @@
     "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
     "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
     "status": "Planned article",
-    "journal": "Pattern Recognition Letters",
-    "pointsStatus": "historical_2024"
+    "journal": "IEEE Transactions on Information Forensics and Security (candidate)",
+    "pointsStatus": "historical_2024",
+    "ministerialPoints": 200
   },
   "MSC-AFFECT-P08": {
     "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
     "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
     "status": "Planned article",
-    "journal": "IEEE Access",
-    "pointsStatus": "historical_2024"
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "pointsStatus": "historical_2024",
+    "ministerialPoints": 200
   },
   "MSC-AR-P20": {
     "title": "Counterfactual Evaluation of XR Intervention Policies With Incomplete Interaction Logs",
@@ -919,8 +930,9 @@
     "title": "Adaptive object-naming training for people with anomic aphasia",
     "description": "Adaptive semantic and phonological cue selection for naming training. The hypothesis, SAP and literature review are drafted; reported GLMM power at N=60 is 90.11%. The available E1.21 screening lacks final validation.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Aphasiology (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-INTERO-P01": {
     "title": "Interoceptive awareness and alexithymia as correlates of emotion regulation difficulties in adults",
@@ -1054,7 +1066,7 @@
     "title": "Closed-Loop Quality-Aware Image Acquisition for Autonomous Robotic Inspection",
     "description": "Planned investigation of closed-loop quality-aware image acquisition for autonomous robotic inspection.",
     "status": "Working manuscript",
-    "journal": "IEEE Transactions on Instrumentation and Measurement",
+    "journal": "Machine Vision and Applications (candidate)",
     "legacyRecord": {
       "description": "Selection and repetition of views based on sharpness, exposure and completeness. The planned output is a closed-loop image quality controller.",
       "nextStep": "Define measurable thresholds for image sharpness, exposure and completeness."
@@ -1182,8 +1194,9 @@
     "title": "Digital support for episodic and prospective memory in people with Alzheimer's disease",
     "description": "Comparison of personalized cues and neutral reminders for prospective memory. The procedure, SAP, reported GLMM calibration (89.17% power at N=60) and sensitivity analysis are drafted. No clinical data have been collected.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Neuropsychological Rehabilitation (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P06": {
     "title": "Synergy of EEG, facial behaviour and task behaviour in measuring recovery to regulation",
@@ -1289,25 +1302,25 @@
     "title": "Influence of Humanoid Locomotion and Camera Pose on Visual Acquisition Repeatability",
     "description": "Planned evaluation of humanoid locomotion and camera pose effects on visual acquisition repeatability.",
     "status": "Working manuscript",
-    "journal": "IEEE Transactions on Instrumentation and Measurement",
+    "journal": "Measurement (candidate)",
     "legacyRecord": {
       "description": "Measurement of the effects of gait and camera pose on image repeatability. The planned outputs are acquisition recommendations and error metrics.",
       "nextStep": "Prepare a repeated-measurement protocol for camera pose during locomotion."
     },
-    "ministerialPoints": 100,
+    "ministerialPoints": 200,
     "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P07": {
     "title": "Closing the Sim-to-Real Gap in Autonomous Humanoid Visual Inspection",
     "description": "Planned evaluation of simulation-to-real transfer in autonomous humanoid visual inspection.",
     "status": "Working manuscript",
-    "journal": "IEEE Transactions on Robot Learning",
+    "journal": "Robotics and Autonomous Systems (candidate)",
     "legacyRecord": {
       "description": "Comparison of simulated and real scenarios, with analysis of domain differences. The planned outputs are a transfer procedure and a limitations report.",
       "nextStep": "Identify a legally usable, comparable set of real images for sim-to-real analysis."
     },
-    "ministerialPoints": null,
-    "pointsStatus": "not_listed_2024"
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-S4D-P01": {
     "title": "Spatial data representation in autonomous systems",
@@ -1341,22 +1354,25 @@
     "title": "Cognitive and motor neurorehabilitation after stroke using VR",
     "description": "Dual-task VR training compared with equivalent 2D training. The draft includes a randomized design, cognitive cost operationalization and an ANCOVA plan with reference simulation. The motor non-inferiority margin has not been established.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Disability and Rehabilitation: Assistive Technology (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AGN-P02": {
     "title": "Selective Face Identity Assistance for People with Prosopagnosia",
     "description": "Selective face identity assistance for people with prosopagnosia. The draft specifies a hypothesis, a benchmark design with known and unknown identities, error measures, and a preliminary analysis and simulation plan. Dedicated benchmark results are unavailable.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Image and Vision Computing (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-APH-P01": {
     "title": "Uncertainty-Aware Multimodal AI for Communication Support in Aphasia",
     "description": "Multimodal communication assistance with intent confirmation. The draft defines interpretation error at matched coverage, a text-only comparator and a scenario-family bootstrap. The reference simulation does not reproduce the target benchmark.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Universal Access in the Information Society (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-EYE-P02": {
     "title": "Gaze quality selection across smartphones and conditions",
@@ -1410,8 +1426,9 @@
     "title": "Digital support for post-stroke unilateral spatial neglect training using eye tracking",
     "description": "Gaze-adaptive cues for spatial neglect training. The draft specifies an independent uncued task, analysis plan and GLMM calibration (reported power 88.13% at N=120). The generator does not model a separate transfer stage.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Neuropsychological Rehabilitation (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-SYNC-P04": {
     "title": "Uncertainty intervals for smartphone–EEG synchronisation under clock drift and packet loss",
