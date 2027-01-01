@@ -55,7 +55,7 @@
   "MSC-ADHD-P10": {
     "title": "Inference on recovery time under censoring and incomplete observation",
     "description": "Synthetic analyses compare estimation of time to recovery under competing events, censoring and incomplete observation.",
-    "status": "Synthetic analyses completed",
+    "status": "Deferred concept; synthetic analyses completed",
     "journal": "To be determined"
   },
   "MSC-EEG-P01": {
@@ -69,7 +69,7 @@
     "title": "When Predictive Transfer Obscures Score Distortion: An IRT Simulation of 2D-to-XR Assessment",
     "description": "Synthetic analyses illustrate the distinction between predictive calibration after 2D-to-XR transfer and agreement of latent-trait estimates.",
     "status": "Synthetic analyses completed",
-    "journal": "To be determined",
+    "journal": "Applied Psychological Measurement (conditional)",
     "ministerialPoints": null
   },
   "MSC-MUS-P02": {
@@ -590,7 +590,8 @@
     "description": "Comparison of drift-triggered and periodic recalibration of a personalised cognitive workload model under the same labelling budget.",
     "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
     "status": "Planned article",
-    "journal": "IEEE Transactions on Affective Computing"
+    "journal": "Pattern Recognition (candidate)",
+    "ministerialPoints": null
   },
   "MSC-AGENT-P01": {
     "title": "Causal Event Provenance and TOCTOU Failures in Asynchronous Assistive Agents",
@@ -774,25 +775,29 @@
     "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
     "title": "Sparse-Channel EEG Affect Representation Under Cross-Dataset and Montage Shift",
     "status": "Planned article",
-    "journal": "Biomedical Signal Processing and Control"
+    "journal": "Biomedical Signal Processing and Control",
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P02": {
     "description": "Study of signal fusion with missing modalities and uncertain measurements. The planned output is a fusion algorithm with calibration assessment.",
     "title": "Calibrated Multimodal Affect Fusion Under Asynchrony and Missing Sensors",
     "status": "Planned article",
-    "journal": "Information Fusion"
+    "journal": "Information Fusion",
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P04": {
     "description": "Tests of facial expression analysis on a local device without storing raw recordings. The planned output is a model evaluated for privacy and quality.",
     "title": "Privacy-Preserving Facial Behaviour Estimation on Commodity RGB Cameras",
     "status": "Planned article",
-    "journal": "Pattern Recognition Letters"
+    "journal": "Pattern Recognition Letters",
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P08": {
     "description": "Benchmarks of robust CPU/GPU signal processing under real-time constraints. The planned outputs are an inference architecture and measurements.",
     "title": "Deadline-Aware Multimodal Stream Scheduling Under Sensor Faults on Edge Nodes",
     "status": "Planned article",
-    "journal": "IEEE Access"
+    "journal": "IEEE Access",
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P20": {
     "title": "Counterfactual Evaluation of XR Intervention Policies With Incomplete Interaction Logs",

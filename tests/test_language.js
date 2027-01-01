@@ -147,6 +147,8 @@ assert.deepEqual(progress.filter(paper => paper.habilitation).map(paper => paper
 assert.ok(progress.every((paper, index) => !index || progress[index - 1].progress >= paper.progress), 'Catalogue descending by progress');
 assert.ok(progress.every(paper => !/Temat opisany w rejestrze projektu/.test(paper.description)));
 assert.equal(progress.find(paper => paper.id === 'MSC-ATTACH-P01').status, 'Zgłoszony do czasopisma');
+assert.ok(progress.every(paper => !paper.legacyRecord && !paper.nextGate && !paper.publicListingReviewRequired), 'Public catalogue contains no legacy operational records');
+assert.ok(progress.every(paper => paper.ministerialPoints == null || !/2024/.test(paper.pointsBasis || '') || paper.pointsStatus === 'historical_2024'), 'Points from the 2024 list are explicitly marked');
 assert.ok(progress.every(paper => !paper.projectUrl || !/arc-music|msc-hri-safety/.test(paper.projectUrl)));
 for (const id of ['MSC-CP-P01','MSC-CP-P02','MSC-CP-P03','MSC-CP-P04']) assert.ok(progress.some(paper => paper.id === id));
 const optionalNext = [{ ...progress[0], nextStep: 'Kolejny krok' }];
