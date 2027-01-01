@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 
 class Element {
-  constructor(tag) { this.tag = tag; this.children = []; this.attributes = {}; this.textContent = ''; }
+  constructor(tag) { this.tag = tag; this.children = []; this.attributes = {}; this.dataset = {}; this.textContent = ''; }
   append(...items) { this.children.push(...items); }
   replaceChildren(...items) { this.children = items; }
   setAttribute(name, value) { this.attributes[name] = value; }
@@ -17,11 +17,12 @@ async function check(language) {
   const end = html.indexOf('\n    renderProgress();', start);
   assert.ok(start >= 0 && end > start);
   const target = new Element('div');
+  const habilitation = new Element('div');
   const en = language === 'en';
   const rows = [
     {id:'B',project:'aaa',title:'Unknown',progress:null,status:'',description:'D',nextStep:'N'},
-    {id:'A',project:'aaa',title:'Known',progress:40,status:en?'Planned manuscript · T01: awaiting prerequisites':'Planowany manuskrypt · T01: oczekuje na spełnienie warunków',description:'D',nextStep:'N'},
-    {id:'C',project:'zzz',title:'High',progress:85,status:en?'Manuscript draft':'Manuskrypt roboczy',description:'D',nextStep:'N'},
+    {id:'A',project:'aaa',title:'Known',progress:40,habilitation:true,status:en?'Planned manuscript · T01: awaiting prerequisites':'Planowany manuskrypt · T01: oczekuje na spełnienie warunków',description:'D',nextStep:'N'},
+    {id:'C',project:'zzz',title:'High',progress:85,habilitation:true,status:en?'Manuscript draft':'Manuskrypt roboczy',description:'D',nextStep:'N'},
     {id:'D',project:'zzz',title:'Tie',progress:40,status:en?'T02: to be verified':'T02: do weryfikacji',description:'D',nextStep:'N'},
     {id:'E',project:'aaa',title:'Zero',progress:0,status:en?'On hold (optional)':'Wstrzymany (opcjonalny)',description:'D',nextStep:'N'}
   ];
@@ -29,7 +30,7 @@ async function check(language) {
     createElement: tag => new Element(tag),
     createDocumentFragment: () => new Element('fragment'),
     createTextNode: text => ({textContent:text}),
-    getElementById: () => target
+    getElementById: id => id === 'habilitation-list' ? habilitation : target
   };
   const makeElement = (tag, cls, text) => { const el = new Element(tag); el.className = cls; el.textContent = text || ''; return el; };
   const context = {
@@ -58,5 +59,9 @@ async function check(language) {
     ? ['Manuscript draft', 'T01: awaiting prerequisites', 'T02: to be verified', 'On hold (optional)', undefined]
     : ['Manuskrypt roboczy', 'T01: oczekuje na spełnienie warunków', 'T02: do weryfikacji', 'Wstrzymany (opcjonalny)', undefined]);
   assert.match(unknown.children[1].textContent, language === 'en' ? /not estimated/ : /nieoszacowany/);
+  const cycle = habilitation.children[1].children[0];
+  assert.deepEqual(cycle.children.map(row => row.dataset.manuscriptId), ['C', 'A']);
+  assert.deepEqual(cycle.children.map(row => row.children[0].children[1].children[0].value), [85, 40]);
+  assert.ok(cycle.children.every(row => row.children[2].textContent === 'D'));
 }
 (async () => { await check('pl'); await check('en'); console.log('Manuscript list: PASS'); })().catch(error => { console.error(error); process.exitCode = 1; });

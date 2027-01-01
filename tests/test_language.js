@@ -139,9 +139,16 @@ for (const paper of en.translateManuscripts(progress, manuscriptTranslations)) {
   assert.equal(paper.progress, original.progress);
   assert.equal(paper.status, manuscriptTranslations[paper.id].status || original.status);
   assert.equal(paper.description, manuscriptTranslations[paper.id].description);
-  assert.equal(paper.nextStep, manuscriptTranslations[paper.id].nextStep);
-  assert.ok(paper.description.trim() && paper.nextStep.trim());
+  assert.equal(paper.habilitation, original.habilitation);
+  assert.ok(paper.description.trim());
 }
+assert.equal(en.translate('Droga ku habilitacji'), 'Path to habilitation');
+assert.deepEqual(progress.filter(paper => paper.habilitation).map(paper => paper.id).sort(), ['MSC-ADHD-P07', 'MSC-AFFECT-P03', 'MSC-IRT-P03', 'MSC-IRT-P04', 'MSC-IRT-P06', 'MSC-IRT-P08', 'MSC-SYNC-P02']);
+assert.ok(progress.every((paper, index) => !index || progress[index - 1].progress >= paper.progress), 'Catalogue descending by progress');
+assert.ok(progress.every(paper => !/Temat opisany w rejestrze projektu/.test(paper.description)));
+assert.equal(progress.find(paper => paper.id === 'MSC-ATTACH-P01').status, 'Zgłoszony do czasopisma');
+assert.ok(progress.every(paper => !paper.projectUrl || !/arc-music|msc-hri-safety/.test(paper.projectUrl)));
+for (const id of ['MSC-CP-P01','MSC-CP-P02','MSC-CP-P03','MSC-CP-P04']) assert.ok(progress.some(paper => paper.id === id));
 const missing = { ...manuscriptTranslations };
 delete missing[progress[0].id];
 assert.throws(() => en.translateManuscripts(progress, missing), /mismatch|Missing/);
