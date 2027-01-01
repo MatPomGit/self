@@ -11,13 +11,17 @@
     "title": "Attachment regulation dynamics and vulnerability to dysregulation: A simulation of relational stability",
     "description": "Completed simulation analyses of how asymmetric coupling in a relational model affects vulnerability to transient dysregulation.",
     "status": "Manuscript following simulation analyses",
-    "journal": "Journal of Mathematical Psychology"
+    "journal": "Journal of Mathematical Psychology",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CP-P04": {
     "title": "A computational model of AI-mediated emotion regulation: Relief, learning, and substitution of autonomous strategies",
     "description": "Completed simulation analyses distinguish immediate relief, learning transfer and substitution of independent regulation strategies under AI support.",
     "status": "Manuscript following simulation analyses",
-    "journal": "Journal of Mathematical Psychology"
+    "journal": "Journal of Mathematical Psychology",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P01": {
     "title": "Reproducible Simulation Benchmark for Autonomous Robotic Visual Inspection",
@@ -35,70 +39,81 @@
     "title": "AI-Assisted Music Creation and Emotion Regulation: The AIM-ER Theoretical Framework",
     "description": "Model of the psychological functions of generative AI music creation, focusing on emotion regulation.",
     "status": "Theoretical manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "Psychology of Music (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HUM-P01": {
     "title": "The Leftover Screw Paradox: When Does an Operation-Specific Check Pay for Itself?",
     "description": "A completed simulation examines when additional assembly-operation inspection justifies its cost by reducing error risk under ambiguous part counts.",
     "status": "Simulation analyses completed",
-    "journal": "To be determined"
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (candidate)",
+    "ministerialPoints": 40,
+    "pointsStatus": "historical_2024"
   },
   "MSC-EDU-P01": {
     "title": "When a measure replaces the goal: a metrological model for evaluating higher education",
     "description": "A metrological framework assessing educational indicators against graduate competences, validity and uncertainty. A methodological manuscript is prepared; student-level validation has not been performed.",
     "status": "Methodological manuscript; submission decision pending",
     "journal": "EDUKACJA (IBE PIB)",
-    "ministerialPoints": null
+    "ministerialPoints": 40,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P10": {
     "title": "Inference on recovery time under censoring and incomplete observation",
     "description": "Synthetic analyses compare estimation of time to recovery under competing events, censoring and incomplete observation.",
     "status": "Deferred concept; synthetic analyses completed",
-    "journal": "To be determined"
+    "journal": "Psychological Methods (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-EEG-P01": {
     "title": "Source-relative semantic verification of EEG workflows: a reproducible benchmark of Neurolyze",
     "description": "A reproducible benchmark of EEG processing agreement with source data and metadata integrity checks.",
     "status": "Technical benchmark",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Journal of Neuroscience Methods (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-IRT-P06": {
     "title": "When Predictive Transfer Obscures Score Distortion: An IRT Simulation of 2D-to-XR Assessment",
     "description": "Synthetic analyses illustrate the distinction between predictive calibration after 2D-to-XR transfer and agreement of latent-trait estimates.",
     "status": "Synthetic analyses completed",
     "journal": "Applied Psychological Measurement (conditional)",
-    "ministerialPoints": null
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P02": {
     "title": "From Personal Experience to AI-Generated Music: A Qualitative Study Protocol for Emotional Expression and Meaning-Making",
     "description": "Qualitative study of experiences and personal interpretations of AI-assisted music creation.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "PLOS ONE (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P25": {
     "title": "Behavioural cost of withholding XR adaptation versus static and reactive adaptation",
     "description": "A formal analysis of the cost of pausing adaptation and a proposed comparison of XR task performance with static and reactive strategies.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P01": {
     "title": "Privacy-Aware Fault-Tolerant Edge AI Architecture for Assisted Living",
     "description": "Investigation of the resilience of local smart-home processing to network faults under comparable functional and privacy constraints.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P07": {
     "title": "Individualized selection of regulation strategies and contextual effectiveness",
     "description": "Synthetic analysis of heterogeneity in regulation strategy effectiveness; 700 primary replications. Individual intervals require further calibration.",
     "status": "Deferred concept; synthetic analyses",
-    "journal": "To be determined"
+    "journal": "Journal of Attention Disorders (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-S02": {
     "title": "A Reproducible Challenge–Regulation–Recovery Event Schema for Adaptive Serious Games",
@@ -140,31 +155,33 @@
     "title": "Motivations and Psychological Functions of AI-Assisted Music Creation: An Episode-Anchored Survey Protocol",
     "description": "Study of psychological functions of individual AI-assisted music creation episodes.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "Psychology of Aesthetics, Creativity, and the Arts (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P07": {
     "title": "Emotional Dynamics of AI-Assisted Music Creation in Everyday Life: A Prospective Ecological Momentary Assessment Protocol",
     "description": "Study of affective dynamics associated with AI-assisted music creation.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "Emotion (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P09": {
     "title": "Selective data loss and agreement in recovery-time measurement: A synthetic analysis",
     "description": "Analysis of recovery-time measurement agreement under incomplete observation and changing measurement conditions.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P16": {
     "title": "The paradox of emotional adaptation: protection from discomfort versus frustration tolerance",
     "description": "A proposed comparison of short-term frustration relief through difficulty adaptation and independent task resumption after adaptation is removed.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Cognition and Emotion (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CP-P02": {
     "title": "Computational modelling of anxiety and decision-making under uncertainty: Distinguishing caution from valuation",
@@ -182,8 +199,10 @@
   "MSC-PAIN-P05": {
     "title": "Threat, Morality, and Religious Cognition: Neurobiological Convergence Without Reverse Inference",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Critical neuroscience synthesis distinguishing anticipatory fear, moral evaluation, punishment decisions and religious meaning, with a reverse-inference audit."
+    "journal": "Neuroscience & Biobehavioral Reviews (candidate)",
+    "description": "Critical neuroscience synthesis distinguishing anticipatory fear, moral evaluation, punishment decisions and religious meaning, with a reverse-inference audit.",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P02": {
     "title": "Robust Instance-Level Object Localization in Multi-Object Environments for Humanoid Robots",
@@ -201,24 +220,25 @@
     "title": "Safety-Constrained Local Intent Grounding for Ambiguous Smart-Home Commands",
     "description": "Evaluation of safe interpretation of ambiguous smart-home commands in simulation, accounting for successful task completion.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P04": {
     "title": "Alexithymia and Emotional Expression in AI-Assisted Music Creation: Expressive Scaffolding and Emotional Clarity",
     "description": "Study of emotional expression and alexithymia in relation to AI-assisted music creation.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "Personality and Individual Differences (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P06": {
     "title": "Session-Specific Avoidance, Brooding and Subsequent Activity Interference in AI-Assisted Music Creation",
     "description": "Study of avoidance and interference with daily functioning in AI-assisted music creation.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "Computers in Human Behavior (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P02": {
     "title": "Effect of context-aware smart home interface adaptation on users' subjective mental demand",
@@ -232,8 +252,9 @@
     "title": "User autonomy, trust and caregiver burden in AAL alarm escalation",
     "description": "A proposed study of how alarm explanations and confirmation affect escalation accuracy, autonomy and user trust.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P05": {
     "title": "Event-Locked Wearable EEG During ARC-ADHD Regulation Training: A Muse S Athena Study of Challenge and Recovery Dynamics",
@@ -247,8 +268,9 @@
     "title": "Longitudinal transfer of learned regulation beyond the game",
     "description": "A proposed study of whether learned regulation strategies transfer to novel tasks after training.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Journal of Attention Disorders (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P02": {
     "title": "When the True Controller Is Not Recoverable: Observational Equivalence in Models of Relational Regulation",
@@ -270,39 +292,49 @@
     "title": "Identifiability of ordinal models of closeness and autonomy",
     "description": "An analysis of when joint response distributions distinguish competing models of closeness and autonomy.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Psychological Methods (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P03": {
     "title": "Linguistic diffusion of norms in social networks with AI",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Modelling linguistic diffusion of norms in social networks involving AI."
+    "journal": "Computers in Human Behavior (candidate)",
+    "description": "Modelling linguistic diffusion of norms in social networks involving AI.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P04": {
     "title": "LLM advice framing and missing context in detecting unwarranted assumptions",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Study of how LLM advice framing and missing context affect detection of unwarranted assumptions."
+    "journal": "Computers in Human Behavior (candidate)",
+    "description": "Study of how LLM advice framing and missing context affect detection of unwarranted assumptions.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P09": {
     "title": "AI advice, responsibility and peer relationships",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Study of AI advice sources, attribution of responsibility and consequences for peer relationships."
+    "journal": "Computers in Human Behavior (candidate)",
+    "description": "Study of AI advice sources, attribution of responsibility and consequences for peer relationships.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P10": {
     "title": "Educational stage and delayed transfer of independent judgment in students using AI",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Study of delayed transfer of independent judgment without AI across educational stages."
+    "journal": "British Journal of Educational Technology (candidate)",
+    "description": "Study of delayed transfer of independent judgment without AI across educational stages.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-EYE-P04": {
     "title": "When should an adaptive interface provide hints? Cautious gaze-quality-based adaptation in 2D",
     "description": "A proposed comparison of gaze-quality-aware adaptive prompts with approaches that do not select observations.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P03": {
     "title": "Punitive Morality, Compassion, and Religious Agency: Why Deserved Suffering Does Not Imply Human Punishment",
@@ -316,21 +348,25 @@
     "title": "Experimental differentiation of motives for incurring personal costs",
     "description": "Prospective experiment distinguishing motives for incurring personal costs. A preregistration draft and power simulation with 9,000 replications are available; no participant data.",
     "status": "In progress",
-    "journal": "To be determined"
+    "journal": "Journal of Economic Psychology (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P08": {
     "title": "Divergence between factual and moral-norm updating",
     "description": "A proposed study of whether factual corrections and related moral judgments change to different degrees.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "European Journal of Social Psychology (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-TRUST-P01": {
     "title": "Calibration of reliance on AI guidance across 2D displays, XR and simulated humanoids",
     "description": "A proposed comparison of selective reliance on correct and incorrect AI advice across 2D, XR and simulated humanoid interfaces.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P01": {
     "title": "Scene-Aware Predictive Risk Fields for Physical Human–Humanoid Interaction",
@@ -344,52 +380,57 @@
     "title": "Vision-language-model-based spatial grounding of objects in AR instructions",
     "description": "A comparison of vision-language models with and without 3D geometry in AR object-reference tasks.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P17": {
     "title": "Uncertainty calibration in user-state recognition and selective abstention in XR adaptation",
     "description": "A comparison of uncertainty-based XR adaptor abstention and random selection at matched decision coverage.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P06": {
     "description": "Comparison of difficulty adaptation controlled by model uncertainty. The planned outputs are a personalisation strategy and experimental validation.",
     "title": "Uncertainty-Gated Affective Adaptation for Single-User Digital Games",
     "status": "Planned article",
-    "journal": "Entertainment Computing"
+    "journal": "Entertainment Computing",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P05": {
     "title": "Development and Validation of the AI-Music Regulation Functions Scale: A Prospective Psychometric Protocol",
     "description": "Development and validation of AI-MRFS, a measure of psychological functions of AI-assisted music creation.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "Assessment (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P08": {
     "title": "Creative Agency and Psychological Ownership in Human–AI Music Co-Creation: Separating Decision Authority from Execution",
     "description": "Study of agency and psychological ownership in AI-assisted music co-creation.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MUS-P09": {
     "title": "Musical versus Visual Externalization: A Prospective Randomized Study of Perceived Event-Specific Self-Understanding",
     "description": "Study of the role of AI-assisted music creation in understanding personal autobiographical experiences.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed"
+    "journal": "The Arts in Psychotherapy (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P08": {
     "title": "Prospective memory after task interruption: contextual versus time-based reminders",
     "description": "Comparison of context-based and time-based reminders for fulfilling delayed intentions after task interruption.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P01": {
     "title": "ARC-ADHD: A Closed-Loop Serious Game Framework for Training Executive Control and Emotion-Regulation Recovery in Children With ADHD",
@@ -442,41 +483,50 @@
   "MSC-CR-P06": {
     "title": "Brief AI education and cognitive independence",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Intervention study of brief AI education and independent judgment."
+    "journal": "British Journal of Educational Technology (candidate)",
+    "description": "Intervention study of brief AI education and independent judgment.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P07": {
     "title": "Confident tone of the first LLM response and uncritical acceptance of recommendations",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "A 2 × 2 experiment separating confidence tone and LLM advice accuracy when assessing reliance on AI."
+    "journal": "Computers in Human Behavior (candidate)",
+    "description": "A 2 × 2 experiment separating confidence tone and LLM advice accuracy when assessing reliance on AI.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P08": {
     "title": "Students' natural prompts, disclosure of assumptions and quality of independent reasoning",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Study of pupils' natural prompts, disclosure of assumptions and quality of independent reasoning."
+    "journal": "British Journal of Educational Technology (candidate)",
+    "description": "Study of pupils' natural prompts, disclosure of assumptions and quality of independent reasoning.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P11": {
     "title": "A computational benchmark of LLM argument quality and rhetoric",
     "description": "A benchmark distinguishing substantive argument quality from rhetorical style in language-model outputs.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Information Processing & Management (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-EEG-P02": {
     "title": "Candidate technical validation paper on EEG devices in EEG Neurolyze",
     "description": "A proposed technical assessment of EEG acquisition completeness and consistency across devices and data pathways.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Instrumentation and Measurement (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-FAT-P01": {
     "title": "Cognitive fatigue dynamics, sustained attention performance and executive control in young adults",
     "description": "A proposed study of sustained attention and inhibitory control as task-related cognitive fatigue develops.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Psychological Research – Psychologische Forschung (candidate)",
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P02": {
     "title": "Fear of Happiness, Anticipatory Anxiety, and Deserved Suffering: Competing Models of Avoidable Self-Cost",
@@ -498,8 +548,9 @@
     "title": "A two-dimensional map of the uncanny valley: appearance realism and behavioural naturalness",
     "description": "A two-dimensional uncanny-valley research concept separating appearance realism from movement naturalness.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P03": {
     "title": "Payload-Aware Dynamic Risk Fields for Safe Humanoid Manipulation in Shared Human Workspaces",
@@ -541,85 +592,97 @@
     "title": "Adaptive HUD information density and task errors in AR",
     "description": "A planned comparison of adaptive and fixed HUD information density in terms of task accuracy in AR.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P13": {
     "title": "Generative interactive XR art and task-specific sense of agency",
     "description": "A model-based analysis of agency in generative XR art and a proposed comparison of responsive visuals with participant-independent playback.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P14": {
     "title": "An empathic AI avatar adapting communication to user arousal",
     "description": "A model of avatar communication adapted to user arousal and a proposed comparison with a fixed guidance style in XR.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P22": {
     "title": "Neuroadaptive social XR with separate personalisation for collaborators",
     "description": "A model and proposed study of individually adapted Social XR interfaces versus a shared group strategy for collaboration.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P27": {
     "title": "Robustness of adaptive HUDs to cognitive workload estimation errors",
     "description": "An exploratory synthetic analysis of adaptive educational XR interface stability under delayed, missing and erroneous cognitive-load signals.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P10": {
     "title": "Identifiability-Aware Minimal Sensor Sets for Reliable ADL Monitoring",
     "description": "Analysis of the identifiability of daily activities with limited sensor sets and missing observations.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P11": {
     "title": "Selective Resident Attribution Under Unidentifiable Multi-Occupant ADL Signals",
     "description": "A proposed evaluation of when an activity-recognition system should abstain from attributing an event to a specific resident.",
     "status": "In progress",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P03": {
     "description": "Comparison of drift-triggered and periodic recalibration of a personalised cognitive workload model under the same labelling budget.",
     "title": "Longitudinal Drift-Aware Personal Workload Estimation With Label-Efficient Recalibration",
     "status": "Planned article",
     "journal": "Pattern Recognition (candidate)",
-    "ministerialPoints": null
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AGENT-P01": {
     "title": "Causal Event Provenance and TOCTOU Failures in Asynchronous Assistive Agents",
     "description": "Investigation of the reliability of assistive-agent decisions based on potentially outdated information in asynchronous systems.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Software Engineering (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-POLICY-P01": {
     "title": "Cost-Calibrated Selective Abstention Across XR, Smart Homes and Simulated HRI",
     "description": "Evaluation of calibrated abstention rules across XR, smart-home and simulated human–robot interaction domains.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Information Fusion (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ANX-P01": {
     "title": "Anxiety symptom severity, cognitive flexibility and decision-making strategies under uncertainty",
     "description": "A proposed study of associations between anxiety severity, rule-switching costs and choices under uncertainty.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Cognition and Emotion (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P24": {
     "title": "Long-term use of an agent as an emotion regulator and individual self-regulation strategies",
     "description": "A longitudinal study proposal examining AI use and the subsequent repertoire of independent emotion-regulation strategies.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Computers in Human Behavior (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ATTACH-P03": {
     "title": "Active relational regulation: Comparative evaluation of existing psychometric measures",
@@ -632,21 +695,26 @@
   "MSC-CR-P02": {
     "title": "Longitudinal transfer of independent judgment in adults after AI use",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Longitudinal study of independent judgment transfer after AI use in adults."
+    "journal": "Computers in Human Behavior (candidate)",
+    "description": "Longitudinal study of independent judgment transfer after AI use in adults.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P05": {
     "title": "Common support and selective reliance on AI advice",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "A methodological benchmark investigates how baseline accuracy, common support and missing data affect estimates of selective reliance on AI advice."
+    "journal": "Computers in Human Behavior (candidate)",
+    "description": "A methodological benchmark investigates how baseline accuracy, common support and missing data affect estimates of selective reliance on AI advice.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-CR-P12": {
     "title": "Cross-domain transfer of cognitive resilience",
     "description": "A proposed assessment of whether training in verifying AI advice transfers to unfamiliar domains.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Computers in Human Behavior (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-EYE-P01": {
     "title": "Validity of point-of-gaze estimation using Android cameras: calibration and repeatability",
@@ -659,22 +727,26 @@
   "MSC-PAIN-P04": {
     "title": "Factual Correction, Moral Reactance, and Behavioral Consequences: A Secondary-Evidence Meta-Analytic Programme",
     "status": "Planned article",
-    "journal": "To be determined",
-    "description": "Synthesis of research on factual updating, moral norms and behavioural change after information correction. Meta-analysis depends on effect comparability."
+    "journal": "Human Communication Research (candidate)",
+    "description": "Synthesis of research on factual updating, moral norms and behavioural change after information correction. Meta-analysis depends on effect comparability.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-PAIN-P10": {
     "title": "An open audit of reverse inference errors in neurocognition",
     "description": "An audit design comparing agreement in classifying reverse-inference errors using general instructions or a detailed rubric.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ZAH-P03": {
     "title": "Social prediction errors and asymmetry of appearance–behaviour mismatch",
     "description": "A proposed study of social expectations and appearance–behaviour mismatch in perceived uncanniness.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P02": {
     "title": "Multimodal Estimation of Human Awareness, Intention, and Addressee for Safety-Critical Human-Humanoid Interaction",
@@ -695,32 +767,38 @@
   "MSC-HRI-P05": {
     "title": "ARC-HRI Benchmark: A Multimodal Predictive Safety Dataset and Evaluation Protocol for Human-Humanoid Interaction",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "description": "Conditional benchmark of multimodal safety-related perception, prediction and decision-making in human–humanoid interaction under distribution shift."
+    "journal": "Robotics and Autonomous Systems (candidate)",
+    "description": "Conditional benchmark of multimodal safety-related perception, prediction and decision-making in human–humanoid interaction under distribution shift.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P06": {
     "title": "Real-to-Sim Digital Twin Validation for Reproducible Humanoid Safety Evaluation",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "description": "Conditional evaluation of preservation of safety observables and comparative conclusions in matched physical and simulated Unitree G1 trials."
+    "journal": "Robotics and Autonomous Systems (candidate)",
+    "description": "Conditional evaluation of preservation of safety observables and comparative conclusions in matched physical and simulated Unitree G1 trials.",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P01": {
     "title": "Multimodal imaging quality",
     "description": "Research on measurement limitations across imaging modalities.",
     "status": "Working manuscript",
-    "journal": "To be determined",
+    "journal": "Sensors (candidate)",
     "legacyRecord": {
       "description": "Study of the effects of resolution and optical geometry on object detection. The planned outputs are observability limits and a set of experiments.",
       "nextStep": "Confirm data sources with reference annotations and run the first resolution experiment."
     },
-    "ministerialPoints": null
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ADHD-P04": {
     "title": "From Screen to Space: Testing Embodied and Augmented-Reality Context Transfer in ARC-ADHD",
     "description": "A proposed study of self-regulation skill transfer from screen-based interactions to embodied interaction and AR, accounting for cognitive control.",
     "status": "In progress",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Journal of Attention Disorders (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AGN-P01": {
     "title": "Compensating for visual agnosia through AR object recognition and labelling",
@@ -733,43 +811,49 @@
     "title": "Frustration and distraction in AR-guided manual procedures",
     "description": "An evaluation of whether individual calibration improves frustration estimation across successive AR manual-task sessions.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P03": {
     "title": "AR rendering latency and oculomotor discomfort",
     "description": "A planned comparison of changes in subjective visual discomfort under controlled AR rendering latency.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Applied Ergonomics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P05": {
     "title": "Visual evidence-based verification of manual task sequences in AR",
     "description": "An evaluation of sequence memory and visual evidence for detecting skipped steps in AR procedures.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P18": {
     "title": "Explainable XR neuroadaptation, trust and immersion",
     "description": "A proposed study of how adaptation explanations affect trust, immersion and discrimination between correct and incorrect XR recommendations.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P21": {
     "title": "An XR agent learning user preferences over time",
     "description": "Modelling of stable and changing user preferences and a proposed evaluation of XR agent assistance across sessions.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P05": {
     "title": "Continual Routine Learning Under Drift and Missing Smart-Home Events",
     "description": "A proposed study of adaptation of daily-activity models after routine changes under limited label availability.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P01": {
     "description": "Assessment of affect recognition from a limited number of EEG channels across datasets. The planned outputs are representations and a robustness benchmark.",
@@ -803,29 +887,33 @@
     "title": "Counterfactual Evaluation of XR Intervention Policies With Incomplete Interaction Logs",
     "description": "A study of methods for evaluating alternative XR intervention policies using simulated decision logs with varying completeness.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Information Fusion (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-POLICY-P02": {
     "title": "Intervention-Induced Missingness Bias in Closed-Loop Multimodal Systems",
     "description": "Investigation of how decision-dependent missing observations affect reliable evaluation of adaptive policies.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Information Fusion (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-SYNC-P02": {
     "title": "Uncertain Android Camera Latency in Mobile Gaze-to-Game Alignment",
     "description": "Assessment of uncertainty in aligning gaze with mobile-game events when camera acquisition latency varies.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-SYNC-P03": {
     "title": "Telemetry Age and Stale-Information Risk in Simulated Humanoid Safety Decisions",
     "description": "A proposed analysis of the relationship between telemetry freshness and incorrect safety decisions in simulated human–humanoid interaction.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-APH-P02": {
     "title": "Adaptive object-naming training for people with anomic aphasia",
@@ -838,104 +926,117 @@
     "title": "Interoceptive awareness and alexithymia as correlates of emotion regulation difficulties in adults",
     "description": "A proposed study of interoceptive awareness, emotion identification and self-reported emotion-regulation difficulties.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Cognition and Emotion (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-NDD-P05": {
     "title": "Mouse Movement Dynamics as Candidate Digital Behavioral Biomarkers of Neurodevelopmental Disorders",
     "description": "Study design assessing incremental validity of cursor trajectory features beyond conventional neuropsychological measures in distinguishing ADHD, ASD and DCD.",
     "status": "Planned article",
-    "journal": "To be determined"
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ZAH-P04": {
     "title": "Perception of real neurodivergent behaviour transferred to synthetic avatars",
     "description": "A proposed study of avatar appearance and natural social-expression patterns in first impressions.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AD-P02": {
     "title": "An assistive robot for people with dementia in activities of daily living",
     "description": "Simulation comparison of three assistance policies for household activities. The draft defines inappropriate intervention risk, missed assistance and a paired contrast. The reference cluster simulation does not model the full policies.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Assistive Technology (candidate)",
+    "ministerialPoints": 40,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HUM-P03": {
     "title": "To Read or Not to Read: Optimization of Instruction Consultation in Assembly Processes",
     "description": "A simulation study of when consulting assembly instructions reduces total assembly and rework time.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (candidate)",
+    "ministerialPoints": 40,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HUM-P04": {
     "title": "The Engineering of Disorder: Can a Messy Assembly Workstation Be More Efficient?",
     "description": "Analysis of when selective organisation of an assembly workstation may reduce combined retrieval and reorganisation time.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (candidate)",
+    "ministerialPoints": 40,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HUM-P05": {
     "title": "The Lazy Robot Paradox: Strategic Inactivity in Automated Assembly Systems",
     "description": "A proposed simulation of trade-offs among intentional robot waiting, changeover costs and assembly job delays.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (candidate)",
+    "ministerialPoints": 40,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P02": {
     "title": "Temporal and geometric consistency of image data",
     "description": "Metrological questions concerning comparison of data from different sensors.",
     "status": "Working manuscript",
-    "journal": "To be determined",
+    "journal": "IEEE Transactions on Instrumentation and Measurement (candidate)",
     "legacyRecord": {
       "description": "Comparison of RGB and thermal image fusion with synchronisation and scene changes. The planned output is an evaluated modality integration method.",
       "nextStep": "Finalise the RGB–LWIR pairing protocol and prepare a reliably synchronised dataset."
     },
-    "ministerialPoints": null
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P03": {
     "title": "Computational efficiency in image processing",
     "description": "A concept for evaluating computational resources in image data processing.",
     "status": "Working manuscript",
-    "journal": "To be determined",
+    "journal": "IEEE Transactions on Instrumentation and Measurement (candidate)",
     "legacyRecord": {
       "description": "Measurements of latency, memory and energy consumption on an edge device. The planned outputs are a performance profile and trade-off analysis.",
       "nextStep": "Select a physical computing platform and start latency and memory measurements."
     },
-    "ministerialPoints": null
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P04": {
     "title": "Multimodal data quality",
     "description": "Analysis of limitations arising from incomplete image data.",
     "status": "Working manuscript",
-    "journal": "To be determined",
+    "journal": "Image and Vision Computing (candidate)",
     "legacyRecord": {
       "description": "Tests of sensor degradation and failure with controlled detection error risk. The planned outputs are failure detection and selective prediction mechanisms.",
       "nextStep": "Define realistic RGB/LWIR failure scenarios and a false alarm budget."
     },
-    "ministerialPoints": null
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P05": {
     "title": "Comparability across imaging sources",
     "description": "A study of differences in data quality and representativeness across sources.",
     "status": "Working manuscript",
-    "journal": "To be determined",
+    "journal": "Image and Vision Computing (candidate)",
     "legacyRecord": {
       "description": "Assessment of model transfer between RGB and thermal cameras. The planned output is a cross-device validation protocol.",
       "nextStep": "Obtain data from an independent physical sensor for cross-device validation."
     },
-    "ministerialPoints": null
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P06": {
     "title": "Consistency of observations in image sequences",
     "description": "A methodological concept concerning the integrity of image data sequences.",
     "status": "Working manuscript",
-    "journal": "To be determined",
+    "journal": "Image and Vision Computing (candidate)",
     "legacyRecord": {
       "description": "Study of tracking stability during occlusions and temporary modality loss. The planned output is a method for associating identities between frames.",
       "nextStep": "Obtain RGB–LWIR sequences with object identity labels over time."
     },
-    "ministerialPoints": null
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P04": {
     "title": "Uncertainty-Aware Active Visual Coverage of Partially Unknown Objects",
@@ -977,92 +1078,105 @@
     "title": "Detecting False Mission Completion from Robot Inspection Evidence: An Operator-Centered Study",
     "description": "A proposed study of whether explicitly reporting missing robot-inspection evidence reduces operators’ false acceptance of incomplete inspections.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ZAH-P05": {
     "title": "Human-Like Social Motion in Mechanically Embodied Robots: Benefit or Uncanny Mismatch?",
     "description": "Comparison of how naturalness of a mechanically embodied robot’s motion affects perceived uncanniness in recorded and matched rendered stimuli.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Social Robotics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P06": {
     "title": "Joint attention and human–agent communication in AR",
     "description": "A planned comparison of an embodied avatar and spatial cursor in establishing shared references during human-agent communication.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P07": {
     "title": "Anticipatory prediction of task errors in AR from telemetry history",
     "description": "A comparison of interaction-history models and reactive rules in terms of error-prediction lead time in AR tasks.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P08": {
     "title": "Adaptive XR challenge levels and transfer of successful task performance",
     "description": "A planned study of whether adaptive difficulty in XR supports accurate performance in a new task after training.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Computers & Education (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P10": {
     "title": "Adaptive learning in VR and delayed memory retention",
     "description": "A planned comparison of adaptive VR learning and fixed-difficulty learning in terms of delayed retention.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Computers & Education (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P11": {
     "title": "Metacognition in XR: feedback on estimated workload",
     "description": "A study of whether feedback on estimated cognitive load in XR affects the correspondence between user confidence and response accuracy.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P23": {
     "title": "Adaptive XR challenge levels and the dynamics of subjective flow experience",
     "description": "A planned evaluation of the relationship between adaptive XR task difficulty and subjective flow experience.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P03": {
     "title": "Lightweight Temporal Anomaly Detection for Smart-Home Activities of Daily Living",
     "description": "Comparison of lightweight temporal models for detecting unusual activities of daily living in unseen households.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P09": {
     "title": "A Privacy-Utility Frontier for Temporal Coarsening of Smart-Home Events",
     "description": "Assessment of the trade-off between household routine privacy and anomaly-detection utility when event timestamps are coarsened.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Information Forensics and Security (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P19": {
     "title": "Cross-Cultural Transfer of Affective Models Between Polish and Sri Lankan Contexts",
     "description": "A proposed evaluation of affective valence prediction models transferred between independent Polish and Sri Lankan contexts.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Pattern Recognition (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-SYNC-P01": {
     "title": "Smartphone-EEG Clock Drift and Time-Dependent Self-Regulation Metrics",
     "description": "A simulation study of how smartphone and EEG clock discrepancies bias estimated recovery duration and whether calibration can correct the error.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Internet of Things Journal (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ZAH-P06": {
     "title": "Predicting Social Uncanniness from Appearance, Motion and Contextual Expectation",
     "description": "Investigation of whether appearance, motion and contextual information improve prediction of perceived uncanniness of avatars.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Affective Computing (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AD-P01": {
     "title": "Digital support for episodic and prospective memory in people with Alzheimer's disease",
@@ -1075,8 +1189,9 @@
     "title": "Synergy of EEG, facial behaviour and task behaviour in measuring recovery to regulation",
     "description": "Assessment of whether EEG and facial behaviour add information about task resumption beyond behavioural telemetry.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Journal of Neuroscience Methods (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P05": {
     "title": "Hand kinematics as an indicator of cognitive demands beyond movement intensity",
@@ -1094,8 +1209,9 @@
     "title": "Informative missingness and irregular measurement intervals in attachment assessment",
     "description": "A simulation assessment of irregular intervals and selective missing observations in inference about attachment.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Psychological Methods (candidate)",
+    "ministerialPoints": 200,
+    "pointsStatus": "historical_2024"
   },
   "MSC-DERA-P01": {
     "description": "Planned psychometric validation of an affective human–robot interaction questionnaire, covering factor structure, reliability and validity.",
@@ -1113,8 +1229,9 @@
     "title": "Agreement in gaze-region classification in a 2D mobile game across conditions",
     "description": "An analysis of how device and lighting changes affect gaze-region classification in a mobile game.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-NDD-P01": {
     "title": "Context-aware multimodal fusion architecture for neurodevelopmental disorders",
@@ -1136,15 +1253,17 @@
     "title": "Decision policies contingent on perpetrator responsibility",
     "description": "A proposed study of how perceived intention and the possibility of repairing harm affect choices between restitution and sanctions.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "European Journal of Social Psychology (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-SAPIENS-P01": {
     "title": "Psychological responses to embodied humanoid autonomy",
     "description": "A research concept examining psychological responses to perceived autonomy in an embodied humanoid robot.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Social Robotics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AFFECT-P07": {
     "title": "Intent-Aware Hand and Gaze Interaction With an Independent Deterministic Robot Safety Governor",
@@ -1162,8 +1281,9 @@
     "title": "The Missing Sock Problem: Optimization of Pair Matching under Incomplete Information",
     "description": "A simulation analysis of pair-matching costs under incomplete information, allowing items to remain unmatched.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (candidate)",
+    "ministerialPoints": 40,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RVI-P05": {
     "title": "Influence of Humanoid Locomotion and Camera Pose on Visual Acquisition Repeatability",
@@ -1193,26 +1313,29 @@
     "title": "Spatial data representation in autonomous systems",
     "description": "A research concept in spatial data modelling.",
     "status": "Working manuscript",
-    "journal": "To be determined",
+    "journal": "Journal of Field Robotics (candidate)",
     "legacyRecord": {
       "description": "Comparison of autonomous navigation with SLAM methods on UAV datasets, including ablations and validation under near-field conditions. The planned outputs are a navigation model and a reproducible benchmark.",
       "nextStep": "Freeze the benchmark protocol and complete comparisons with baseline navigation methods."
     },
-    "ministerialPoints": null
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AAL-P07": {
     "title": "Spatial AR assistance versus a 2D interface for safe household activities",
     "description": "A proposed comparison of spatial AR guidance and 2D screen instructions for accuracy in neutral household activities.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P12": {
     "title": "Uncertain XR feedback and agreement in affect self-reports",
     "description": "A proposed study of how explicitly uncertain feedback affects the consistency of affect self-reports in XR.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-STROKE-P01": {
     "title": "Cognitive and motor neurorehabilitation after stroke using VR",
@@ -1239,43 +1362,49 @@
     "title": "Gaze quality selection across smartphones and conditions",
     "description": "A proposed evaluation of whether image-quality and gaze-geometry features select reliable observations on unseen phones.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-MGR-P01": {
     "title": "Post-traumatic symptom severity and self-reported use of generative AI for emotional support: a cross-sectional study",
     "description": "A cross-sectional study concept examining associations between post-traumatic symptoms and self-reported AI use for emotional support.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Psychological Trauma: Theory, Research, Practice, and Policy (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-NDD-P03": {
     "title": "Inter-rater discrepancies as context-dependent information",
     "description": "A proposed study of whether observer disagreements reflect behavioural context rather than measurement error alone.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-NDD-P04": {
     "title": "Triangulation of parent and teacher ratings",
     "description": "A proposed comparison of combined parent and teacher assessments against a single-source measurement approach.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-SAPIENS-P02": {
     "title": "Validation of a measure of perceived humanoid agency",
     "description": "A proposed measurement validation distinguishing perceived agency and capacity for experience in a humanoid robot.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-SAPIENS-P03": {
     "title": "Perception of humanoid behaviour in video recordings",
     "description": "A proposed study of whether preparatory movement cues in video help observers anticipate a humanoid’s action.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Social Robotics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-STROKE-P02": {
     "title": "Digital support for post-stroke unilateral spatial neglect training using eye tracking",
@@ -1288,22 +1417,25 @@
     "title": "Uncertainty intervals for smartphone–EEG synchronisation under clock drift and packet loss",
     "description": "A simulation concept assessing smartphone–EEG clock-synchronisation uncertainty under drift and missing packets.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Instrumentation and Measurement (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P09": {
     "title": "Adversarial Falsification of Predictive Safety Fields in Multi-Human Humanoid Interaction",
     "description": "A proposed comparison of methods for identifying scenarios that expose limitations of predictive safety assessment in simulated human–humanoid interaction.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Reliability Engineering & System Safety (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-HRI-P10": {
     "title": "Telemetry Staleness and False Confidence in Predictive Humanoid Interaction Risk",
     "description": "A proposed analysis of how telemetry delay affects reliability and reported confidence in assessing human–humanoid interaction risk.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Reliability Engineering & System Safety (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P07": {
     "description": "A concept for assessing energy resources in imaging systems.",
@@ -1312,9 +1444,10 @@
       "description": "Optional study of sensor and resolution selection under an energy budget. The intended output would be an energy-saving policy; work is on hold.",
       "nextStep": "HOLD: decide whether to activate after completing the P03 performance measurements."
     },
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "title": "Energy resources in imaging systems"
+    "journal": "Robotics and Autonomous Systems (candidate)",
+    "ministerialPoints": 140,
+    "title": "Energy resources in imaging systems",
+    "pointsStatus": "historical_2024"
   },
   "MSC-RGBT-P08": {
     "description": "A methodological study of uncertainty in comparing different imaging data sources.",
@@ -1323,64 +1456,73 @@
       "description": "Optional analysis of spatiotemporal calibration uncertainty and its effect on detection risk. The intended output would be uncertainty bounds; work is on hold.",
       "nextStep": "HOLD: decide whether to activate after the P02 calibration and registration results."
     },
-    "journal": "To be determined",
-    "ministerialPoints": null,
-    "title": "Uncertainty in multimodal measurement"
+    "journal": "IEEE Transactions on Instrumentation and Measurement (candidate)",
+    "ministerialPoints": 100,
+    "title": "Uncertainty in multimodal measurement",
+    "pointsStatus": "historical_2024"
   },
   "MSC-S4D-P02": {
     "title": "Measurement uncertainty in autonomous systems",
     "description": "A conceptual study concerning the evaluation of measurement uncertainty.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Instrumentation and Measurement (candidate)",
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024"
   },
   "MSC-S4D-P03": {
     "title": "Persistence of spatial data representations",
     "description": "A methodological project concerning consistency of data representations under changing conditions.",
     "status": "Working manuscript",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Robotics and Autonomous Systems (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P09": {
     "title": "Detecting mind wandering and attention recovery from EEG and oculography",
     "description": "An evaluation of combined EEG and eye-tracking signals for detecting mind-wandering episodes during XR tasks.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P15": {
     "title": "Adaptive exposure to stressors in XR",
     "description": "A planned study of tolerance during neutral XR tasks under bounded adaptive and fixed stressor-intensity conditions.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "International Journal of Human-Computer Studies (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P26": {
     "title": "Hand movement phase and optimal timing of AR instruction display",
     "description": "A proposed comparison of manual-task accuracy when AR guidance appears before movement versus during movement.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P28": {
     "title": "Anticipatory detection of manipulation error risk from hand kinematics and vision-language models",
     "description": "A proposed evaluation of whether hand-motion data and vision-language models can support earlier recognition of incorrect grasps in neutral manipulation tasks.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-AR-P29": {
     "title": "Predicting subjective decision uncertainty from hand micromovements, gaze and EEG",
     "description": "An evaluation of whether combining hand movement, eye tracking and EEG can support estimation of self-reported decision confidence in XR.",
     "status": "Planned article",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "Behavior Research Methods (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   },
   "MSC-ZAH-P01": {
     "title": "Faithful reconstruction of natural social behaviour on avatars with varying realism",
     "description": "A proposed method for transferring facial expressions, gestures and movement across avatars of varying realism while assessing social-event reconstruction fidelity.",
     "status": "Deferred concept",
-    "journal": "To be determined",
-    "ministerialPoints": null
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (candidate)",
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024"
   }
 }

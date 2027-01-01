@@ -27,7 +27,10 @@
     "status": "Manuskrypt po analizach symulacyjnych",
     "journal": "Journal of Mathematical Psychology",
     "journalConfirmed": false,
-    "ministerialPoints": null
+    "ministerialPoints": 100,
+    "journalIssn": "0022-2496",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 11780; ISSN 0022-2496."
   },
   {
     "id": "MSC-CP-P04",
@@ -40,7 +43,10 @@
     "status": "Manuskrypt po analizach symulacyjnych",
     "journal": "Journal of Mathematical Psychology",
     "journalConfirmed": false,
-    "ministerialPoints": null
+    "ministerialPoints": 100,
+    "journalIssn": "0022-2496",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 11780; ISSN 0022-2496."
   },
   {
     "id": "MSC-RVI-P01",
@@ -64,13 +70,15 @@
     "title": "Tworzenie muzyki z wykorzystaniem AI a regulacja emocji: model teoretyczny AIM-ER",
     "progress": 85,
     "description": "Model psychologicznych funkcji tworzenia muzyki z generatywną AI, ze szczególnym uwzględnieniem regulacji emocji.",
-    "journal": "Do ustalenia",
+    "journal": "Psychology of Music (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt teoretyczny",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0305-7356",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16769; ISSN 0305-7356."
   },
   {
     "id": "MSC-HUM-P01",
@@ -80,10 +88,13 @@
     "description": "Wykonana symulacja ocenia, kiedy dodatkowa kontrola operacji montażowej uzasadnia swoją cenę poprzez ograniczenie ryzyka błędu przy niejednoznacznym bilansie części.",
     "progress": 85,
     "status": "Analizy symulacyjne wykonane",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (kandydat)",
+    "ministerialPoints": 40,
     "journalConfirmed": false,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "2450-8217",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 30242; ISSN 2450-8217."
   },
   {
     "id": "MSC-EDU-P01",
@@ -95,8 +106,11 @@
     "progressBasis": "Szacunek ekspercki po przygotowaniu i odbiorze technicznym manuskryptu; 2027-01-01.",
     "status": "Manuskrypt metodologiczny; przed decyzją o zgłoszeniu",
     "journal": "EDUKACJA (IBE PIB)",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "ministerialPoints": 40,
+    "journalConfirmed": false,
+    "journalIssn": "0239-6858",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 30527; ISSN 0239-6858."
   },
   {
     "id": "MSC-ADHD-P10",
@@ -106,10 +120,13 @@
     "progress": 70,
     "description": "Analizy syntetyczne porównują estymację czasu powrotu do celu przy zdarzeniach konkurencyjnych, cenzorowaniu i niepełnej obserwacji.",
     "status": "Koncepcja odroczona; analizy syntetyczne wykonane",
-    "journal": "Do ustalenia",
+    "journal": "Psychological Methods (kandydat)",
     "journalConfirmed": false,
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 200,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1082-989X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16738; ISSN 1082-989X."
   },
   {
     "id": "MSC-EEG-P01",
@@ -120,9 +137,12 @@
     "progress": 70,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Benchmark techniczny",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Journal of Neuroscience Methods (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0165-0270",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 12007; ISSN 0165-0270."
   },
   {
     "id": "MSC-IRT-P06",
@@ -134,10 +154,13 @@
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Analizy syntetyczne wykonane",
     "journal": "Applied Psychological Measurement (warunkowo)",
-    "ministerialPoints": null,
+    "ministerialPoints": 70,
     "journalConfirmed": false,
     "habilitation": true,
-    "journalUrl": "https://journals.sagepub.com/author-instructions/APM"
+    "journalUrl": "https://journals.sagepub.com/author-instructions/APM",
+    "journalIssn": "0146-6216",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 1507; ISSN 0146-6216."
   },
   {
     "id": "MSC-MUS-P02",
@@ -145,13 +168,15 @@
     "title": "Od osobistego doświadczenia do muzyki generowanej przez AI: protokół badania jakościowego ekspresji emocjonalnej i nadawania znaczenia",
     "progress": 55,
     "description": "Badanie jakościowe doświadczeń osób tworzących muzykę z AI i ich osobistych interpretacji.",
-    "journal": "Do ustalenia",
+    "journal": "PLOS ONE (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1932-6203",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16237; ISSN 1932-6203."
   },
   {
     "id": "MSC-AR-P25",
@@ -162,9 +187,12 @@
     "progress": 55,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AAL-P01",
@@ -175,9 +203,12 @@
     "progress": 50,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-ADHD-P07",
@@ -187,11 +218,14 @@
     "progress": 50,
     "description": "Analiza syntetyczna heterogeniczności skuteczności strategii regulacji; 700 replikacji podstawowych. Przedziały indywidualne wymagają dalszej kalibracji.",
     "status": "Koncepcja odroczona; analizy syntetyczne",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Attention Disorders (kandydat)",
     "journalConfirmed": false,
-    "ministerialPoints": null,
+    "ministerialPoints": 140,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
-    "habilitation": true
+    "habilitation": true,
+    "journalIssn": "1087-0547",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 10251; ISSN 1087-0547."
   },
   {
     "id": "MSC-ADHD-S02",
@@ -274,13 +308,15 @@
     "title": "Motywacje i funkcje psychologiczne tworzenia muzyki z wykorzystaniem AI: protokół badania ankietowego opartego na epizodach",
     "progress": 45,
     "description": "Badanie funkcji psychologicznych poszczególnych epizodów tworzenia muzyki z AI.",
-    "journal": "Do ustalenia",
+    "journal": "Psychology of Aesthetics, Creativity, and the Arts (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1931-3896",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16767; ISSN 1931-3896."
   },
   {
     "id": "MSC-MUS-P07",
@@ -288,13 +324,15 @@
     "title": "Dynamika emocjonalna tworzenia muzyki z wykorzystaniem AI w życiu codziennym: prospektywny protokół ekologicznej oceny chwilowej",
     "progress": 45,
     "description": "Badanie dynamiki stanów afektywnych związanych z tworzeniem muzyki z AI.",
-    "journal": "Do ustalenia",
+    "journal": "Emotion (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1528-3542",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 5623; ISSN 1528-3542."
   },
   {
     "id": "MSC-ADHD-P09",
@@ -305,9 +343,12 @@
     "progress": 45,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-AR-P16",
@@ -318,9 +359,12 @@
     "progress": 45,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Cognition and Emotion (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0269-9931",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 3974; ISSN 0269-9931."
   },
   {
     "id": "MSC-CP-P02",
@@ -356,11 +400,14 @@
     "title": "Zagrożenie, moralność i poznanie religijne: zbieżność neurobiologiczna bez wnioskowania odwrotnego",
     "progress": 45,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Neuroscience & Biobehavioral Reviews (kandydat)",
+    "ministerialPoints": 200,
     "journalConfirmed": false,
     "description": "Krytyczna synteza neuronaukowa rozróżniająca lęk antycypacyjny, ocenę moralną, decyzje o karaniu i znaczenie religijne, z kontrolą wnioskowania odwrotnego.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0149-7634",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 14992; ISSN 0149-7634."
   },
   {
     "id": "MSC-RVI-P02",
@@ -388,9 +435,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-MUS-P04",
@@ -398,13 +448,15 @@
     "title": "Aleksytymia i ekspresja emocjonalna w tworzeniu muzyki z wykorzystaniem AI: wspomaganie ekspresji i jasność emocjonalna",
     "progress": 40,
     "description": "Badanie związku ekspresji emocjonalnej i aleksytymii z tworzeniem muzyki z AI.",
-    "journal": "Do ustalenia",
+    "journal": "Personality and Individual Differences (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0191-8869",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 15877; ISSN 0191-8869."
   },
   {
     "id": "MSC-MUS-P06",
@@ -412,13 +464,15 @@
     "title": "Unikanie, ruminacja i późniejsze zakłócenia aktywności związane z poszczególnymi sesjami tworzenia muzyki z wykorzystaniem AI",
     "progress": 40,
     "description": "Badanie unikania i interferencji z codziennym funkcjonowaniem w kontekście tworzenia muzyki z AI.",
-    "journal": "Do ustalenia",
+    "journal": "Computers in Human Behavior (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0747-5632",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-AAL-P02",
@@ -446,9 +500,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-ADHD-P05",
@@ -476,9 +533,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Journal of Attention Disorders (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1087-0547",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 10251; ISSN 1087-0547."
   },
   {
     "id": "MSC-ATTACH-P02",
@@ -523,9 +583,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Psychological Methods (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "1082-989X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16738; ISSN 1082-989X."
   },
   {
     "id": "MSC-CR-P03",
@@ -534,11 +597,14 @@
     "title": "Językowa dyfuzja norm w sieciach społecznych z AI",
     "progress": 40,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Modelowanie językowej dyfuzji norm w sieciach społecznych z udziałem AI.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-CR-P04",
@@ -547,11 +613,14 @@
     "title": "Ramowanie porad LLM i brakujący kontekst a rozpoznanie nieuprawnionych założeń",
     "progress": 40,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Badanie wpływu ramowania porad LLM i brakującego kontekstu na wykrywanie nieuprawnionych założeń.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-CR-P09",
@@ -560,11 +629,14 @@
     "title": "Porady AI, odpowiedzialność i relacje rówieśnicze",
     "progress": 40,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Badanie źródła porad AI, przypisywania odpowiedzialności i następstw dla relacji rówieśniczych.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-CR-P10",
@@ -573,11 +645,14 @@
     "title": "Etap edukacji a odroczony transfer samodzielnego osądu u uczniów korzystających z AI",
     "progress": 40,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "British Journal of Educational Technology (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Badanie odroczonego transferu samodzielnego osądu bez AI w zależności od etapu edukacji.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0007-1013",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2834; ISSN 0007-1013."
   },
   {
     "id": "MSC-EYE-P04",
@@ -588,9 +663,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-PAIN-P03",
@@ -617,10 +695,13 @@
     "progress": 40,
     "description": "Prospektywny eksperyment różnicujący motywy ponoszenia osobistego kosztu. Opracowano projekt prerejestracji i symulację mocy obejmującą 9000 replikacji; bez danych uczestników.",
     "status": "W realizacji",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Economic Psychology (kandydat)",
     "journalConfirmed": false,
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0167-4870",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 10854; ISSN 0167-4870."
   },
   {
     "id": "MSC-PAIN-P08",
@@ -631,9 +712,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "European Journal of Social Psychology (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0046-2772",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 6270; ISSN 0046-2772."
   },
   {
     "id": "MSC-TRUST-P01",
@@ -644,9 +728,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-HRI-P01",
@@ -674,9 +761,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1077-2626",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8024; ISSN 1077-2626."
   },
   {
     "id": "MSC-AR-P17",
@@ -687,9 +777,12 @@
     "progress": 40,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1077-2626",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8024; ISSN 1077-2626."
   },
   {
     "id": "MSC-AFFECT-P06",
@@ -702,9 +795,11 @@
     "journalConfirmed": false,
     "status": "Planowany artykuł",
     "journalUrl": "https://www.sciencedirect.com/journal/entertainment-computing",
-    "ministerialPoints": null,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 70,
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 5753; ISSN 1875-9521.",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1875-9521",
+    "pointsStatus": "historical_2024"
   },
   {
     "id": "MSC-MUS-P05",
@@ -712,13 +807,15 @@
     "title": "Opracowanie i walidacja skali funkcji regulacyjnych muzyki tworzonej z AI (AI-MRFS): prospektywny protokół psychometryczny",
     "progress": 35,
     "description": "Opracowanie i walidacja narzędzia pomiarowego AI-MRFS dotyczącego funkcji psychologicznych tworzenia muzyki z AI.",
-    "journal": "Do ustalenia",
+    "journal": "Assessment (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1073-1911",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 1967; ISSN 1073-1911."
   },
   {
     "id": "MSC-MUS-P08",
@@ -726,13 +823,15 @@
     "title": "Sprawstwo twórcze i własność psychologiczna we współtworzeniu muzyki przez człowieka i AI: rozdzielenie uprawnień decyzyjnych od wykonania",
     "progress": 35,
     "description": "Badanie poczucia sprawstwa i własności psychologicznej w procesie współtworzenia muzyki z AI.",
-    "journal": "Do ustalenia",
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 140,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1071-5819",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-MUS-P09",
@@ -740,13 +839,15 @@
     "title": "Eksternalizacja muzyczna a wizualna: prospektywne randomizowane badanie postrzeganego rozumienia siebie w odniesieniu do konkretnego wydarzenia",
     "progress": 35,
     "description": "Badanie roli tworzenia muzyki z AI w rozumieniu osobistych doświadczeń autobiograficznych.",
-    "journal": "Do ustalenia",
+    "journal": "The Arts in Psychotherapy (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
     "journalUrl": null,
-    "ministerialPoints": null,
-    "pointsStatus": "venue_not_publicly_confirmed",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 70,
+    "pointsStatus": "historical_2024",
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0197-4556",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 1832; ISSN 0197-4556."
   },
   {
     "id": "MSC-AAL-P08",
@@ -757,9 +858,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-ADHD-P01",
@@ -870,11 +974,14 @@
     "title": "Krótka edukacja o AI a niezależność poznawcza",
     "progress": 35,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "British Journal of Educational Technology (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Badanie interwencyjne wpływu krótkiej edukacji o AI na niezależny osąd.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0007-1013",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2834; ISSN 0007-1013."
   },
   {
     "id": "MSC-CR-P07",
@@ -883,11 +990,14 @@
     "title": "Pewny ton pierwszej odpowiedzi LLM a bezkrytyczne przyjmowanie rekomendacji",
     "progress": 35,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Eksperyment 2 × 2 rozdzielający ton pewności i poprawność porady LLM w ocenie polegania na AI.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-CR-P08",
@@ -896,11 +1006,14 @@
     "title": "Naturalne prompty uczniów a ujawnianie założeń i jakość własnego uzasadnienia",
     "progress": 35,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "British Journal of Educational Technology (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Badanie naturalnych promptów uczniów, ujawniania założeń i jakości samodzielnych uzasadnień.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0007-1013",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2834; ISSN 0007-1013."
   },
   {
     "id": "MSC-CR-P11",
@@ -911,9 +1024,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Information Processing & Management (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0306-4573",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8319; ISSN 0306-4573."
   },
   {
     "id": "MSC-EEG-P02",
@@ -924,9 +1040,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Instrumentation and Measurement (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0018-9456",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7985; ISSN 0018-9456."
   },
   {
     "id": "MSC-FAT-P01",
@@ -937,9 +1056,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Psychological Research – Psychologische Forschung (kandydat)",
+    "ministerialPoints": 70,
+    "journalConfirmed": false,
+    "journalIssn": "0340-0727",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16742; ISSN 0340-0727."
   },
   {
     "id": "MSC-PAIN-P02",
@@ -985,9 +1107,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-HRI-P03",
@@ -1066,9 +1191,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P13",
@@ -1079,9 +1207,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P14",
@@ -1092,9 +1223,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P22",
@@ -1105,9 +1239,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P27",
@@ -1118,9 +1255,12 @@
     "progress": 35,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AAL-P10",
@@ -1131,9 +1271,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-AAL-P11",
@@ -1144,9 +1287,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "W realizacji",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-AFFECT-P03",
@@ -1158,9 +1304,12 @@
     "journal": "Pattern Recognition (kandydat)",
     "journalConfirmed": false,
     "status": "Planowany artykuł",
-    "ministerialPoints": null,
+    "ministerialPoints": 140,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
-    "habilitation": true
+    "habilitation": true,
+    "journalIssn": "0031-3203",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 15778; ISSN 0031-3203."
   },
   {
     "id": "MSC-AGENT-P01",
@@ -1171,9 +1320,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Software Engineering (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0098-5589",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8016; ISSN 0098-5589."
   },
   {
     "id": "MSC-POLICY-P01",
@@ -1184,9 +1336,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Information Fusion (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "1566-2535",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8317; ISSN 1566-2535."
   },
   {
     "id": "MSC-ANX-P01",
@@ -1197,9 +1352,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Cognition and Emotion (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0269-9931",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 3974; ISSN 0269-9931."
   },
   {
     "id": "MSC-AR-P24",
@@ -1210,9 +1368,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-ATTACH-P03",
@@ -1238,11 +1399,14 @@
     "title": "Podłużny transfer samodzielnego osądu u dorosłych po korzystaniu z AI",
     "progress": 30,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Badanie podłużne transferu samodzielnego osądu po korzystaniu z AI u dorosłych.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-CR-P05",
@@ -1251,11 +1415,14 @@
     "title": "Wspólne wsparcie i selektywność polegania na poradach AI",
     "progress": 30,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Benchmark metodologiczny bada wpływ trafności bazowej, wspólnego wsparcia i braków danych na szacunki selektywności polegania na poradach AI.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-CR-P12",
@@ -1266,9 +1433,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Computers in Human Behavior (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0747-5632",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4274; ISSN 0747-5632."
   },
   {
     "id": "MSC-EYE-P01",
@@ -1294,11 +1464,14 @@
     "title": "Korekta faktów, reaktancja moralna i konsekwencje behawioralne: program metaanalityczny oparty na dowodach wtórnych",
     "progress": 30,
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Human Communication Research (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Synteza badań nad różnicami między aktualizacją przekonań faktualnych, normami moralnymi i zmianą zachowania po korekcie informacji. Metaanaliza zależy od porównywalności efektów.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0360-3989",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7754; ISSN 0360-3989."
   },
   {
     "id": "MSC-PAIN-P10",
@@ -1309,9 +1482,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-ZAH-P03",
@@ -1322,9 +1498,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-HRI-P02",
@@ -1367,11 +1546,14 @@
     "title": "Benchmark ARC-HRI: multimodalny zbiór danych i protokół ewaluacji predykcyjnego bezpieczeństwa interakcji człowieka z humanoidem",
     "progress": 30,
     "status": "Manuskrypt roboczy",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Robotics and Autonomous Systems (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Warunkowy benchmark multimodalnej percepcji, predykcji i decyzji związanych z bezpieczeństwem interakcji człowiek–humanoid, uwzględniający zmianę rozkładu danych.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0921-8890",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 17973; ISSN 0921-8890."
   },
   {
     "id": "MSC-HRI-P06",
@@ -1380,11 +1562,14 @@
     "title": "Walidacja cyfrowego bliźniaka w kierunku od rzeczywistości do symulacji na potrzeby odtwarzalnej oceny bezpieczeństwa humanoida",
     "progress": 30,
     "status": "Manuskrypt roboczy",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "Robotics and Autonomous Systems (kandydat)",
+    "ministerialPoints": 140,
     "journalConfirmed": false,
     "description": "Warunkowa ocena zachowania obserwabli bezpieczeństwa i wniosków porównawczych w dopasowanych próbach fizycznych i symulacyjnych Unitree G1.",
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0921-8890",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 17973; ISSN 0921-8890."
   },
   {
     "id": "MSC-RGBT-P01",
@@ -1393,11 +1578,14 @@
     "title": "Jakość obrazowania wielomodalnego",
     "progress": 30,
     "description": "Badania ograniczeń pomiaru obrazowego w różnych modalnościach.",
-    "journal": "Do ustalenia",
+    "journal": "Sensors (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1424-8220",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 18375; ISSN 1424-8220."
   },
   {
     "id": "MSC-ADHD-P04",
@@ -1408,9 +1596,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "W realizacji",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Journal of Attention Disorders (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1087-0547",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 10251; ISSN 1087-0547."
   },
   {
     "id": "MSC-AGN-P01",
@@ -1434,9 +1625,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-AR-P03",
@@ -1447,9 +1641,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Applied Ergonomics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0003-6870",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 1466; ISSN 0003-6870."
   },
   {
     "id": "MSC-AR-P05",
@@ -1460,9 +1657,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1077-2626",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8024; ISSN 1077-2626."
   },
   {
     "id": "MSC-AR-P18",
@@ -1473,9 +1673,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P21",
@@ -1486,9 +1689,12 @@
     "progress": 30,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AAL-P05",
@@ -1499,9 +1705,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-AFFECT-P01",
@@ -1515,9 +1724,10 @@
     "status": "Planowany artykuł",
     "journalUrl": "https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control",
     "ministerialPoints": 140,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2499; ISSN 1746-8094.",
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "journalIssn": "1746-8094"
   },
   {
     "id": "MSC-AFFECT-P02",
@@ -1531,9 +1741,10 @@
     "status": "Planowany artykuł",
     "journalUrl": "https://www.sciencedirect.com/journal/information-fusion",
     "ministerialPoints": 200,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8317; ISSN 1566-2535.",
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "journalIssn": "1566-2535"
   },
   {
     "id": "MSC-AFFECT-P04",
@@ -1547,9 +1758,10 @@
     "status": "Planowany artykuł",
     "journalUrl": "https://www.sciencedirect.com/journal/pattern-recognition-letters",
     "ministerialPoints": 100,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 15779; ISSN 0167-8655.",
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "journalIssn": "0167-8655"
   },
   {
     "id": "MSC-AFFECT-P08",
@@ -1563,9 +1775,10 @@
     "status": "Planowany artykuł",
     "journalUrl": "https://ieeeaccess.ieee.org/",
     "ministerialPoints": 100,
-    "pointsBasis": "wykaz 2024 (weryfikacja robocza; zmiana wykazu planowana na 2027)",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7869; ISSN 2169-3536.",
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
-    "pointsStatus": "historical_2024"
+    "pointsStatus": "historical_2024",
+    "journalIssn": "2169-3536"
   },
   {
     "id": "MSC-AR-P20",
@@ -1576,9 +1789,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Information Fusion (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "1566-2535",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8317; ISSN 1566-2535."
   },
   {
     "id": "MSC-POLICY-P02",
@@ -1589,9 +1805,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Information Fusion (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "1566-2535",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8317; ISSN 1566-2535."
   },
   {
     "id": "MSC-SYNC-P02",
@@ -1602,10 +1821,13 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
     "journalConfirmed": false,
-    "habilitation": true
+    "habilitation": true,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-SYNC-P03",
@@ -1616,9 +1838,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-APH-P02",
@@ -1642,9 +1867,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Cognition and Emotion (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0269-9931",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 3974; ISSN 0269-9931."
   },
   {
     "id": "MSC-NDD-P05",
@@ -1654,10 +1882,13 @@
     "progress": 25,
     "description": "Projekt oceny trafności przyrostowej cech trajektorii kursora względem klasycznych miar neuropsychologicznych w różnicowaniu ADHD, ASD i DCD.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
+    "journal": "Behavior Research Methods (kandydat)",
     "journalConfirmed": false,
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 140,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-ZAH-P04",
@@ -1668,9 +1899,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AD-P02",
@@ -1681,9 +1915,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Assistive Technology (kandydat)",
+    "ministerialPoints": 40,
+    "journalConfirmed": false,
+    "journalIssn": "1040-0435",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 1972; ISSN 1040-0435."
   },
   {
     "id": "MSC-HUM-P03",
@@ -1694,9 +1931,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (kandydat)",
+    "ministerialPoints": 40,
+    "journalConfirmed": false,
+    "journalIssn": "2450-8217",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 30242; ISSN 2450-8217."
   },
   {
     "id": "MSC-HUM-P04",
@@ -1707,9 +1947,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (kandydat)",
+    "ministerialPoints": 40,
+    "journalConfirmed": false,
+    "journalIssn": "2450-8217",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 30242; ISSN 2450-8217."
   },
   {
     "id": "MSC-HUM-P05",
@@ -1720,9 +1963,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (kandydat)",
+    "ministerialPoints": 40,
+    "journalConfirmed": false,
+    "journalIssn": "2450-8217",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 30242; ISSN 2450-8217."
   },
   {
     "id": "MSC-RGBT-P02",
@@ -1731,11 +1977,14 @@
     "title": "Spójność czasowa i geometryczna danych obrazowych",
     "progress": 25,
     "description": "Metrologiczne zagadnienia porównywania danych z różnych sensorów.",
-    "journal": "Do ustalenia",
+    "journal": "IEEE Transactions on Instrumentation and Measurement (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0018-9456",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7985; ISSN 0018-9456."
   },
   {
     "id": "MSC-RGBT-P03",
@@ -1744,11 +1993,14 @@
     "title": "Efektywność obliczeniowa przetwarzania obrazów",
     "progress": 25,
     "description": "Koncepcja oceny zasobów obliczeniowych w przetwarzaniu danych obrazowych.",
-    "journal": "Do ustalenia",
+    "journal": "IEEE Transactions on Instrumentation and Measurement (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0018-9456",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7985; ISSN 0018-9456."
   },
   {
     "id": "MSC-RGBT-P04",
@@ -1757,11 +2009,14 @@
     "title": "Jakość danych wielomodalnych",
     "progress": 25,
     "description": "Analiza ograniczeń wynikających z niekompletnych danych obrazowych.",
-    "journal": "Do ustalenia",
+    "journal": "Image and Vision Computing (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 70,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0262-8856",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8100; ISSN 0262-8856."
   },
   {
     "id": "MSC-RGBT-P05",
@@ -1770,11 +2025,14 @@
     "title": "Porównywalność danych między źródłami obrazowania",
     "progress": 25,
     "description": "Badanie różnic w jakości i reprezentatywności danych z różnych źródeł.",
-    "journal": "Do ustalenia",
+    "journal": "Image and Vision Computing (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 70,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0262-8856",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8100; ISSN 0262-8856."
   },
   {
     "id": "MSC-RGBT-P06",
@@ -1783,11 +2041,14 @@
     "title": "Spójność obserwacji w sekwencjach obrazowych",
     "progress": 25,
     "description": "Koncepcja metodologiczna związana z integralnością sekwencji danych obrazowych.",
-    "journal": "Do ustalenia",
+    "journal": "Image and Vision Computing (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 70,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0262-8856",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8100; ISSN 0262-8856."
   },
   {
     "id": "MSC-RVI-P04",
@@ -1849,9 +2110,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-ZAH-P05",
@@ -1862,9 +2126,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Social Robotics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1875-4791",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 9351; ISSN 1875-4791."
   },
   {
     "id": "MSC-AR-P06",
@@ -1875,9 +2142,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P07",
@@ -1888,9 +2158,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P08",
@@ -1901,9 +2174,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Computers & Education (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "0360-1315",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4258; ISSN 0360-1315."
   },
   {
     "id": "MSC-AR-P10",
@@ -1914,9 +2190,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Computers & Education (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "0360-1315",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 4258; ISSN 0360-1315."
   },
   {
     "id": "MSC-AR-P11",
@@ -1927,9 +2206,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P23",
@@ -1940,9 +2222,12 @@
     "progress": 25,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AAL-P03",
@@ -1953,9 +2238,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-AAL-P09",
@@ -1966,9 +2254,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Information Forensics and Security (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "1556-6013",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7983; ISSN 1556-6013."
   },
   {
     "id": "MSC-AR-P19",
@@ -1979,9 +2270,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Pattern Recognition (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0031-3203",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 15778; ISSN 0031-3203."
   },
   {
     "id": "MSC-SYNC-P01",
@@ -1992,9 +2286,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Internet of Things Journal (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "2327-4662",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7897; ISSN 2327-4662."
   },
   {
     "id": "MSC-ZAH-P06",
@@ -2005,9 +2302,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Affective Computing (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1949-3045",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7939; ISSN 1949-3045."
   },
   {
     "id": "MSC-AD-P01",
@@ -2031,9 +2331,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Journal of Neuroscience Methods (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0165-0270",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 12007; ISSN 0165-0270."
   },
   {
     "id": "MSC-AFFECT-P05",
@@ -2061,9 +2364,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Psychological Methods (kandydat)",
+    "ministerialPoints": 200,
+    "journalConfirmed": false,
+    "journalIssn": "1082-989X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16738; ISSN 1082-989X."
   },
   {
     "id": "MSC-DERA-P01",
@@ -2091,9 +2397,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-NDD-P01",
@@ -2138,9 +2447,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "European Journal of Social Psychology (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0046-2772",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 6270; ISSN 0046-2772."
   },
   {
     "id": "MSC-SAPIENS-P01",
@@ -2151,9 +2463,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Social Robotics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1875-4791",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 9351; ISSN 1875-4791."
   },
   {
     "id": "MSC-AFFECT-P07",
@@ -2181,9 +2496,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Technologia i Automatyzacja Montażu (TiAM) (kandydat)",
+    "ministerialPoints": 40,
+    "journalConfirmed": false,
+    "journalIssn": "2450-8217",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 30242; ISSN 2450-8217."
   },
   {
     "id": "MSC-RVI-P05",
@@ -2215,7 +2533,7 @@
     "journalUrl": "https://www.ieee-ras.org/publications/t-rl/",
     "ministerialPoints": null,
     "journalIssn": "3070-1120",
-    "pointsBasis": "Not listed in 2024 register; journal launched 2026-03-30",
+    "pointsBasis": "Brak tytułu i ISSN 3070-1120 w wykazie MNiSW 2024-01-05.",
     "pointsEvidence": "https://www.ieee-ras.org/new-journal-launch-ieee-transactions-on-robot-learning-t-rl/",
     "pointsStatus": "not_listed_2024",
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
@@ -2227,11 +2545,14 @@
     "title": "Reprezentacja danych przestrzennych w systemach autonomicznych",
     "progress": 20,
     "description": "Koncepcja badawcza w obszarze modelowania danych przestrzennych.",
-    "journal": "Do ustalenia",
+    "journal": "Journal of Field Robotics (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 140,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "1556-4959",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 11095; ISSN 1556-4959."
   },
   {
     "id": "MSC-AAL-P07",
@@ -2242,9 +2563,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P12",
@@ -2255,9 +2579,12 @@
     "progress": 20,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-STROKE-P01",
@@ -2307,9 +2634,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-MGR-P01",
@@ -2320,9 +2650,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Psychological Trauma: Theory, Research, Practice, and Policy (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "1942-9681",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 16747; ISSN 1942-9681."
   },
   {
     "id": "MSC-NDD-P03",
@@ -2333,9 +2666,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-NDD-P04",
@@ -2346,9 +2682,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-SAPIENS-P02",
@@ -2359,9 +2698,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-SAPIENS-P03",
@@ -2372,9 +2714,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Social Robotics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1875-4791",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 9351; ISSN 1875-4791."
   },
   {
     "id": "MSC-STROKE-P02",
@@ -2398,9 +2743,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Instrumentation and Measurement (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0018-9456",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7985; ISSN 0018-9456."
   },
   {
     "id": "MSC-HRI-P09",
@@ -2411,9 +2759,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Manuskrypt roboczy",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Reliability Engineering & System Safety (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0951-8320",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 17131; ISSN 0951-8320."
   },
   {
     "id": "MSC-HRI-P10",
@@ -2424,9 +2775,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Manuskrypt roboczy",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Reliability Engineering & System Safety (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0951-8320",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 17131; ISSN 0951-8320."
   },
   {
     "id": "MSC-RGBT-P07",
@@ -2435,11 +2789,14 @@
     "title": "Zasoby energetyczne systemów obrazowania",
     "progress": 15,
     "description": "Koncepcja oceny zasobów energetycznych systemów obrazowania.",
-    "journal": "Do ustalenia",
+    "journal": "Robotics and Autonomous Systems (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 140,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0921-8890",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 17973; ISSN 0921-8890."
   },
   {
     "id": "MSC-RGBT-P08",
@@ -2448,11 +2805,14 @@
     "title": "Niepewność pomiaru wielomodalnego",
     "progress": 15,
     "description": "Praca metodologiczna o niepewności porównywania różnych źródeł danych obrazowych.",
-    "journal": "Do ustalenia",
+    "journal": "IEEE Transactions on Instrumentation and Measurement (kandydat)",
     "journalConfirmed": false,
     "status": "Manuskrypt roboczy",
-    "ministerialPoints": null,
-    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01."
+    "ministerialPoints": 100,
+    "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
+    "journalIssn": "0018-9456",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7985; ISSN 0018-9456."
   },
   {
     "id": "MSC-S4D-P02",
@@ -2463,9 +2823,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Manuskrypt roboczy",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Instrumentation and Measurement (kandydat)",
+    "ministerialPoints": 100,
+    "journalConfirmed": false,
+    "journalIssn": "0018-9456",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 7985; ISSN 0018-9456."
   },
   {
     "id": "MSC-S4D-P03",
@@ -2476,9 +2839,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Manuskrypt roboczy",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Robotics and Autonomous Systems (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "0921-8890",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 17973; ISSN 0921-8890."
   },
   {
     "id": "MSC-AR-P09",
@@ -2489,9 +2855,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-AR-P15",
@@ -2502,9 +2871,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "International Journal of Human-Computer Studies (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1071-5819",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8992; ISSN 1071-5819."
   },
   {
     "id": "MSC-AR-P26",
@@ -2515,9 +2887,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1077-2626",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8024; ISSN 1077-2626."
   },
   {
     "id": "MSC-AR-P28",
@@ -2528,9 +2903,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1077-2626",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8024; ISSN 1077-2626."
   },
   {
     "id": "MSC-AR-P29",
@@ -2541,9 +2919,12 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Planowany artykuł",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "Behavior Research Methods (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1554-351X",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 2280; ISSN 1554-351X."
   },
   {
     "id": "MSC-ZAH-P01",
@@ -2554,8 +2935,11 @@
     "progress": 15,
     "progressBasis": "Szacunek ekspercki z metadanych article.yaml; stan 2027-01-01.",
     "status": "Koncepcja odroczona",
-    "journal": "Do ustalenia",
-    "ministerialPoints": null,
-    "journalConfirmed": false
+    "journal": "IEEE Transactions on Visualization and Computer Graphics (kandydat)",
+    "ministerialPoints": 140,
+    "journalConfirmed": false,
+    "journalIssn": "1077-2626",
+    "pointsStatus": "historical_2024",
+    "pointsBasis": "Wykaz MNiSW 2024-01-05; poz. 8024; ISSN 1077-2626."
   }
 ]

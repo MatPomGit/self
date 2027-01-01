@@ -829,7 +829,8 @@
             const journalUrl=safeHttpsUrl(entry.journalUrl);
             const journalLink=makeElement(journalUrl?'a':'span','',entry.journal);
             if(journalUrl){journalLink.href=journalUrl;journalLink.target='_blank';journalLink.rel='noopener noreferrer';}
-            journal.append(journalLink,document.createTextNode(' ('+(entry.ministerialPoints==null?tr('pkt: do weryfikacji'):entry.ministerialPoints+tr(' pkt')+(entry.pointsStatus==='historical_2024'?(en?' · 2024 list':' · wykaz 2024'):''))+')'));
+            const pointsLabel=entry.pointsStatus==='not_listed_2024'?(en?'not listed in 2024':'brak w wykazie 2024'):entry.ministerialPoints==null?tr('pkt: do weryfikacji'):entry.ministerialPoints+tr(' pkt')+(entry.pointsStatus==='historical_2024'?(en?' · 2024 list':' · wykaz 2024'):'');
+            journal.append(journalLink,document.createTextNode(' ('+pointsLabel+')'));
             const track=makeElement('div','manuscript-track');
             const bar=document.createElement('progress');bar.max=100;bar.value=entry.progress;
             bar.setAttribute('aria-label',tr('Szacunkowy postęp: ')+entry.title);
