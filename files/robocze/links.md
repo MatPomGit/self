@@ -12,6 +12,7 @@
 
 - [WinPython](https://winpython.github.io/) - przenośna dystrybucja Pythona dla Windows
 
+- [Lokalny konwerter formatów plików](https://filee.sh/pl/) - Otwarto źródłowy konwerter pomiędzy różnymi formatami plików (tekst, obrazy, video, 3d, itp.)
 
 
 **Projektowanie eksperymentów**
